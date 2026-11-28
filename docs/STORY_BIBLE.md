@@ -317,3 +317,20 @@ A relationship-focused development proposal explores how the protagonist's three
 - With a future beast, he may notice its preferences and limits, question whether compliance means acceptance, and gradually learn not to project his own experiences onto another individual.
 
 **Status:** These are editorial proposals for relationship expression, not canon events or established relationships beyond those already in the Story Bible. No new sibling, friend, authority figure, first beast, species, contract mechanic or scene has been selected. See [Section 16 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#16-relationship-behaviour-profile--editorial-proposal) for the detailed examples, conflicts, flaws and writing rules.
+
+
+## 14. Protagonist dialogue and internal-monologue voice — proposal
+
+> **Status:** Editorial proposal for voice testing; not canon dialogue or canon events. See `docs/PROTAGONIST_DEVELOPMENT_BLUEPRINT.md`, Section 17, for the three complete illustrative scenes.
+
+The protagonist's voice should remain recognisable while changing naturally across relationships:
+
+- **With his mother:** familiar, softer and lightly teasing. He notices small changes in her routine and asks practical questions that conceal concern.
+- **With his father:** formal, measured and precise. He remembers praise, criticism and comparisons, and asks questions that test the standards by which he is judged.
+- **With a peer:** quicker, more playful and less guarded. He can tease, make silly suggestions and enjoy ordinary teenage banter.
+
+His internal monologue is more candid than his speech, but should remain grounded in concrete observations. His memory is unusually detailed but not perfect; emotion can distort interpretation. His questions may be curious, playful, defensive or wrong; they must not make him sound like an adult philosopher. His incongruent smile is selective, not a constant reflex.
+
+The three scene drafts in the blueprint use temporary illustrative situations only. The mother's wrist injury, the father's comparison and written praise, the peer, and the damaged practice beast are not established story events. No peer identity, dialogue line or scene placement is canon until separately approved by the author.
+
+**Webnovel readability target:** Direct, phone-friendly prose; distinct relationship-specific dialogue; concise internal monologue tied to action; emotional subtext without explaining every beat; and scene-level movement. These are craft targets, not rigid word-count or chapter formulas.
