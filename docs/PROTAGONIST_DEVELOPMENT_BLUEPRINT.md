@@ -483,3 +483,164 @@ These answers should make him feel like a specific sixteen-year-old rather than 
 Retain the proposed combination of **courteous composure, sharp observation, quiet competitiveness, dry humour and stubborn self-reliance** as the next personality direction to test. Do not mark it as canon until the author reviews it.
 
 The next step after approval is to define his immediate opening objective and his ordinary life: what he wants on a normal day, what prevents him from getting it, what he does for pleasure, and what decision makes the opening chapter move.
+
+
+---
+
+## 14. Ordinary personality, daily life and opening engine — editorial proposal
+
+**Status:** Proposed development for author review. Nothing in this section becomes canon merely because it is recorded here. It does not establish the protagonist's name, first beast, cultivation level, family ceremony, exact training rules or opening-event canon.
+
+### 14.1 Editorial objective
+
+The protagonist must be compelling when nobody is humiliating him and no grand mystery is unfolding. His ordinary life should reveal:
+- what he notices when he is not consciously defending himself;
+- what makes him laugh or lose track of time;
+- what he wants before he knows the scale of the story;
+- how he treats people who cannot improve his status;
+- what he does when he has a choice rather than when he is cornered.
+
+His psychological wound should influence his habits without occupying every thought. A reader should be able to imagine spending an uneventful afternoon with him.
+
+### 14.2 Recommended everyday personality
+
+**Editorial recommendation:** Test a boy who is capable and considerate in practical situations, but not saintly; socially restrained around status-conscious people, but more animated when discussing something he genuinely enjoys.
+
+- **With strangers:** polite, measured and attentive. He watches how people treat those below them before deciding how open to be.
+- **With people he trusts:** more playful, occasionally teasing, and less careful about appearing composed.
+- **When interested:** asks precise questions, remembers small details and may become unexpectedly talkative.
+- **When embarrassed:** tries to recover dignity with a dry remark or an overly practical response.
+- **When praised:** outwardly dismisses it; privately replays the words and wonders whether the praise was sincere.
+- **When helped:** thanks the person, then looks for a way to repay the favour quickly. A gift with no apparent price makes him suspicious rather than instantly grateful.
+- **When jealous:** first tells himself the other person did not deserve the opportunity; later feels ashamed that he thought it.
+- **When relaxed:** his attention wanders to small details and he allows himself to be curious without asking what the knowledge is worth.
+
+These are behavioural tests, not fixed traits. Use only the reactions that feel true in scenes.
+
+### 14.3 Pleasures, interests and harmless imperfections
+
+To avoid making his personality a collection of wounds, give him at least:
+1. **One absorbing interest:** something he chooses even when it offers no status, cultivation advantage or family approval.
+2. **One sensory pleasure:** a food, sound, smell, weather or familiar place that reliably improves his mood.
+3. **One social pleasure:** a kind of banter, game or shared routine that brings out his less guarded side.
+4. **One harmless weakness:** a small activity he is bad at, a superstition he half-believes, or a preference he is embarrassed to admit.
+5. **One private ritual:** a repeatable action that helps him feel that some part of his day belongs to him.
+
+**Candidate direction to test:** He enjoys practical, hands-on tasks—repairing, sorting, preparing or maintaining things—and takes quiet satisfaction in making something usable again. This may give him a grounded competence without turning him into a secret prodigy. It is not yet decided whether this interest involves tools, household objects, beast-yard equipment or something else.
+
+Do not automatically make his hobby animal care. That would over-telegraph the beast-bond theme and prematurely define his relationship with beasts.
+
+### 14.4 What irritates him
+
+His irritations should expose values and contradictions:
+- people who give orders but refuse responsibility for the consequences;
+- someone touching or rearranging his belongings without asking;
+- pity disguised as kindness;
+- wastefulness when another person has to bear the cost;
+- being interrupted when he is concentrating;
+- people who mistake quietness for agreement.
+
+**Contradiction to preserve:** He hates being controlled, yet when frightened he may try to control a situation or another person to prevent being hurt. He must sometimes recognise that he is reproducing the behaviour he resents.
+
+### 14.5 Social texture and humour
+
+Recommended humour: dry, observant and situational rather than constant sarcasm.
+
+He may notice an absurd detail during a tense exchange, but should not always voice it. Sometimes he laughs at the wrong moment and has to explain himself; sometimes another person's joke genuinely catches him off guard. Around someone safe, he may tease and allow himself to be teased.
+
+Avoid making every line a polished comeback. At sixteen, he should sometimes misread a room, speak too quickly, become defensive, or think of the perfect response only after walking away.
+
+### 14.6 Competence without secret-genius syndrome
+
+Potential strengths:
+- remembers routines, instructions and small changes in familiar environments;
+- notices practical problems because he has spent time doing low-status work;
+- can persist with repetitive tasks;
+- learns through observation and hands-on repetition;
+- understands that a task has consequences for the people who must finish it.
+
+Limits:
+- observation is not the same as understanding motives;
+- memory does not guarantee good judgement;
+- persistence can become stubbornness;
+- practical skill does not make him a tactical genius;
+- he may misinterpret neutral behaviour as contempt when his wound is activated.
+
+His competence should earn incremental trust, not instant admiration.
+
+### 14.7 Ordinary desire before the epic plot
+
+**Recommended immediate desire to test:** He wants to be trusted with one modest, visible responsibility in the family's ordinary beast-related routine—not to become the strongest, claim a legendary beast or prove the whole family wrong. He wants one task that is genuinely his, where the result can be judged by what he does rather than by his mother's standing.
+
+Why this is useful:
+- it is small enough for a sixteen-year-old;
+- it makes recognition concrete rather than abstract;
+- it naturally touches the beast-taming world without deciding his first beast or power progression;
+- it creates a choice between protecting his opportunity and doing what he believes is right.
+
+This is an opening-goal proposal only. The exact task, location, participants and reason he wants it remain undecided.
+
+### 14.8 Opening situation — recommended scene engine
+
+A practical, low-scale incident is preferable to opening with a prophecy, a grand attack or an immediate display of exceptional power.
+
+**Proposed structure:**
+1. The protagonist is given, or hopes to earn, a modest responsibility connected to an ordinary family routine.
+2. A small mistake or shortage occurs. Someone with less standing is blamed, or an instruction from a higher-status person creates an unfair outcome.
+3. The protagonist notices a detail suggesting the explanation is incomplete. He is not certain; his observation gives him a reason to question, not proof that he is right.
+4. He calculates the personal cost of speaking: he could lose the responsibility he wants, be accused of challenging authority, or draw attention to his household position.
+5. His first impulse is self-protection. He may stay silent, rationalise silence, or prepare a careful way to avoid involvement.
+6. He makes a choice that costs him something modest but real. The choice should arise from a value he already possesses, not from sudden moral perfection.
+7. The immediate outcome is mixed. He does not receive instant praise; his intervention may be misunderstood, create a new obligation or expose a flaw in his judgement.
+
+**Editorial recommendation:** Let him act because he cannot quite accept the unfairness in front of him—not because he has already become a fearless defender of the weak. He may act late, reluctantly, with resentment, and still make the right choice for imperfect reasons.
+
+### 14.9 Emotional execution of the opening choice
+
+Write the moment through the full chain:
+- **Automatic reaction:** his attention fixes on the threat to his own opportunity.
+- **Thought:** he constructs a reasonable excuse for staying out of it.
+- **Emotion:** irritation at the unfairness competes with fear, envy and the desire to be chosen.
+- **Physical response:** a held breath, jaw tension, fingers tightening around the task or tool; select details that fit the actual scene rather than stacking symptoms.
+- **Mask:** he tries to look indifferent or merely practical.
+- **Choice:** he speaks, acts or withholds information.
+- **After-effect:** relief may coexist with anger at having paid the price; he may resent the person he helped if that person does not thank him.
+- **Continuity:** the choice should affect how others trust him and how he interprets the next similar situation.
+
+The emotional truth is not that he secretly loves sacrificing himself. It is that he wants to matter, and sometimes his wish to matter collides with the kind of person he wants to be.
+
+### 14.10 Three opening-goal variants
+
+| Variant | Immediate want | Strength | Risk |
+|---|---|---|---|
+| A. Earn a practical responsibility | Be trusted with one real task | Intimate, character-led, naturally enters the world | Needs a vivid task and clear stakes |
+| B. Protect a small personal routine | Keep one part of life beyond other people's control | Strong expression of agency wound | Can feel too passive as a plot engine |
+| C. Prove a specific skill | Get one fair chance to demonstrate competence | Clear, active and easy to dramatise | May make the story feel like a familiar underdog contest |
+
+**Current editorial choice:** Variant A is the strongest opening engine. Variants B and C can appear as secondary motives, but should not compete with the main objective.
+
+### 14.11 Guardrails for the first chapters
+
+- Do not make every family member cruel. Include ordinary affection, humour, inconvenience and conflicting loyalties.
+- Do not make the protagonist morally correct in every dispute.
+- Do not let his observations become infallible deductions.
+- Do not make every setback a conspiracy against him.
+- Do not reward every good action immediately.
+- Do not use a beast as a shortcut to validate his worth.
+- Do not let the opening objective disappear as soon as the larger mystery appears; its consequences should carry forward.
+- Give the reader a scene in which he enjoys himself before asking the reader to endure another humiliation with him.
+
+### 14.12 Decisions still awaiting author approval
+
+- His absorbing interest and harmless weakness.
+- His preferred food, sensory pleasure and private ritual.
+- Whether he becomes talkative or quieter when nervous.
+- The people with whom he feels safe enough to joke.
+- The exact modest responsibility he wants.
+- The person who is blamed in the opening incident, if this structure is retained.
+- Whether he intervenes directly, investigates quietly or chooses a third course.
+- The concrete cost and consequence of his first meaningful decision.
+
+### 14.13 Next development step
+
+Once the author responds to this proposal, lock only the selected personality details. Then design the opening sequence beat by beat: the ordinary routine, the immediate objective, the disruption, the protagonist's flawed interpretation, the choice, the consequence and the closing hook. Only after that should the first chapter be drafted.
