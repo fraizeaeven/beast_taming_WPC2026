@@ -349,3 +349,19 @@ The voice test explores three distinct pressure responses:
 The scenes demonstrate different forms of losing control: outward rupture, inward rupture and relational rupture. They are not interchangeable anger beats.
 
 All incidents, dialogue, the hidden ribbon, the training decision and the peer remain illustrative. No new character identity, family event, object history, relationship history or plot event is canon unless the author separately approves it.
+
+
+### 13.5 Aftermath and combined pressure tests — editorial proposals, not canon
+
+The protagonist's three loss-of-control tests have been extended into aftermath proposals and one combined beast-handling pressure test. These are development exercises, not approved plot events.
+
+**Three aftermath directions:**
+- **Mother:** He feels guilt after defending her in a way that undermines her agency, but offers only an incomplete apology. Her response makes clear that standing beside her is not the same as deciding for her. Dominant arc position: Stage 3.
+- **Father:** He converts disappointment at not being chosen into harder training, then discovers that he cannot clearly explain what he is trying to earn. Dominant arc position: Stage 2 moving towards Stage 3.
+- **Peer:** He monitors the peer for signs of rejection, then makes a limited apology for assuming betrayal. The friendship remains awkward rather than instantly repaired. Arc position: Stage 3 moving towards Stage 4.
+
+**Combined pressure-test proposal:** During a routine beast-handling exercise assigned to another son, the protagonist notices that the beast reacts to pressure on one side. He initially moves to take over, partly because he wants to prove himself to his father. He stops, explains the observed pattern, and allows the responsible brother to act. The beast settles. The protagonist receives no immediate praise and still wonders whether his father noticed.
+
+**Editorial purpose:** The exercise tests whether the protagonist can contribute without taking control, and whether he can notice an individual creature's needs without treating his observation as automatic authority over it.
+
+**Status boundary:** The aftermath scenes, the instructor, peer, sibling interaction, beast-handling exercise, beast behaviour, dialogue and outcomes are proposals only. No new character identity, beast species, contract mechanic, family incident or plot event is canon. See Sections 19–20 of the Protagonist Development Blueprint for the full development record.
