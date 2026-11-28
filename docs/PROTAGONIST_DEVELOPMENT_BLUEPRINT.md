@@ -2175,3 +2175,114 @@ The protagonist has not earned the beast's trust merely by regretting his mistak
 - Keep the later encounter unresolved. Patience is a behavioural attempt, not proof that the beast forgives or trusts him.
 
 **Thematic proposition:** Strength without understanding can become another form of cruelty. This is a proposed theme, not a settled world-system rule.
+
+
+## 22. Follow-up encounter — patience without guaranteed trust
+
+> **Status:** Editorial scene proposal only. This is a possible follow-up to Section 21, not a canon event. The beast, location, feeding routine, dialogue and behaviour remain illustrative.
+
+### 22.1 Purpose
+
+The follow-up tests whether the protagonist's changed behaviour survives when he receives no immediate reward. He may want the beast to accept him because that would reassure him that the previous failure has been repaired. That desire itself risks turning patience into another strategy for getting the result he wants.
+
+**Central question:** Can he respect the creature's distance even when he desperately wants proof that he has made things right?
+
+### 22.2 Proposed scene — He Did Not Come Closer
+
+He saw the beast before it saw him.
+
+It was near the feeding area, standing with its weight more evenly distributed than the day before. A handler was checking the enclosure. The protagonist slowed at the entrance.
+
+He had come with a reason prepared. He could help carry the feed. He could check the water. He could make himself useful without touching the beast.
+
+That sounded reasonable.
+
+It also sounded like an excuse to come closer.
+
+The beast turned its head.
+
+He stopped.
+
+Its body shifted away from him. Not much. Just enough that he noticed.
+
+His first instinct was to keep walking. If he acted normally, perhaps the beast would realise there was nothing to fear. He even lifted one hand, ready to reach for the container beside the enclosure.
+
+Then he remembered the strap tightening in his palm. The sudden pull. The beast stumbling backwards.
+
+His hand lowered.
+
+"Need something?" the handler asked.
+
+He glanced at the feed container.
+
+"I can leave that here."
+
+"Then leave it there."
+
+He carried it to the place the handler indicated and set it down. The beast watched him. He did not approach again.
+
+The handler returned to his work.
+
+For several moments, the protagonist stood awkwardly with nothing to do. He wanted to ask whether the beast was still afraid of him. The question sounded foolish before he could speak it. The animal could not explain its feelings to him, and he had no right to demand reassurance.
+
+He stepped back towards the entrance.
+
+Behind him, the container shifted faintly as the beast moved nearer to the feed.
+
+He turned at the sound.
+
+The beast was eating.
+
+It had not come to him. It had not accepted his hand. It had simply decided that the food was worth approaching once he was no longer standing close.
+
+A small, disappointed feeling tightened beneath his ribs.
+
+He almost laughed at himself.
+
+He had come here hoping for forgiveness from a creature that had no reason to understand his apology.
+
+"Is it eating normally?" he asked.
+
+The handler glanced at the beast before answering. "It's eating. We'll keep watching how it moves."
+
+He nodded.
+
+He wanted a better answer. He wanted the handler to say the beast was fine. He wanted the whole incident to be over.
+
+Instead, he left the enclosure without asking for anything else.
+
+At the doorway, he looked back once.
+
+The beast was still eating.
+
+It had not followed him.
+
+For once, he did not take that as an insult.
+
+### 22.3 Emotional and behavioural breakdown
+
+- **Automatic response:** Wants to approach and repair the impression he made.
+- **Interpretation at first:** If the beast accepts him, the previous mistake can be put behind them.
+- **Mixed emotion:** Guilt, embarrassment, hope, disappointment and a desire for reassurance.
+- **Physical response:** A halted step, a hand that begins to reach and then lowers, tension beneath the ribs.
+- **Visible expression:** Tries to appear casual; the awkwardness shows in his unnecessary lingering.
+- **Choice:** Leaves the feed, keeps distance and does not demand contact.
+- **Consequence:** The beast eats when he is farther away. This is not proof of trust, forgiveness or a bond; it is only an observable choice in that moment.
+
+### 22.4 Character significance
+
+The protagonist's restraint is meaningful but modest. He does not suddenly become patient by nature. He has to stop an impulse and tolerate an outcome that does not satisfy him.
+
+His growth is not measured by whether the beast approaches. It is measured by whether he allows the beast not to approach.
+
+### 22.5 Arc position
+
+Stage 4 is beginning to take shape: he considers that he should change his behaviour and makes a deliberate effort. Stage 5 has not yet been earned. He has not fully recognised the broader cost of refusing to change, and he may still hope that patience will eventually earn him approval or trust.
+
+### 22.6 Guardrails
+
+- Do not describe the beast's behaviour as forgiveness or conscious moral judgement.
+- Do not treat eating as proof of trust, attachment or successful bonding.
+- Keep the beast's recovery and physical condition under appropriate observation; do not infer medical certainty from one visit.
+- The protagonist's restraint must not become a performance for praise. His mixed motives can remain visible to the reader.
+- Do not resolve the relationship in this scene. Repeated safe interactions, if later approved, would be needed before any meaningful trust or bond is established.
