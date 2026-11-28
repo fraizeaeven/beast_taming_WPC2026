@@ -365,3 +365,16 @@ The protagonist's three loss-of-control tests have been extended into aftermath 
 **Editorial purpose:** The exercise tests whether the protagonist can contribute without taking control, and whether he can notice an individual creature's needs without treating his observation as automatic authority over it.
 
 **Status boundary:** The aftermath scenes, the instructor, peer, sibling interaction, beast-handling exercise, beast behaviour, dialogue and outcomes are proposals only. No new character identity, beast species, contract mechanic, family incident or plot event is canon. See Sections 19–20 of the Protagonist Development Blueprint for the full development record.
+
+
+### 13.6 Responsibility under pressure — uncooperative beast proposal
+
+**Status:** Editorial scene proposal only; not canon. In a follow-on test to the combined exercise, the protagonist is personally assigned a modest handling task. The beast refuses to move. His need to demonstrate competence makes him pull harder instead of observing the reason for its resistance. A stumble and fallen container startle the beast; he then notices it is shifting weight away from one leg. He stops, loosens the strap, steps back and asks for the beast to be checked. A handler identifies a possible abrasion requiring proper assessment; the protagonist does not diagnose it himself.
+
+**Character purpose:** This reverses the previous test. He had managed to contribute without taking over when his brother was responsible. Now, with his own competence under scrutiny, he initially prioritises control over understanding. His pride interferes with his ability to use the observational strength he already possesses.
+
+**Outcome proposal:** The task remains unfinished, another handler assesses the beast, and the protagonist must acknowledge the mess he caused. A later encounter should not restore the beast's trust immediately: it withdraws, and he waits rather than forcing contact. This is an attempt at changed behaviour, not proof of forgiveness or a completed bond.
+
+**Arc position:** Stage 3 remains dominant; Stage 4 begins to emerge. He has felt a consequence caused by his behaviour but may still rationalise that he was expected to complete the task.
+
+**Status boundary:** Beast identity, species, element, rank, injury, contract, assignment, instructor, handling method, dialogue and outcome remain unapproved. See Section 21 of the Protagonist Development Blueprint.
