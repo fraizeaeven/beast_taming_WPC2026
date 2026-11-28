@@ -334,3 +334,18 @@ His internal monologue is more candid than his speech, but should remain grounde
 The three scene drafts in the blueprint use temporary illustrative situations only. The mother's wrist injury, the father's comparison and written praise, the peer, and the damaged practice beast are not established story events. No peer identity, dialogue line or scene placement is canon until separately approved by the author.
 
 **Webnovel readability target:** Direct, phone-friendly prose; distinct relationship-specific dialogue; concise internal monologue tied to action; emotional subtext without explaining every beat; and scene-level movement. These are craft targets, not rigid word-count or chapter formulas.
+
+
+## 15. Protagonist loss-of-control voice test — proposal
+
+> **Status:** Editorial proposal only. The three stress-test scenes are not canon events. See `docs/PROTAGONIST_DEVELOPMENT_BLUEPRINT.md`, Section 18, for the full scenes and analysis.
+
+The voice test explores three distinct pressure responses:
+
+- **Mother publicly humiliated:** anger breaks through his polite mask. His protective instinct risks becoming controlling, and he may hurt the person he intends to defend.
+- **Father chooses another son:** he remains outwardly formal, but his questions expose his longing for recognition and his sensitivity to comparison.
+- **Peer discovers a hidden personal object or vulnerability:** shame and fear make him defensive; he may treat curiosity as betrayal and damage a friendship without evidence.
+
+The scenes demonstrate different forms of losing control: outward rupture, inward rupture and relational rupture. They are not interchangeable anger beats.
+
+All incidents, dialogue, the hidden ribbon, the training decision and the peer remain illustrative. No new character identity, family event, object history, relationship history or plot event is canon unless the author separately approves it.
