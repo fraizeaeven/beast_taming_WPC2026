@@ -1001,3 +1001,382 @@ This matrix is a guide, not a rigid rule. Avoid making every relationship scene 
 
 Before drafting scenes, decide which relationship should first reveal each trait to the reader. A strong progression would introduce his memory through a small personal detail, his unusual questions through an ordinary disagreement, and his incongruent smile during a moment when the reader expects a different emotional response. The first beast relationship can later challenge the assumptions behind all three traits.
 
+
+
+## 17. Dialogue and internal-monologue voice test — editorial proposal
+
+> **Status:** Three illustrative voice-test scenes for author review. They are not canon events. The mother’s wrist, the father's comparison, the peer, the damaged practice beast and the training-yard exchange are temporary scene devices. No peer identity or relationship is established.
+
+### 17.1 Core voice direction
+
+The protagonist is sixteen. His voice should sound like a perceptive teenager, not an adult philosopher or a permanently cryptic strategist.
+
+- **Spoken baseline:** Courteous when necessary, observant, economical, occasionally dry. He often asks a practical question that carries a second, emotional meaning.
+- **Internal voice:** More candid than his speech, but not constantly poetic. He notices concrete details, recalls relevant words or behaviour, then makes an interpretation that may be incomplete or wrong.
+- **Memory:** He remembers selected details with unusual clarity, especially details connected to people and promises. This is not perfect recall; emotion can distort what he thinks a detail means.
+- **Questions:** Some are genuinely curious, some playful, some defensive. Not every question should sound profound.
+- **Smile:** Selective. It may conceal hurt, worry or embarrassment, but it can also be a genuine smile. Do not attach it to every emotional beat.
+- **Age and rhythm:** Let him joke, misunderstand, get impatient, say something awkward, and occasionally fail to find the right words.
+
+### 17.2 Scene A — With his mother
+
+*Voice emphasis: warmth, familiarity, small observations, concern hidden inside ordinary conversation.*
+
+The sound of the spoon against the bowl stopped when he entered.
+
+His mother looked up. “You’re late.”
+
+“Only by a little.”
+
+“Your food is cold.”
+
+“I noticed.”
+
+“Then why are you standing there?”
+
+He pulled out a chair. “I was waiting for you to tell me it was cold.”
+
+She gave him a look. “Do you want me to warm it up?”
+
+“No. I want you to sit down.”
+
+“I have things to do.”
+
+“You’ve been stirring the same pot for ten minutes.”
+
+Her hand paused.
+
+He glanced at the cloth wrapped around her wrist. The knot was different from the one she usually tied. Too tight. She had probably done it in a hurry.
+
+“Does it hurt?” he asked.
+
+“It’s nothing.”
+
+“That wasn't my question.”
+
+She sighed. “A little.”
+
+He reached for the bowl and began eating. “Then you should sit.”
+
+“And let you eat alone?”
+
+“You’ve watched me eat for sixteen years. I think I can manage one meal without supervision.”
+
+A small laugh escaped her.
+
+Good. She was laughing.
+
+But she still hadn't sat down.
+
+“Mother.”
+
+“I said it's fine.”
+
+He smiled.
+
+It was the sort of smile that usually made her stop asking questions. Unfortunately, she had known him since before he learned how to use it.
+
+“Don't smile at me like that,” she said.
+
+“Like what?”
+
+“Like you're about to do something foolish.”
+
+“I haven't decided yet.”
+
+“That is not reassuring.”
+
+He pushed the bowl towards her. “Eat with me. That's all.”
+
+She studied him before finally taking the chair opposite him.
+
+He returned to his food. He wanted to ask who had made her work until her wrist hurt. Instead, he asked, “Did you put more salt in this?”
+
+“No.”
+
+“Then why does it taste different?”
+
+“Perhaps your tongue has become troublesome.”
+
+“Perhaps the cook has.”
+
+She laughed again. This time, he let himself smile properly.
+
+At least she was sitting down.
+
+Then she reached for the bowl, and he noticed her fingers tremble.
+
+He remembered that, too.
+
+**Voice note:** His questions become observations disguised as ordinary conversation. He wants to protect her, but the scene should also show that he wants to remain her child and be cared for. The smile conceals worry; it is not a permanent tic.
+
+### 17.3 Scene B — With his father
+
+*Voice emphasis: formal restraint, exact wording, questions that test the rules by which he is judged.*
+
+His father placed the report on the table.
+
+“Your older brother completed the task without assistance.”
+
+The boy looked at the report, then at his father.
+
+“Was he given the same instructions?”
+
+His father's eyes narrowed. “What does that have to do with anything?”
+
+“I was only asking.”
+
+“Then ask something useful.”
+
+He lowered his gaze. “Yes, Father.”
+
+Silence settled over the room.
+
+He remembered the previous report, too. His brother had been praised for finishing quickly. He had been criticised for taking too long, even though their tasks had been different.
+
+He could point that out.
+
+He could ask whether the result mattered more than the conditions.
+
+He could ask why his father kept measuring him against someone else.
+
+But he knew how the conversation would end.
+
+“Do you have anything to say?” his father asked.
+
+The boy's mouth curved into a small smile.
+
+“No, Father. I understand.”
+
+“Do you?”
+
+“I understand that you are satisfied with his performance.”
+
+“That was not what I asked.”
+
+“Then I’m afraid I don't understand the question.”
+
+His father stared at him.
+
+The smile remained, but his fingers tightened around the edge of the report.
+
+He should stop. He knew he should stop.
+
+But one question had been sitting in his throat for too long.
+
+“Father, if I complete the same task, will you judge me by the result?”
+
+“Of course.”
+
+“Even if I take longer?”
+
+“If the result is worth the time.”
+
+“And if someone else finishes first?”
+
+His father leaned back. “Must everything be a competition?”
+
+The boy's smile faded for half a second.
+
+*You are the one who keeps showing me the scoreboard.*
+
+He swallowed the thought.
+
+“No, Father.”
+
+“Then stop behaving as though every decision is an insult.”
+
+“Yes, Father.”
+
+He collected the report.
+
+At the door, his father's voice stopped him.
+
+“Your last result was acceptable.”
+
+The boy turned.
+
+Acceptable.
+
+Not good. Not impressive. Just acceptable.
+
+He nodded politely. “I’ll try to make the next one better.”
+
+Outside, he looked down at the report. His father had written one note in the margin.
+
+*Improved control.*
+
+He read it once.
+
+Then again.
+
+It was only two words.
+
+He hated that he wanted to keep them.
+
+**Voice note:** With his father, he becomes more formal and precise. His questions test the assumptions behind his father's judgement. The contradiction is that he claims not to care, yet stores two words of praise as if they were precious. His interpretation of his father's words may be biased; memory records the words, not necessarily their full meaning.
+
+### 17.4 Scene C — With a peer
+
+*Voice emphasis: quicker banter, playful challenges, less guardedness, and room to behave like an ordinary sixteen-year-old.*
+
+“Move.”
+
+The boy looked at the teenager standing beside the training yard.
+
+“Good morning to you, too.”
+
+“You're standing in my place.”
+
+He glanced at the empty ground around them. “I didn't realise you owned the entire yard.”
+
+“I was here first.”
+
+“Then you should have marked it.”
+
+“With what?”
+
+“Your name. A flag. Perhaps a small fence.”
+
+The other boy rolled his eyes. “Are you always this annoying?”
+
+“Only when people make it easy.”
+
+A wooden practice beast lay between them, one of its legs bent at an awkward angle.
+
+The other boy crouched and picked it up. “You broke it.”
+
+“I didn't.”
+
+“You were the last one using it.”
+
+“That doesn't mean I broke it.”
+
+The protagonist crouched beside him. He examined the damaged leg, then turned the toy over.
+
+“Who repaired it last?”
+
+“What?”
+
+“The leg. Who repaired it last?”
+
+“I don't know.”
+
+“There's a different nail here.”
+
+The other boy frowned. “So?”
+
+“So it was already repaired once. Look.”
+
+He pointed to the older nail holes.
+
+“Maybe.”
+
+“Definitely. Unless the wood grew extra holes overnight.”
+
+“Can you stop talking and fix it?”
+
+“Can you stop blaming me and hold this?”
+
+The other boy hesitated, then held the leg in place.
+
+“Don't move.”
+
+“I’m not moving.”
+
+“You're breathing on it.”
+
+“Should I stop breathing?”
+
+“That would make this easier.”
+
+The other boy snorted.
+
+The protagonist adjusted the joint. The wood had split too close to the old nail.
+
+“Why do you remember such useless things?” the other boy asked.
+
+He kept his eyes on the joint.
+
+“Because someone always says they don't matter until they need them.”
+
+The other boy looked at him.
+
+“That sounded almost wise.”
+
+“Don't spread it around. I have a reputation.”
+
+He pushed the nail into place. The leg held.
+
+“There.”
+
+The other boy tested the toy. “Not bad.”
+
+“Try not to break it again.”
+
+“I told you I didn't break it.”
+
+“Then you have nothing to worry about.”
+
+The other boy shook his head, but he was smiling now.
+
+As they stood, he asked, “Are you coming to the next training session?”
+
+The protagonist brushed dust from his hands. “Why?”
+
+“Because I need someone to spar with.”
+
+“I'm not particularly strong.”
+
+“I know.”
+
+“Then why ask me?”
+
+The other boy shrugged. “You notice things.”
+
+The protagonist looked at him for a second. That was not the answer he expected.
+
+He smiled, and this time he did not use it to hide anything.
+
+“Fine. But if you lose, don't blame the wooden beast.”
+
+**Voice note:** With a peer, he gets to be sixteen: he teases, makes silly suggestions and enjoys a small verbal victory. His memory makes him useful without turning him into a miniature strategist. The peer notices a strength his family may overlook.
+
+### 17.5 Cross-scene consistency test
+
+| Element | Mother | Father | Peer |
+|---|---|---|---|
+| Speech | Familiar, softer, lightly teasing | Formal, measured, precise | Quick, playful, challenging |
+| Questions | “What are you not telling me?” beneath ordinary questions | Tests fairness, standards and judgement | Curious or teasing; sometimes practical |
+| Memory | Routines and small changes | Exact praise, criticism and comparisons | Details others overlook |
+| Smile | Conceals worry, then becomes genuine | Conceals disappointment and longing | More freely playful |
+| Inner voice | Wants to care and be cared for | Wants approval while denying it | Enjoys being accepted for his own strengths |
+| Main risk | Mistaking protection for deciding for her | Treating every exchange as an examination | Turning every conversation into a contest |
+
+### 17.6 Editorial assessment and revision guardrails
+
+The three scenes preserve one recognisable mind while changing his social behaviour. His memory is the connective thread; the relationship determines what he notices and why it matters. His questions change from care, to testing judgement, to playful curiosity. His smile changes from concealment to controlled politeness to genuine amusement.
+
+**Keep:**
+- The practical detail before the emotional interpretation.
+- The gap between what he says and what he privately wants.
+- The contrast between formal speech with his father and relaxed banter with a peer.
+- The fact that he can be funny without every joke being a defence mechanism.
+
+**Revise if repeated too often:**
+- Do not make every exchange end with a clever comeback.
+- Do not let every question expose a deep truth.
+- Do not repeat “he remembered that, too” as a catchphrase.
+- Do not make the smile appear in every scene or at every moment of pain.
+- Do not make his internal monologue explain the meaning of every line. Allow readers to infer subtext.
+- Avoid giving him perfect deductions from tiny clues. His memory is strong, but his conclusions can be wrong.
+
+**Webnovel readability target:** Keep the prose direct and easy to follow on a phone, alternate dialogue with concrete action and concise interiority, and let each scene turn on a small emotional change. The scenes are voice tests, not full chapter hooks; a published chapter should connect this character work to an immediate external goal or problem.
+
+### 17.7 Decision status
+
+- The three approved personality traits remain the foundation.
+- These scene drafts are proposals, not canon dialogue or events.
+- The mother's wrist injury, the father's specific remark, the report, the peer and the practice-beast repair are illustrative only.
+- The protagonist's name, peer's identity, exact family history and placement of these scenes in the novel remain undecided.
+- Author review is required before any sample dialogue is treated as a definitive voice rule.
