@@ -1980,3 +1980,144 @@ Together, they reveal that his memory, questions and smile are not magical solut
 - No public insult, training selection, sibling comparison, ribbon history, peer identity or friendship event has been approved.
 - The scenes test different expressions of the protagonist's established wound, defensive armour and moral danger.
 - Author approval is required before any of these incidents or exact dialogue is carried into the manuscript.
+
+
+## 19. Aftermath of the three loss-of-control incidents — editorial proposal
+
+> **Status:** All three aftermaths are proposals, not canon events. They continue the three voice stress tests in Section 18. No dialogue, object, peer identity or incident has been approved.
+
+The aftermaths reveal what the protagonist does after discovering that his behaviour has hurt someone. His first instinct is not immediate transformation; he protects his self-image and rationalises the behaviour.
+
+### 19.1 Mother — guilt disguised as righteousness
+
+After publicly defending his mother in a way that also undermines her agency, he tells her she should not have allowed the insult. She challenges the assumption beneath his intervention: he has mistaken her decision not to retaliate for helplessness. She tells him that he can stand beside her rather than always standing in front of her.
+
+He wants to apologise but offers only an incomplete "I understand." His mother recognises that he does not yet understand. She does not instantly forgive or soothe him.
+
+- **Automatic response:** Replays the insult and becomes angry again.
+- **Interpretation:** "I was only trying to protect her."
+- **Mixed emotion:** Guilt, helplessness, anger and fear of seeing her diminished.
+- **Physical/visible expression:** Stiff fingers, tight jaw, avoiding her gaze; no single physical cue is mandatory.
+- **Choice:** Gives an incomplete apology rather than admitting the full harm.
+- **Consequence:** His mother knows he loves her but remains disappointed that he has not respected her agency.
+- **Arc position:** Dominantly Stage 3. He feels the harm but still believes his original anger was justified.
+
+### 19.2 Father — rejection converted into ambition
+
+After his father chooses another son for an opportunity, the protagonist returns to training before sunrise and pushes himself beyond sensible limits. An instructor notices that his grip is failing and asks why he is training. The protagonist can answer with the task ("to improve") but cannot explain the deeper purpose.
+
+He continues training. The instructor does not deliver a motivational speech, and the father does not appear to reward the overwork.
+
+- **Automatic response:** Trains harder after feeling rejected.
+- **Interpretation:** "If I become good enough, he will have to notice."
+- **Mixed emotion:** Envy, humiliation, longing, determination and uncertainty.
+- **Physical/visible expression:** Shaking fingers, a sore palm and controlled breathing.
+- **Choice:** Continues despite recognising the strain.
+- **Consequence:** His ambition grows while the reason behind it becomes harder to ignore.
+- **Arc position:** Stage 2 moving towards Stage 3. He recognises the exhaustion but still believes the answer is to become more valuable.
+
+**Editorial guardrail:** The father's choice must not automatically be unfair, and the other son must not automatically be a villain. The father should not reward this scene with convenient praise.
+
+### 19.3 Peer — fear disguised as indifference
+
+After the peer discovers a hidden vulnerability, the protagonist watches for signs of rejection and asks whether the peer has told anyone. The peer challenges him for treating him as guilty of something he has not done. The protagonist makes a limited apology: he admits that he assumed the peer would tell others.
+
+The peer does not instantly restore the friendship or become a perfect therapist. The interaction remains awkward.
+
+- **Automatic response:** Monitors the peer's behaviour for signs of rejection.
+- **Interpretation:** "He knows now. Things will not be the same."
+- **Mixed emotion:** Shame, fear, loneliness and regret.
+- **Physical/visible expression:** Tight fingers, rubbing his thumb against a strap, guarded expression.
+- **Choice:** Offers an incomplete but genuine apology.
+- **Consequence:** The door to the friendship remains open, but trust is not instantly repaired.
+- **Arc position:** Stage 3 moving towards Stage 4. He begins to consider that his suspicion may create the distance he fears.
+
+### 19.4 Uneven progression is intentional
+
+The protagonist does not advance through all relationships at the same speed:
+- With his mother, he feels guilt but still defends his original reaction.
+- With his father, he remains caught in achievement as a route to recognition.
+- With his peer, he makes a small attempt to repair harm.
+
+Do not force a uniform stage label across the whole character. A person can make progress in one relationship and regress in another.
+
+### 19.5 Shared pattern
+
+The three aftermaths express one underlying belief and three defensive strategies:
+
+- **Misbelief:** "If I become valuable enough, nobody will be able to disregard me."
+- **With loved ones:** He may try to control situations in the name of protection.
+- **With authority:** He may convert rejection into compulsive achievement.
+- **With peers:** He may test loyalty or assume betrayal before it happens.
+
+The unintended costs are control mistaken for care, ambition mistaken for worth, and suspicion that damages genuine connection.
+
+The truth he may eventually need to accept is not that he must stop wanting recognition or connection. It is that his worth cannot depend on becoming impossible to discard.
+
+---
+
+## 20. Combined pressure test — the beast-handling exercise
+
+> **Status:** Editorial scene proposal only. It is not a canon event. The beast, its behaviour, the sibling's assignment, the instructor, the friend's presence, and all dialogue remain illustrative.
+
+### 20.1 Scenario design
+
+A routine beast-handling exercise is assigned to another son. The protagonist is present as an assistant while his father observes. During the exercise, the protagonist notices that the beast repeatedly reacts when a handler raises an arm and that its right foreleg shifts whenever pressure is applied on that side.
+
+The protagonist wants to intervene for two reasons that he has difficulty separating:
+1. He believes the handling is making the beast distressed.
+2. He sees an opportunity to prove his competence to his father.
+
+His mother has previously advised him not to interfere unnecessarily. His friend notices that he is about to take over.
+
+### 20.2 The critical choice
+
+The protagonist initially crosses the boundary and reaches towards the restraint. He sees the beast's fear and hesitates. His friend tells him that he is no longer looking at the beast but trying to take over.
+
+The protagonist then explains the observable pattern: the beast shifts its right foreleg when pressure is applied to that side. His brother, who remains responsible for the exercise, chooses to ease the pressure. The beast gradually settles.
+
+The protagonist contributes useful information without taking control of the exercise.
+
+### 20.3 Imperfect outcome
+
+The brother later says that the protagonist should have explained what he noticed instead of simply ordering him to change his actions. The protagonist is irritated because he believes he was right, but the criticism identifies a real flaw in how he communicates.
+
+The friend recognises that he did not grab the restraint, but does not praise him extravagantly. The father does not immediately reward him or offer praise. The protagonist still wonders whether his father noticed.
+
+His final thought remains attached to the old belief: if he had handled the beast himself, his father might have noticed him.
+
+### 20.4 Character analysis
+
+| Pressure | First impulse | Actual choice |
+|---|---|---|
+| Need for recognition | Take over and prove himself | Gives useful information without taking responsibility away |
+| Resistance to loss of control | Grab the restraint | Stops and observes |
+| Fear of being overlooked | Become the centre of the exercise | Allows his brother to act on his observation |
+| Fear of peer rejection | Reject criticism | Listens despite irritation |
+
+**Key behavioural evidence:** His growth is shown when he stops reaching for the restraint. The scene is not a complete victory: his motivation remains mixed, his need for recognition remains active, and he still resents being overlooked.
+
+### 20.5 Arc position
+
+Stage 3 remains dominant. Stage 4 begins to emerge as a possibility, but he has not embraced change. His final thought shows that the old belief is still active.
+
+### 20.6 Beast-taming thematic connection
+
+The beast should be an individual with its own temperament, instincts, fears, preferences and limitations. Its behaviour must have a practical cause; it should not exist merely as a symbol of the protagonist.
+
+The subtle thematic connection is:
+- He notices what others overlook.
+- He initially believes noticing gives him the right to take control.
+- He begins to learn that understanding something does not automatically give him authority over it.
+
+**Thematic proposition:** Understanding a creature is not the same as owning its will.
+
+Do not turn every beast into a psychological metaphor. Its independent needs and behaviour must remain real within the world.
+
+### 20.7 Editorial guardrails
+
+- The brother may resent being corrected publicly while later recognising that the observation was useful.
+- The father should not reward the protagonist immediately.
+- The friend must not become a flawless guide or therapist.
+- The protagonist's correct observation does not make his manner of speaking automatically correct.
+- No specific beast species, elemental affinity, rank, contract, injury or family assignment is established by this exercise.
