@@ -303,3 +303,17 @@ On 2026-11-29, the author selected and approved three distinctive traits for the
 **Status boundary:** The author has approved the selection and core direction of these three traits. Their precise causes, triggers, frequency, scene manifestations and changes across the seven-stage arc remain open for further development. The traits must not be used to imply a mental disorder. Do not make his memory infallible, his questions constantly philosophical or his smile a repetitive gimmick.
 
 **Detailed development record:** See [Section 15 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#15-selected-distinctive-personality-traits--author-approved-direction) for the full treatment, strengths, costs, examples and execution guardrails.
+
+### 13.4 Relationship behaviour profile — proposal, not canon
+
+A relationship-focused development proposal explores how the protagonist's three author-approved traits may appear differently with his mother, father, siblings, strangers, a possible friend, authority figures and a future beast.
+
+- With his mother, detailed memory may express care and vigilance, questions may seek to understand what she does not say, and a mistimed smile may conceal worry.
+- With his father, memory may preserve praise and criticism, questions may test strength-first assumptions, and a polite smile may conceal disappointment or longing for recognition.
+- With siblings, memory may preserve shared history and slights, questions may expose contradictions, and the smile may conceal hurt or envy. Sibling identities and motives remain undecided.
+- With strangers, attentiveness and unusual questions may create curiosity or social discomfort while the smile conceals caution.
+- With a genuine friend, memory and questions may become more playful, while trust remains difficult because he may test whether he is remembered in return. No friend character is established.
+- With authority figures, he may remember exact instructions and question the difference between obedience and responsibility.
+- With a future beast, he may notice its preferences and limits, question whether compliance means acceptance, and gradually learn not to project his own experiences onto another individual.
+
+**Status:** These are editorial proposals for relationship expression, not canon events or established relationships beyond those already in the Story Bible. No new sibling, friend, authority figure, first beast, species, contract mechanic or scene has been selected. See [Section 16 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#16-relationship-behaviour-profile--editorial-proposal) for the detailed examples, conflicts, flaws and writing rules.
