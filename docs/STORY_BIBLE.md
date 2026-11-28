@@ -378,3 +378,14 @@ The protagonist's three loss-of-control tests have been extended into aftermath 
 **Arc position:** Stage 3 remains dominant; Stage 4 begins to emerge. He has felt a consequence caused by his behaviour but may still rationalise that he was expected to complete the task.
 
 **Status boundary:** Beast identity, species, element, rank, injury, contract, assignment, instructor, handling method, dialogue and outcome remain unapproved. See Section 21 of the Protagonist Development Blueprint.
+
+
+### 13.7 Follow-up encounter — patience without guaranteed trust
+
+**Status:** Editorial scene proposal only; not canon. After the handling failure, the protagonist returns to the same illustrative beast. It shifts away when he approaches. He stops himself from reaching for it, leaves feed where the handler indicates, and steps back. The beast later eats while he is at a distance. This is only an observable behaviour, not forgiveness, trust or a bond.
+
+**Character purpose:** He wants reassurance that the previous mistake has been repaired. His growth is shown not by the beast approaching him, but by his willingness to respect its distance even when that disappoints him. His motives remain mixed; he may still hope patience will earn approval.
+
+**Arc position:** Stage 4 begins to emerge through deliberate effort, but Stage 5 is not yet established. He has not fully grasped the wider cost of refusing to change.
+
+**Status boundary:** The beast, location, feeding routine, dialogue and behaviour remain illustrative. No recovery status, species, temperament, trust level, contract or bond is established. See Section 22 of the Protagonist Development Blueprint.
