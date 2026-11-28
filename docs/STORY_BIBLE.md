@@ -280,3 +280,12 @@ The protagonist must not be reduced to a perfect underdog. He may feel envy, res
 The next editorial proposal explores a protagonist who is courteous, observant, quietly competitive, dryly humorous and stubbornly self-reliant. His public composure may conceal a private sensitivity to status, recognition and unequal treatment. Possible flaws include keeping an invisible ledger of slights, assuming kindness has a price, rejecting help to preserve dignity and testing loyalty indirectly.
 
 **Status:** These are personality proposals for author review, not established character facts. His voice, habits, non-combat competence, interests, humour and conflict style remain undecided. The detailed proposal and illustrative voice test are recorded in `docs/PROTAGONIST_DEVELOPMENT_BLUEPRINT.md`.
+
+
+### 13.2 Ordinary personality and opening objective — proposal, not canon
+
+The protagonist's everyday personality and first-chapter objective are being developed before the epic plot. The current editorial proposal tests a courteous but not saintly sixteen-year-old with dry situational humour, practical interests, selective openness and a tendency to interpret kindness through the fear of owing someone.
+
+**Recommended opening objective (proposal):** He wants to be trusted with one modest, visible responsibility in the family's ordinary beast-related routine. The proposed opening incident tests whether he protects that opportunity or accepts a modest personal cost to challenge an unfair outcome. No exact task, incident, victim, beast, location or event has been approved.
+
+**Editorial status:** Variant A (earning a practical responsibility) is the recommended opening engine; it remains a proposal. His hobbies, harmless weakness, sensory preferences, social habits and the exact first meaningful decision remain unresolved. See [Section 14 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#14-ordinary-personality-daily-life-and-opening-engine--editorial-proposal) for the full breakdown and alternatives.
