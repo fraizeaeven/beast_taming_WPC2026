@@ -1380,3 +1380,603 @@ The three scenes preserve one recognisable mind while changing his social behavi
 - The mother's wrist injury, the father's specific remark, the report, the peer and the practice-beast repair are illustrative only.
 - The protagonist's name, peer's identity, exact family history and placement of these scenes in the novel remain undecided.
 - Author review is required before any sample dialogue is treated as a definitive voice rule.
+
+
+## 18. Voice stress test — three loss-of-control scenes
+
+> **Status:** Editorial proposal for author review. These are illustrative scenes, not canon events. The public humiliation, father's selection decision, training invitation, mother's ribbon, and peer's discovery are temporary scene devices. No sibling or peer identity, specific family incident, object history or scene placement is established.
+
+### 18.1 Purpose of the test
+
+The previous voice test examined how the protagonist speaks when he can manage his emotions. This test examines what happens when his usual defences begin to fail.
+
+The three triggers should produce different forms of loss of control:
+
+1. **Mother humiliated in public:** anger escapes before he can calculate the consequences. His protective instinct becomes controlling, and he risks hurting the person he means to defend.
+2. **Father openly chooses another son:** his need for approval becomes visible despite his attempt to suppress it. He does not necessarily shout; his restraint becomes strained and transparent.
+3. **Peer discovers a private object or vulnerability:** shame and fear make him defensive. He treats curiosity as danger and may damage a relationship without evidence of betrayal.
+
+The aim is not to make him explode in every scene. Loss of control can be loud, quiet, or relational.
+
+### 18.2 Scene A — The line he shouldn't have crossed
+
+*Trigger: Someone humiliates his mother in public.*
+
+The courtyard was crowded when the servant dropped the tray.
+
+Porcelain shattered against the stone.
+
+A few people turned. Most did not bother.
+
+The woman who had been speaking to his mother looked down at the mess, then at her.
+
+“Perhaps you should teach your servants to be more careful,” she said. “Or is that too much to expect from someone who cannot even manage her own cultivation?”
+
+A few quiet laughs followed.
+
+His mother lowered her eyes.
+
+“It was an accident,” she said. “I'll make sure it is cleaned.”
+
+“How generous of you.”
+
+The boy stopped walking.
+
+He had heard insults before. He knew the difference between an insult meant to provoke and one meant to remind someone of their place.
+
+This one was meant to do both.
+
+His gaze moved to his mother's hand. She had curled her fingers into her sleeve. The same hand that used to guide a beast through a difficult training exercise. The same hand that now trembled when the weather turned cold.
+
+He remembered the woman's words.
+
+*Cannot even manage her own cultivation.*
+
+His stomach tightened.
+
+Don't.
+
+His mother had told him not to make trouble. Not here. Not in front of these people.
+
+He took one step forward.
+
+“That's enough.”
+
+The woman turned. “What did you say?”
+
+He smiled.
+
+It was a small, polite smile. The kind he used when he wanted people to underestimate how much they had irritated him.
+
+“I said that's enough.”
+
+“Do you know who you're speaking to?”
+
+“No.”
+
+His eyes moved briefly to her clothes, then back to her face.
+
+“Should I?”
+
+The laughter stopped.
+
+His mother caught his sleeve. “Come. We should go.”
+
+He felt her fingers tighten.
+
+He should listen.
+
+He knew that.
+
+But the woman looked at his mother and smiled.
+
+“Your son has quite a mouth. Perhaps you should teach him some manners before he embarrasses you further.”
+
+Something inside him snapped.
+
+“Don't speak about her as if she's the one who should be ashamed!”
+
+His voice rang across the courtyard.
+
+For one heartbeat, nobody moved.
+
+He had not meant to shout.
+
+His throat felt raw. His chest rose too quickly. His fingers were trembling, and he hated that everyone could see it.
+
+The woman stared at him.
+
+“Have you forgotten your place?”
+
+“No.”
+
+The answer came too quickly.
+
+He stepped forward again.
+
+“I know exactly where I stand.”
+
+His mother pulled his sleeve harder.
+
+“Enough,” she whispered.
+
+He looked at her.
+
+Her expression was not anger.
+
+It was fear.
+
+That hurt more than the insult.
+
+The boy's mouth opened, but no words came out.
+
+The woman gave a cold laugh. “Take him away before he causes another scene.”
+
+He wanted to say something else. Something that would make her regret every word.
+
+Instead, he let his mother lead him away.
+
+They had barely reached the corridor when she stopped.
+
+“Why did you do that?”
+
+He looked at her.
+
+“Because she insulted you.”
+
+“I know what she said.”
+
+“Then why did you let her?”
+
+His mother flinched.
+
+The words had left his mouth before he understood them.
+
+He felt the mistake immediately. His anger had not disappeared; it had simply turned around and found someone else to hurt.
+
+“Mother, I—”
+
+“You think I wanted to stand there and listen?”
+
+He lowered his eyes.
+
+She looked away.
+
+For the first time that afternoon, he had no question to ask.
+
+He had defended her in front of everyone.
+
+And somehow, he had made her feel smaller.
+
+**Voice and character assessment:** His anger breaks through his polite mask. The important failure is not merely shouting; it is that he mistakes his mother's restraint for helplessness and then blames her for it. His protective instinct becomes controlling. This is an early warning of the moral danger in his character arc.
+
+### 18.3 Scene B — The son his father chose
+
+*Trigger: His father openly chooses another son over him.*
+
+The training hall was quiet.
+
+Three boys stood before the patriarch.
+
+On the table lay two cultivation manuals and a sealed invitation to the family training grounds.
+
+His father looked at the older son.
+
+“You will attend the advanced training session.”
+
+The older boy bowed. “Yes, Father.”
+
+“You have shown good progress. Do not waste this opportunity.”
+
+“I won't.”
+
+The protagonist stood beside him.
+
+He waited.
+
+His father picked up the second manual and handed it to another son.
+
+“You will assist the instructors. Observe carefully. You may be considered next season.”
+
+The protagonist looked at the remaining space on the table.
+
+There was nothing there.
+
+His father finally turned to him.
+
+“You may return to your regular exercises.”
+
+For a moment, he thought he had misunderstood.
+
+“Father?”
+
+“What is it?”
+
+“Am I not attending?”
+
+“You are not ready.”
+
+He looked at the invitation in his brother's hand.
+
+“May I ask what I failed to do?”
+
+His father frowned. “This is not a punishment.”
+
+“I didn't say it was.”
+
+“Then why are you questioning the decision?”
+
+The protagonist pressed his thumb against the side of his index finger.
+
+He remembered the last assessment. The extra hours he had spent practising. The instructor's comment that his control had improved.
+
+He remembered his father's two words.
+
+*Improved control.*
+
+He had thought they meant something.
+
+“Was my last assessment insufficient?” he asked.
+
+“Your performance was acceptable.”
+
+“Then what was missing?”
+
+“Your brother has demonstrated greater consistency.”
+
+The older boy remained silent.
+
+The protagonist looked at him.
+
+He did not hate his brother. Not exactly.
+
+He hated how easily the room seemed to make sense when his brother was standing in the right place.
+
+“Did he have to meet a different standard?” he asked.
+
+His father placed the invitation down.
+
+“Do not turn this into a comparison.”
+
+The protagonist let out a short laugh.
+
+It sounded wrong even to his own ears.
+
+“I'm not.”
+
+“Then behave accordingly.”
+
+He nodded.
+
+“Yes, Father.”
+
+He should have stopped there.
+
+But the words had already begun to burn.
+
+“You said my control had improved.”
+
+His father looked at him.
+
+“I did.”
+
+“Was that not enough?”
+
+“Enough for what?”
+
+“To be chosen.”
+
+The hall fell silent.
+
+His father studied him for a long moment.
+
+“You are not entitled to every opportunity simply because you have worked hard.”
+
+The boy's face grew warm.
+
+“I never said I was entitled.”
+
+“Then stop asking as though something has been taken from you.”
+
+His fingers curled.
+
+He wanted to tell his father that he had never been given much to begin with.
+
+He wanted to ask whether being born to the wrong mother meant he would always have to work twice as hard for half the recognition.
+
+Instead, he looked at the empty space on the table.
+
+“Would you have chosen me if I had done what he did?”
+
+His father stood.
+
+“That is enough.”
+
+The protagonist's smile returned.
+
+It was too wide. Too quick.
+
+“Of course.”
+
+He bowed.
+
+“Congratulations, Brother.”
+
+The older boy hesitated before returning the bow.
+
+The protagonist turned to leave.
+
+“Wait,” his father said.
+
+He stopped.
+
+“You will continue your regular training. Do not neglect it because of this.”
+
+He nodded without turning around.
+
+“Yes, Father.”
+
+He walked out of the hall.
+
+Only when the doors closed behind him did he realise his hands were shaking.
+
+He looked down.
+
+His nails had left small crescent marks in his palms.
+
+*I don't care.*
+
+He repeated it once.
+
+Then again.
+
+But the words did not sound convincing, even inside his own head.
+
+He remembered the invitation.
+
+The manual.
+
+His brother's name.
+
+And the empty space where his own name should have been.
+
+**Voice and character assessment:** This is a different kind of loss of control. He does not explode outwardly; his emotional restraint becomes increasingly transparent. The question “Would you have chosen me if I had done what he did?” exposes the real wound. The laugh and oversized smile are defensive, but they do not make him look invulnerable.
+
+### 18.4 Scene C — The thing he couldn't let anyone see
+
+*Trigger: A peer discovers something he has desperately tried to hide.*
+
+“What's that?”
+
+The protagonist froze.
+
+His hand moved instinctively over the small object on the bench.
+
+“Nothing.”
+
+His friend leaned closer.
+
+“That doesn't look like nothing.”
+
+“Then perhaps you should stop looking at it.”
+
+The other boy raised both hands.
+
+“Fine. I wasn't trying to steal it.”
+
+The protagonist glanced towards the door.
+
+Nobody else was in the storage room.
+
+He had chosen this place because people rarely came here. He had waited until the training yard emptied before taking out the object.
+
+It was a small, worn piece of cloth.
+
+His mother's old training ribbon.
+
+The fabric had faded. One edge had been carefully stitched where it had begun to tear.
+
+He had found it among her belongings months ago.
+
+He kept it hidden.
+
+Not because it was valuable.
+
+Because it reminded him of a time when people spoke of his mother with respect.
+
+His friend pointed at it.
+
+“Is that your mother's?”
+
+The protagonist's stomach dropped.
+
+“Why would you ask that?”
+
+“Because I've seen her wear something similar.”
+
+“Then you already know.”
+
+His friend frowned.
+
+“Know what?”
+
+“That it's hers.”
+
+“I was just asking.”
+
+“Then stop.”
+
+His voice came out sharper than he intended.
+
+His friend stepped back.
+
+The protagonist folded the cloth and pushed it into his sleeve.
+
+“Are you hiding it because you're embarrassed?”
+
+The question struck harder than it should have.
+
+His face went hot.
+
+“Don't pretend you understand.”
+
+“I didn't say I understood.”
+
+“You don't have to.”
+
+“Then why are you angry?”
+
+He looked at his friend.
+
+For once, he had no clever answer.
+
+The other boy glanced at his sleeve.
+
+“Is it because people talk about your mother?”
+
+The protagonist's jaw tightened.
+
+“Don't.”
+
+“I wasn't making fun of her.”
+
+“I said don't!”
+
+His voice cracked across the room.
+
+The silence that followed was unbearable.
+
+His friend stared at him.
+
+The protagonist could hear his own breathing. Too fast. Too loud.
+
+He hated the way his chest felt. Hated that his eyes were beginning to sting.
+
+He turned away.
+
+“Forget it.”
+
+“I'm not going to tell anyone.”
+
+The words made him turn back.
+
+“Why should I believe you?”
+
+His friend looked genuinely confused.
+
+“Because I'm your friend?”
+
+The protagonist laughed once.
+
+A short, bitter sound.
+
+“People say that easily.”
+
+“I'm not people.”
+
+“You're still someone who can leave.”
+
+The moment the words escaped, he wished he could pull them back.
+
+His friend went quiet.
+
+The protagonist stared at him.
+
+He had wanted to hide the ribbon.
+
+Instead, he had exposed something much worse.
+
+His fear.
+
+His friend finally spoke.
+
+“You think I would tell everyone about something that matters to you?”
+
+The protagonist looked away.
+
+“I don't know.”
+
+“Then ask me instead of deciding what I'll do.”
+
+He said nothing.
+
+The other boy walked towards the door, then stopped.
+
+“For what it's worth, I think it's nice that you kept it.”
+
+The door closed behind him.
+
+The protagonist remained still.
+
+He slowly pulled the ribbon from his sleeve.
+
+His thumb moved over the old stitching.
+
+He remembered his mother repairing it. He remembered her saying that a torn thing could still be useful.
+
+He had never asked her why she kept it.
+
+Now he wondered whether she had kept it for the same reason he had.
+
+He sat down.
+
+The ribbon rested in his palm.
+
+He wanted to run after his friend.
+
+He wanted to apologise.
+
+But another thought came first.
+
+*What if he really does tell someone?*
+
+His fingers closed around the cloth.
+
+He hated that the fear was still there.
+
+He hated even more that he had made someone who cared about him feel like a threat.
+
+**Voice and character assessment:** This is the most intimate loss of control. His anger is driven by shame and fear of exposure, not by an actual betrayal. He treats curiosity as danger and friendship as something that must be tested. The consequence is relational: he may damage a connection he needs.
+
+### 18.5 Comparison — three different failures of control
+
+| Element | Public humiliation | Father's choice | Peer discovers secret |
+|---|---|---|---|
+| Core emotion | Protective anger | Envy, longing, rejection | Shame, fear, vulnerability |
+| First bodily response | Stomach tightens; he steps forward | Thumb presses into finger; hands later shake | Hand covers object; face grows hot |
+| Speech under pressure | Louder, sharper, openly confrontational | Formal questions become painfully direct | Short commands, defensive accusations |
+| Smile | Polite mask before anger breaks through | Too-wide smile conceals disappointment | May disappear; bitter laugh replaces it |
+| Misinterpretation | Reads restraint as helplessness | Reads selection as proof of personal inadequacy | Reads curiosity as threat |
+| Harm caused | Makes his mother feel smaller | Exposes his longing and strains sibling relations | Makes a friend feel distrusted |
+| What he must confront | Protection can become control | Approval is still governing his self-worth | Fear can make him reject genuine care |
+
+### 18.6 Editorial assessment
+
+The three scenes should not be treated as three interchangeable anger scenes.
+
+- **Scene A is an outward rupture:** he violates his usual restraint and then directs his anger at the wrong person.
+- **Scene B is an inward rupture:** he remains outwardly controlled but can no longer conceal the need underneath his questions.
+- **Scene C is a relational rupture:** he protects his vulnerability so aggressively that he wounds someone who has not betrayed him.
+
+Together, they reveal that his memory, questions and smile are not magical solutions to emotional pressure. They are habits and defences. Under stress, each can fail or become harmful.
+
+### 18.7 Revision and continuity guardrails
+
+1. Do not make every loss of control a shouting match. Vary volume, timing, speech and aftermath.
+2. Let the mother have a valid response to being defended in a way that humiliates or frightens her. She is not merely there to forgive him.
+3. Do not automatically portray the father as unfair simply because he chooses another son. The decision may have reasons; the protagonist's interpretation can be emotionally biased. The fairness of the decision remains undecided.
+4. Do not make the chosen brother a villain by default. His silence, discomfort or reaction should come from his own character, which has not yet been developed.
+5. The peer must not become a perfect therapist. He can be hurt, confused, impatient or unwilling to accept an immediate apology.
+6. The hidden ribbon is only an illustrative object. Its existence, history and meaning are not canon.
+7. Let the protagonist remember both the hurt and the moments of kindness. His memory should not become a ledger that only records injuries.
+8. Each scene needs a consequence that can carry forward. Do not reset the relationships to normal in the next chapter without acknowledgement.
+9. These scenes demonstrate pressure responses, not completed character growth. He may still rationalise his behaviour and repeat it.
+10. Preserve his age: he can be perceptive and emotionally complicated without having adult-level insight into every mistake.
+
+### 18.8 Decision status
+
+- The three approved personality traits remain the foundation.
+- All three scenes and their dialogue are proposals for author review, not canon.
+- No public insult, training selection, sibling comparison, ribbon history, peer identity or friendship event has been approved.
+- The scenes test different expressions of the protagonist's established wound, defensive armour and moral danger.
+- Author approval is required before any of these incidents or exact dialogue is carried into the manuscript.
