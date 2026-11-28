@@ -280,6 +280,7 @@ This is a thematic recommendation only. No first beast, species, rank, personali
 - Defensive behaviour: resistance to control and loss of agency.
 - Eventual moral dilemma: fear of becoming cruel or strength-obsessed.
 - The three layers are one connected arc: wound → armour → moral consequence.
+- Distinctive personality direction: primary trait of unusually detailed memory; secondary trait of asking strange questions that expose hidden assumptions; contradiction of smiling at emotionally incongruent moments. The core selection is author-approved; exact manifestations remain open.
 
 ### Proposed, not yet individually approved
 
@@ -644,3 +645,122 @@ The emotional truth is not that he secretly loves sacrificing himself. It is tha
 ### 14.13 Next development step
 
 Once the author responds to this proposal, lock only the selected personality details. Then design the opening sequence beat by beat: the ordinary routine, the immediate objective, the disruption, the protagonist's flawed interpretation, the choice, the consequence and the closing hook. Only after that should the first chapter be drafted.
+
+## 15. Selected distinctive personality traits — author-approved direction
+
+> **Status:** The author selected and approved these three traits on 2026-11-29. Their core direction and relationship are approved; exact scene manifestations, frequency, triggers and developmental changes remain open to refinement. These traits do not establish a clinical diagnosis.
+
+### 15.1 Primary trait — the boy who remembers everything
+
+He remembers details that other people consider too small to matter: the exact wording of a promise, a change in someone's usual behaviour, who was present when something happened, a detail someone mentioned casually, or the contradiction between what a person said today and what they said before.
+
+**What makes it distinctive:** His memory is not simply a convenient talent for recalling plot clues. He gives unusual weight to details because details help him understand people and anticipate how they may treat him. A forgotten promise may mean little to someone else; to him, it can become evidence about whether that person can be trusted.
+
+**Strengths this can create:**
+- He notices patterns and inconsistencies others overlook.
+- He can recall small preferences or facts that make someone feel unexpectedly seen.
+- He is difficult to deceive with a repeated story if he has reason to compare it with what came before.
+- He may remember the precise detail that changes how a situation is understood.
+
+**Costs and blind spots:**
+- He can keep old injuries alive by remembering them vividly.
+- He may treat a remembered detail as proof of someone's intention when it only proves what happened.
+- He can struggle to let a person change because the old version of that person remains present in his mind.
+- He may remember a slight more readily than a kindness, especially when he feels threatened.
+- His recall is not supernatural or infallible: memory can be selective, incomplete, emotionally coloured and mistaken.
+
+**Writing rule:** Do not make him recite an inventory of everything he notices. Let a remembered detail surface when it matters, sometimes unexpectedly. The reader should gradually realise that he has been carrying details forward.
+
+### 15.2 Secondary trait — the boy who asks strange questions
+
+His questions reveal that he does not accept the assumptions hidden inside ordinary words. He may ask about the difference between obedience and agreement, kindness and debt, strength and legitimacy, silence and consent, or fear and loyalty.
+
+For example, when someone says a beast has finally submitted, he might ask:
+
+> "How do you know it has accepted you? Maybe it has only learned that resisting hurts."
+
+The question is unusual because he examines the meaning beneath the accepted explanation. He is not asking merely to sound clever or provoke people. He genuinely wants to know whether the distinction people ignore is real.
+
+**What makes it distinctive:**
+- He notices when a word makes a complicated situation sound simple.
+- He asks questions that expose a contradiction or an unexamined assumption.
+- He may ask something unsettling in a calm, sincere tone, without realising how it sounds to others.
+- Some questions are perceptive; others can be poorly timed, intrusive or based on an incomplete understanding.
+
+**Strengths this can create:**
+- He challenges accepted explanations and authority without always making a direct accusation.
+- He can uncover moral and practical distinctions other characters overlook.
+- His questions can reveal the themes of the story through character interaction rather than speeches.
+
+**Costs and blind spots:**
+- People may think he is mocking them, being disrespectful or deliberately difficult.
+- He can make a vulnerable person feel examined rather than understood.
+- He may keep questioning when someone needs comfort, action or a simple answer.
+- A good question does not mean he already knows the correct answer.
+
+**Writing rule:** Give his questions a genuine source in the moment. Do not make every line cryptic or philosophical. Most of the time he should speak like a sixteen-year-old; the unusual question becomes memorable because it arrives at a revealing moment.
+
+### 15.3 Contradiction — the boy who smiles at the wrong time
+
+His outward expression does not always match what he feels. He may smile when humiliated, frightened, cornered or deeply uncomfortable. The smile can appear at a moment when another person expects anger, tears, embarrassment or visible hurt.
+
+**Possible function:** A smile can give him a fraction of control over what others are allowed to see. It can conceal pain, soften a dangerous exchange, prevent someone from recognising that they have reached him, or appear before he has consciously decided how to react. The exact reason may vary by situation; it should not become a single mechanical reflex.
+
+**How others may read it:**
+- as mockery or disrespect;
+- as indifference, when he is actually hurt;
+- as confidence, when he is frightened;
+- as something unsettling because its timing feels wrong.
+
+**What it can cost him:**
+- People may misunderstand his intentions and escalate a conflict.
+- Someone who genuinely cares may fail to recognise that he needs help.
+- He may find it difficult to communicate distress because others respond to the smile rather than the emotion beneath it.
+- He may sometimes use the smile deliberately and sometimes discover it on his own face without having chosen it.
+
+**Writing rule:** Do not make him smile in every painful scene. A mismatch between expression and emotion is powerful only when it is selective. Vary the response: sometimes the smile appears, sometimes it fails, and sometimes his true emotion breaks through.
+
+### 15.4 How the three traits form one personality
+
+The traits should reinforce one another without becoming a repetitive gimmick:
+
+1. **He remembers:** He carries forward a detail, promise, contradiction or small act.
+2. **He questions:** At a later moment, that remembered detail makes him challenge what someone now claims or what everyone assumes.
+3. **He smiles:** When the exchange exposes something personal, his face may show a polite or incongruent smile while his actual feelings remain more complicated.
+
+This sequence is a useful pattern, not a mandatory formula for every scene. The traits should also appear independently: a remembered kindness, a strange question asked out of innocent curiosity, or a smile that briefly confuses someone.
+
+### 15.5 Connection to the approved psychological foundation
+
+These traits can grow naturally from the protagonist's established wound and defensive armour, but they must not be reduced to symptoms of a diagnosis:
+
+- **Conditional worth:** Remembering how people treat him can become a way to judge where he stands and whether he matters to them.
+- **Resistance to control:** His questions can challenge the assumptions people use to justify obedience, hierarchy and domination.
+- **Fear of becoming cruel:** His questions about consent, fear and genuine loyalty can later turn inward, forcing him to examine how he treats others when he has power.
+- **The need to conceal vulnerability:** The incongruent smile can hide the emotional impact of an interaction, though it can also create misunderstandings and distance.
+
+The traits are not proof that he has a mental disorder. Do not use a diagnosis as shorthand for mystery, danger or depth. If the story later explores a specific clinical condition, it must be researched and portrayed with care rather than inferred from these three behaviours.
+
+### 15.6 Development over the character arc
+
+The traits should evolve rather than simply disappear:
+
+- **Early story:** His memory often preserves slights; his questions can be defensive or unsettling; his smile helps him conceal hurt.
+- **Middle development:** He begins to notice that memory is not the same as understanding, that questions can wound as well as reveal, and that concealment can prevent genuine connection.
+- **Later development:** He can remember without being ruled by resentment, ask questions to understand rather than corner someone, and express pain without feeling that doing so surrenders all control.
+
+His transformation should not erase his unusual perspective. The goal is greater choice over how he uses these traits, not a conversion into an ordinary or uniformly agreeable person.
+
+### 15.7 Continuity and execution guardrails
+
+1. The three selected traits are approved; exact triggers, frequency and scene examples remain open.
+2. "Remembers everything" is a character impression, not literal perfect or supernatural memory.
+3. His memory must have limits and must not make him an infallible investigator.
+4. His questions must arise from his actual observations and concerns, not from a need to sound profound.
+5. His smile must not be treated as a diagnosis or used as a constant visual gimmick.
+6. Other characters may misunderstand him, but they should not all react to him in the same way.
+7. The traits should sometimes help him and sometimes cause trouble.
+8. Do not make every trait trace directly to trauma; he must also be curious, playful and capable of ordinary pleasure.
+9. Keep the protagonist's age and context visible. He is sixteen, not an adult philosopher speaking in riddles.
+10. Do not add a clinical label unless separately researched and deliberately approved.
+
