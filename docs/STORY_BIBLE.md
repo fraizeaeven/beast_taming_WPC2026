@@ -267,7 +267,7 @@ The author approved the following connected psychological foundation for the pro
 
 **Editorial synthesis:** The wound is conditional worth; the defensive armour is resistance to control; the moral consequence is the danger of becoming cruel. These are one connected character arc, not three separate arcs.
 
-**Status boundary:** Only this three-part psychological combination and its connected interpretation are author-approved at this stage. The specific misbelief wording, external and deeper desires, coping mechanisms, personality traits, habits, physical responses, opening goal and relationship interpretations in `docs/PROTAGONIST_DEVELOPMENT_BLUEPRINT.md` are proposals or open questions unless separately approved.
+**Status boundary:** The three-part psychological foundation and the three distinctive personality traits recorded in Section 13.3 are author-approved. The specific misbelief wording, external and deeper desires, other coping mechanisms, additional personality details, habits, physical responses, opening goal and relationship interpretations in `docs/PROTAGONIST_DEVELOPMENT_BLUEPRINT.md` remain proposals or open questions unless separately approved.
 
 The protagonist must not be reduced to a perfect underdog. He may feel envy, resentment, shame, pettiness and the desire to retaliate. His suffering explains some behaviour but does not excuse harm he causes. His transformation must be gradual and may regress under pressure.
 
@@ -289,3 +289,17 @@ The protagonist's everyday personality and first-chapter objective are being dev
 **Recommended opening objective (proposal):** He wants to be trusted with one modest, visible responsibility in the family's ordinary beast-related routine. The proposed opening incident tests whether he protects that opportunity or accepts a modest personal cost to challenge an unfair outcome. No exact task, incident, victim, beast, location or event has been approved.
 
 **Editorial status:** Variant A (earning a practical responsibility) is the recommended opening engine; it remains a proposal. His hobbies, harmless weakness, sensory preferences, social habits and the exact first meaningful decision remain unresolved. See [Section 14 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#14-ordinary-personality-daily-life-and-opening-engine--editorial-proposal) for the full breakdown and alternatives.
+
+### 13.3 Distinctive personality traits — author-approved direction
+
+On 2026-11-29, the author selected and approved three distinctive traits for the protagonist:
+
+1. **Primary — remembers everything:** He retains small details about people, their behaviour, promises and contradictions. This is a strong impression of unusually detailed, selective recall, not literal perfect or supernatural memory. His recollections can be incomplete, emotionally coloured or misinterpreted.
+2. **Secondary — asks strange questions:** His questions reveal that he sees assumptions beneath ordinary words and accepted behaviour. He may question the difference between obedience and consent, fear and loyalty, or strength and legitimacy. His questions can be insightful, awkward, poorly timed or based on incomplete understanding.
+3. **Contradiction — smiles at the wrong time:** His outward expression does not always reveal his inner state. He may smile when hurt, frightened or humiliated, causing others to misread him. The smile is not a constant reflex and does not establish a clinical diagnosis.
+
+**How they connect:** He remembers what people say and do; those memories shape the unusual questions he asks; when a question or interaction exposes something personal, his expression may conceal or contradict what he feels. This is a flexible character pattern, not a formula required in every scene.
+
+**Status boundary:** The author has approved the selection and core direction of these three traits. Their precise causes, triggers, frequency, scene manifestations and changes across the seven-stage arc remain open for further development. The traits must not be used to imply a mental disorder. Do not make his memory infallible, his questions constantly philosophical or his smile a repetitive gimmick.
+
+**Detailed development record:** See [Section 15 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#15-selected-distinctive-personality-traits--author-approved-direction) for the full treatment, strengths, costs, examples and execution guardrails.
