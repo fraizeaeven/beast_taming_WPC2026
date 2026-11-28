@@ -2121,3 +2121,57 @@ Do not turn every beast into a psychological metaphor. Its independent needs and
 - The friend must not become a flawless guide or therapist.
 - The protagonist's correct observation does not make his manner of speaking automatically correct.
 - No specific beast species, elemental affinity, rank, contract, injury or family assignment is established by this exercise.
+
+
+## 21. Responsibility under pressure — the uncooperative beast
+
+> **Status:** Editorial scene proposal only. This is a follow-on test to Section 20, not a canon event. The beast, injury, assignment, instructor, handling method, dialogue and outcome are illustrative and unapproved.
+
+### 21.1 Purpose
+
+Section 20 tested whether the protagonist could contribute useful information without taking over another person's responsibility. This test reverses the conditions: he is personally assigned a modest handling task, and the beast does not cooperate. The pressure is sharper because failure now feels like a judgement of his own worth.
+
+**Central question:** Can he admit that he does not understand something while someone is watching him fail?
+
+### 21.2 Scenario and escalation
+
+He is assigned to guide a beast through a marked passage under supervision. He expects the task to be straightforward because he has watched others perform it. The beast refuses to move, then withdraws when he pulls the handling strap. The instructor corrects him, but the correction irritates him because he feels observed and evaluated.
+
+He interprets resistance as a challenge to his competence. He tightens his grip and pulls again. The beast recoils; a nearby container falls and startles it. During the commotion, he notices that the beast is shifting its weight away from one leg.
+
+### 21.3 The recognition
+
+His first impulse is to blame the beast and explain that it refused to cooperate. He then notices the uneven weight-bearing and asks whether something is wrong. The instructor does not confirm his guess; he tells the protagonist to observe rather than assume. The protagonist loosens the strap and steps back. A handler checks the beast and finds a possible abrasion near a joint. The cause and severity would require proper assessment; the protagonist must not diagnose it from observation alone.
+
+The protagonist realises that he had been trying to make the beast move without first considering whether it could move comfortably. He picks up the container he knocked over. The instructor's simple reminder that he caused the mess lands harder than a lecture.
+
+### 21.4 Emotional and behavioural breakdown
+
+- **Automatic response:** Tightens his grip and repeats the command when the beast resists.
+- **Interpretation:** "It's refusing me. I need to demonstrate control."
+- **Hidden emotion:** Embarrassment, fear of being judged, frustration and shame.
+- **Physical response:** Burning palm, tightened fingers, unsteady footing and a tightening stomach.
+- **Visible expression:** Confidence gives way to irritation, then guarded silence.
+- **Choice:** Stops pulling, places the strap down, steps back and asks for the beast to be checked.
+- **Consequence:** The task remains unfinished; another handler must assess the beast. His mistake is witnessed, and he must live with the fact that his pride interfered with his observation.
+
+### 21.5 Arc position
+
+Stage 3 remains dominant, with a more substantial opening towards Stage 4. He has experienced a consequence caused by his own behaviour and begins to consider that his approach—not merely his lack of information—contributed to the problem. He may still rationalise: "I was given a task. I was expected to complete it." Do not make him fully self-aware after one incident.
+
+### 21.6 Follow-on encounter — trust is not immediately restored
+
+A later encounter with the same beast should not produce instant trust. The beast may withdraw when he approaches. He stops himself from reaching for the strap and waits at a respectful distance. The beast eventually approaches a feeding container, not him. He may feel disappointed, but he does not force contact.
+
+The protagonist has not earned the beast's trust merely by regretting his mistake. He has only begun behaving in a way that does not demand it. The beast's choice remains its own.
+
+### 21.7 Continuity and craft guardrails
+
+- Do not establish a species, element, rank, contract, permanent injury or handling-system rule through this illustrative scene.
+- A possible abrasion is an observation requiring assessment, not a confirmed diagnosis or serious injury.
+- The protagonist's failure comes from pride interfering with attention, not from suddenly becoming unintelligent or incapable of observation.
+- The instructor should not turn the moment into a motivational speech or reward the protagonist immediately.
+- The beast is an independent creature, not a symbolic prop. Its discomfort and behaviour must have a practical cause within whatever beast biology is later established.
+- Keep the later encounter unresolved. Patience is a behavioural attempt, not proof that the beast forgives or trusts him.
+
+**Thematic proposition:** Strength without understanding can become another form of cruelty. This is a proposed theme, not a settled world-system rule.
