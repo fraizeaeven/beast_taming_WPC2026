@@ -764,3 +764,240 @@ His transformation should not erase his unusual perspective. The goal is greater
 9. Keep the protagonist's age and context visible. He is sixteen, not an adult philosopher speaking in riddles.
 10. Do not add a clinical label unless separately researched and deliberately approved.
 
+## 16. Relationship behaviour profile — editorial proposal
+
+> **Status:** Proposal for author review. This section explores how the three author-approved traits may manifest across different relationships. It does not establish new family history, sibling identities, a friend character, a first beast, species, events or dialogue as canon.
+
+### 16.1 Core principle
+
+The protagonist's three selected traits remain recognisable across relationships:
+
+- **Primary — remembers everything:** He retains details about people, their behaviour, promises and contradictions.
+- **Secondary — asks strange questions:** He notices assumptions beneath ordinary words and asks questions that reveal his different way of seeing the world.
+- **Contradiction — smiles at the wrong time:** His outward expression may not reveal what he feels.
+
+What changes is the emotional pressure each relationship places on him. He should not behave identically with everyone. A trait may become more visible, less visible or take on a different meaning depending on whether he feels safe, judged, indebted, threatened or genuinely understood.
+
+The following examples are behavioural possibilities, not fixed scenes or required dialogue.
+
+### 16.2 With his mother — the person he does not want to worry
+
+**Relationship pressure:** Love, protectiveness, fear of helplessness and the wish to remain her child rather than become only her protector.
+
+**How the traits may appear:**
+- He remembers small preferences and casual remarks she may have forgotten making.
+- He notices changes in her routine, energy or mood, even when she says she is fine.
+- He asks questions that appear ordinary but are really attempts to understand what she is enduring.
+- He may smile when she worries about him, concealing the fact that he is frightened or hurt.
+
+**Illustrative exchange:**
+
+Mother: "You're home late."
+
+Him: "Only a little."
+
+Mother: "You said that yesterday."
+
+He pauses. "Yesterday I was later."
+
+She studies him.
+
+He smiles. "See? I'm improving."
+
+The humour can be genuine while also protecting him from admitting that something happened.
+
+**Inner conflict:** He wants her to feel safe, but he also wants to be cared for by her. He may deny his own need for comfort because he believes she has already suffered enough.
+
+**Potential flaw:** He assumes that close observation means he knows what she needs. He may withhold information or make decisions for her without asking, confusing protection with control.
+
+**Growth direction:** Learn that caring for her includes respecting her agency and allowing her to know him honestly, not merely shielding her from worry.
+
+### 16.3 With his father — the person whose smallest reaction matters
+
+**Relationship pressure:** Recognition, authority, comparison and the conflict between claimed independence and hidden longing for approval.
+
+**How the traits may appear:**
+- He remembers rare praise, criticism and promises with unusual precision.
+- He notices differences in how his father addresses him and his siblings.
+- He asks questions that test the assumptions behind his father's strength-first principles.
+- He may smile politely when disappointed, especially when another child is praised.
+
+**Illustrative exchange:**
+
+Father: "Your older brother understood the instruction immediately."
+
+Him: "Then perhaps he should teach me."
+
+Father: "You don't seem disappointed."
+
+Him: "Would you prefer that I look disappointed?"
+
+The question is partly defensive and partly sincere. He wants to know whether his father cares about his reaction, while refusing to ask for that care directly.
+
+**Inner conflict:** He insists that his father's approval does not matter, yet remembers every word because he wants that approval to mean something.
+
+**Potential flaw:** He may interpret a neutral response as rejection because he expects to be overlooked. His memory records what happened; his wound may distort what it meant.
+
+**Growth direction:** Learn to judge his own worth without turning every interaction with his father into a hidden examination.
+
+### 16.4 With siblings — the people he knows too well
+
+**Relationship pressure:** Belonging, rivalry, envy, old injuries and the temptation to use knowledge as leverage.
+
+**How the traits may appear:**
+- He remembers their habits, preferences, insecurities and past statements.
+- He notices when a sibling pretends not to care or changes their usual behaviour.
+- He asks questions that expose inconsistencies, sometimes without considering how humiliating they may feel.
+- He may smile when excluded, making it difficult for them to know whether he is hurt or amused.
+
+**Illustrative exchange:**
+
+Sibling: "You always remember useless things."
+
+Him: "Not everything."
+
+Sibling: "Like what?"
+
+"Your birthday."
+
+A pause.
+
+"Though I suppose you don't remember mine."
+
+This may be playful, but it can also carry a quiet accusation.
+
+**Inner conflict:** He wants to belong, yet he resists showing how much their rejection affects him.
+
+**Potential flaw:** When angry, he may use a remembered vulnerability as a weapon. Knowing exactly what will hurt someone does not make it fair to say it.
+
+**Growth direction:** Learn that remembering someone's weakness creates responsibility, not permission to exploit it.
+
+**Continuity caution:** Do not make every sibling react alike. One may enjoy his unusual questions, another may find them disrespectful, and another may feel exposed by his memory. No sibling identity or motive is established here.
+
+### 16.5 With strangers — the person who seems unusually attentive
+
+**Relationship pressure:** Curiosity, caution and the desire to understand people without exposing himself.
+
+**How the traits may appear:**
+- He listens carefully and remembers names or small details.
+- He watches how someone treats people from whom they have nothing to gain.
+- He may ask a question that makes a routine exchange unexpectedly uncomfortable.
+- He smiles when he senses that he has said something socially unusual.
+
+**Illustrative exchange:**
+
+Stranger: "You can trust me."
+
+Him: "How long does it usually take before someone can trust you?"
+
+Stranger: "What?"
+
+"Nothing. Just wondering."
+
+He smiles.
+
+He is not necessarily accusing the stranger of lying. He genuinely finds it strange that trust is being requested before anything has demonstrated that it is deserved.
+
+**Inner conflict:** He wants to understand people, but does not want to give them information they could use against him.
+
+**Potential flaw:** He can make ordinary conversations feel like examinations. He may mistake a person's discomfort with his questions for evidence that the person is hiding something.
+
+**Growth direction:** Learn that curiosity should include listening to the other person's boundaries, not only pursuing the answer he wants.
+
+### 16.6 With a genuine friend — the person around whom he can be less guarded
+
+**Relationship pressure:** Mutual trust, playfulness and the unfamiliar experience of being valued without having to prove usefulness.
+
+**How the traits may appear:**
+- His memory becomes affectionate rather than primarily defensive: he remembers jokes, preferences and shared experiences.
+- His strange questions can become playful, curious or unexpectedly profound.
+- His smile is more likely to match genuine amusement, though it may still appear when he feels embarrassed or emotionally exposed.
+- He may become more talkative about an interest and forget to monitor how he is being perceived.
+
+**Potential conflict:** He may secretly test whether the friend will notice his absence or remember something important, rather than directly asking for reassurance.
+
+**Potential flaw:** He may interpret a missed detail as proof that the friendship matters less to the other person, even when the friend expresses care in different ways.
+
+**Growth direction:** Learn that trust cannot be measured by whether another person remembers and reacts to every detail exactly as he does.
+
+**Continuity caution:** No friend character or friendship event has been selected. The friend must have their own personality and way of showing care, rather than existing only to reassure him.
+
+### 16.7 With authority figures — the person who questions the rules
+
+**Relationship pressure:** Control, obedience, hierarchy and the fear of being punished for challenging accepted explanations.
+
+**How the traits may appear:**
+- He remembers the exact wording of an instruction and notices when the authority figure changes it.
+- He may ask for clarification in a calm, respectful tone, exposing a contradiction without openly accusing anyone.
+- He smiles when reprimanded, which may be interpreted as insolence even if he is concealing fear.
+- He can distinguish between a rule being followed and a problem actually being solved, though he will not always understand the wider reason for the rule.
+
+**Potential conflict:** A well-timed question may protect someone from an unfair decision; a poorly timed one may endanger him or make a situation worse.
+
+**Potential flaw:** He may assume that exposing a contradiction is always more important than understanding why the rule exists or what consequences follow from challenging it.
+
+**Growth direction:** Learn when to question, when to gather more information, when to act and when a question is serving his pride rather than the truth.
+
+### 16.8 With a beast — the relationship that challenges his worldview
+
+**Relationship pressure:** The difference between control, obedience, fear, trust and chosen cooperation.
+
+A beast must remain an individual with its own instincts, preferences, limits, fears and capacity to resist. It is not a prop designed to reward the protagonist's personality.
+
+**How the traits may appear:**
+- He remembers how the beast reacts in different situations: what it avoids, what calms it, what causes it pain and what it repeatedly chooses.
+- He asks questions about behaviour that others may dismiss as disobedience: Is it refusing the command, unable to perform it, frightened, in pain or communicating something?
+- He may smile when the beast resists him, not necessarily because he is amused but because the resistance unsettles or challenges his expectations.
+- At first, he may still interpret refusal as a challenge to his authority. His unusual questions do not mean he has already overcome his need for control.
+
+**Illustrative exchange:**
+
+Someone: "It has finally submitted."
+
+Him: "How do you know it has accepted you?"
+
+Someone: "It stopped resisting."
+
+He looks at the beast.
+
+"Maybe it just learned that resisting hurts."
+
+The line reveals a question he has not yet fully answered about himself: is compliance the same as agreement?
+
+**Potential flaw:** He may overinterpret the beast's behaviour because he sees parallels with his own experiences. Not every refusal is fear; not every silence is suffering; not every act of cooperation is submission. The beast's actual nature must be discovered rather than assumed.
+
+**Growth direction:** Learn to observe without projecting, ask without presuming, and build cooperation without demanding that the beast validate his worth.
+
+**Important limit:** This section does not select the protagonist's first beast, species, rank, contract, bond mechanic or any specific beast event.
+
+### 16.9 Relationship contrast matrix
+
+| Relationship | What he remembers most | What his questions tend to probe | What the smile may conceal |
+|---|---|---|---|
+| Mother | Preferences, routines, signs of strain | What she needs but does not say | Fear of worrying or losing her |
+| Father | Praise, criticism, comparisons, promises | What strength and worth mean | Disappointment and longing for approval |
+| Siblings | Slights, habits, vulnerabilities, shared history | Contradictions and fairness | Hurt, envy or the wish to belong |
+| Strangers | Names, behaviour, small inconsistencies | Trust, motives and assumptions | Caution or social uncertainty |
+| Friend | Shared jokes, preferences, meaningful moments | Curiosity and playful hypotheticals | Embarrassment at being cared for |
+| Authority | Exact instructions and changing explanations | Rules, obedience and responsibility | Fear of punishment or anger |
+| Beast | Reactions, preferences, limits and repeated choices | Consent, fear, loyalty and cooperation | Uncertainty about control and connection |
+
+This matrix is a guide, not a rigid rule. Avoid making every relationship scene use all three traits.
+
+### 16.10 Cross-relationship writing rules
+
+1. The same trait should have different emotional meanings in different relationships.
+2. Do not make his memory a perfect record or a substitute for understanding.
+3. Let him remember kindness as well as injury. His attention should not be exclusively resentful.
+4. Strange questions should sometimes be funny, sometimes insightful, sometimes inconvenient and sometimes wrong.
+5. His smile should vary in timing and meaning. Sometimes it conceals pain; sometimes it is a genuine social strategy; sometimes he is simply amused.
+6. Do not make every character fascinated, offended or unsettled by him. Some people will consider him ordinary.
+7. Do not let his questions automatically make him morally correct. He can identify a real contradiction and still reach the wrong conclusion.
+8. Do not let his understanding of a beast replace learning that particular beast as an individual.
+9. Let relationships change how safe he feels, but do not make safety instantly erase his habits.
+10. As he develops, show changes in what he remembers, why he asks and what he is willing to express—not the disappearance of his distinctive personality.
+
+### 16.11 Next development step
+
+Before drafting scenes, decide which relationship should first reveal each trait to the reader. A strong progression would introduce his memory through a small personal detail, his unusual questions through an ordinary disagreement, and his incongruent smile during a moment when the reader expects a different emotional response. The first beast relationship can later challenge the assumptions behind all three traits.
+
