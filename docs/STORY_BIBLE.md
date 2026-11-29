@@ -402,3 +402,16 @@ A sudden yard accident leaves a worker trapped beneath a fallen support beam. Th
 **Arc position:** Stage 4 moves towards Stage 5. His admission that he should have called for help sooner is an initial acknowledgement, not proof that he has fully understood or transformed.
 
 **Status boundary:** The accident, worker, beast response, equipment, injury, dialogue and outcome are illustrative proposals. No beast identity, species, element, rank, contract, permanent injury, named character or family event is established. See [Section 23 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#23-when-patience-is-no-longer-enough--responsibility-under-urgency).
+
+
+### 13.9 Asking for help before a crisis — editorial proposal, not canon
+
+**Status:** Editorial scene proposal only; not canon. This follows the urgent responsibility test in Blueprint Section 23 and examines whether the protagonist can act on its lesson before another emergency occurs.
+
+While checking a gate latch before a scheduled beast transfer, the protagonist notices that the pin slips and the lower bracket is out of line. He considers repairing it himself because he fears that asking for help will make him appear incapable and cost him the modest responsibility he wants. After testing the latch and making a small scrape worse, he calls an experienced handler, explains what he can observe and admits that he cannot determine whether the bracket or pin needs repair. The handler checks it with him, replaces the worn part and delays the transfer until the gate is secure.
+
+**Character purpose:** The protagonist asks for help before the fault becomes an emergency, accepts that another person must perform the repair, and allows safety to matter more than receiving sole credit. However, he still tries to protect his image before asking and feels diminished when the task is completed by someone else.
+
+**Arc position:** An early Stage 6 effort built on an emerging Stage 5 realisation. This is one deliberate attempt, not proof that Stage 5 is complete or that the new behaviour is stable.
+
+**Status boundary:** The gate, latch, transfer, handler, repair, dialogue and consequences are illustrative proposals. No named character, beast identity, species, element, rank, contract, family event or new beast-taming rule is established. See [Section 24 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#24-asking-before-he-breaks--an-early-effort-to-seek-help).
