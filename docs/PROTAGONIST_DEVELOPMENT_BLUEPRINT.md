@@ -3029,3 +3029,70 @@ Wanting recognition does not erase the practical value of the decision. But pret
 **Arc position:** Stage 6 effort deepened by self-examination. He can admit a mixed motive without retracting a necessary decision. This is not Stage 7, complete self-knowledge or proof that future choices will be free of approval-seeking.
 
 **Development question:** Can he recognise when the desire to be seen is travelling alongside a genuine conviction—and learn to keep that desire from quietly deciding what he does?
+
+
+## 29. Praise from the Wrong Person — Editorial Proposal
+
+**Status: PROPOSAL ONLY. Not canon.** This test follows the protagonist's admission that he wants recognition. It examines whether he can accept accurate praise without allowing the person offering it to define his worth, judgement or obligations.
+
+### 29.1 Proposed situation
+
+A senior trainee approaches the protagonist after hearing that he noticed the irregularity in the beast before the previous inspection. The senior trainee is competent and efficient, but has a pattern of treating less powerful handlers as tools and showing little concern for their dignity.
+
+The senior trainee sincerely recognises the protagonist's observational skill: he noticed how the beast moved rather than merely whether it obeyed. The praise is not fabricated or sarcastic. It reaches the protagonist because it names an ability he has wanted others to notice.
+
+The senior trainee invites him to help assess a group of beasts before a scheduled process. He wants the protagonist to identify anything that might slow the process down. When asked what happens if the protagonist notices something the senior trainee does not consider important, the senior trainee says he must learn to judge what matters. The senior trainee is not asking the protagonist to make the final decision, but does not clearly commit to having every concern examined by the responsible handler.
+
+The protagonist remembers the senior trainee humiliating a younger handler through repeated public correction. He does not know whether the senior trainee intends harm in this assignment; he does know that he does not trust the man's judgement.
+
+### 29.2 The protagonist's response
+
+- He feels genuine pleasure at being recognised and thanks the senior trainee too quickly.
+- He imagines the praise reaching his family and wonders whether his father might hear about it.
+- He is tempted to accept the assignment because it offers a chance to be seen as capable.
+- He asks who will assess the observations and what happens when he flags a concern.
+- He offers to help record observations, but says he will also report concerns to the assigned handler and will not decide which concerns can be ignored.
+- The senior trainee calls him difficult and threatens to find someone else.
+- The protagonist feels the rejection physically and wants to soften his answer to preserve the opportunity. He nevertheless does not agree to an arrangement whose decision-making process he does not trust.
+- He leaves without triumph. He replays the praise more vividly than the disagreement and admits to himself that he liked hearing it.
+
+### 29.3 Core psychological discovery
+
+The senior trainee has recognised something real. That does not make the senior trainee trustworthy.
+
+The protagonist's dislike of the senior trainee does not make the praise false. Nor does the praise make the senior trainee's judgement reliable.
+
+He begins separating three questions:
+1. Is the recognition accurate?
+2. Is the person offering it trustworthy?
+3. Is the use or condition attached to the recognition acceptable?
+
+He does not need to reject praise as a defence against dependence. He can appreciate that someone noticed his ability while refusing to let that person's approval determine how he uses it.
+
+### 29.4 Emotional response and behaviour
+
+- **Automatic reaction:** A warm lift in his chest, a quick thank-you, then an image of his father hearing about the praise.
+- **Interpretation:** He initially experiences the invitation as a long-awaited opportunity. His memory of the senior trainee's treatment of others introduces caution.
+- **Mixed emotions:** Pride, relief, suspicion, temptation, embarrassment at how much praise matters, and disappointment when the opportunity is withdrawn.
+- **Physical response:** Tightening fingers around his notes, warmth in his chest, heat rising behind his ears, and a tightening stomach when called difficult.
+- **Old coping options:** Accept the conditions to keep the praise; pretend the praise means nothing; attack the senior trainee to restore his pride; or over-explain until the invitation is restored.
+- **New effort:** Acknowledge the praise internally, ask concrete questions about responsibility, state the boundary without insulting the senior trainee, and tolerate losing the opportunity.
+- **Residual flaw:** He still replays the praise and imagines it reaching his father. He is not suddenly immune to approval.
+
+### 29.5 Editorial guardrails
+
+1. The senior trainee's praise must be sincere and based on a real observation. Do not make it obviously sarcastic or wholly manipulative.
+2. The senior trainee's behaviour toward junior handlers should be shown through a specific, proportionate example, not a cartoon-villain monologue.
+3. The protagonist should not assume malicious intent without evidence. His concern is the unclear process and the senior trainee's demonstrated disregard for others.
+4. The protagonist is not qualified to diagnose beasts or make final clearance decisions. He can observe, record and report; responsible handlers assess.
+5. Do not frame all efficiency or prioritisation as cruelty. The conflict is whether observations can be dismissed without proper assessment and who is accountable for that decision.
+6. The protagonist may accept the value of accurate praise without accepting the senior trainee as a role model or authority.
+7. Do not reward him with a better assignment, public praise from a more respected figure, or immediate vindication.
+8. Do not make him reject every compliment from people he dislikes. That would turn discernment into another defensive reflex.
+9. No names, beast identity, species, element, rank, contract, diagnosis, injury, family event or new world rule are established.
+
+### 29.6 Arc placement and development question
+
+**Arc position:** Stage 6 effort, with emerging independent judgement about recognition and authority. He still wants praise and feels rejected when the opportunity is withdrawn. This is not Stage 7 or proof that he is free from approval-seeking.
+
+**Development question:** Can he accept that someone has accurately recognised his ability without accepting that person's values, authority or conditions as the price of being recognised?
