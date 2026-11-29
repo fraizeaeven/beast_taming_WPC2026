@@ -487,3 +487,41 @@ The following must be answered by the author before this becomes a fixed charact
 
 Until those questions are answered, use the neutral label **"the resentful sibling"** in planning notes. Do not create a name or insert this proposal into the Story Bible as established fact.
 
+### 12.12 Identity-selection framework — choose the relationship before the biography
+
+The Story Bible confirms two other siblings in the fourth-concubine branch, but leaves their genders, birth order and whether both share the protagonist's mother unresolved. It also identifies the protagonist as the third son of the fourth concubine. These statements do not, by themselves, establish which of the two siblings is older, younger, male, female or the resentful one.
+
+**Continuity rule:** Do not infer a sibling's identity from the phrase "third son" or from the number of other siblings. Confirm the family structure first. The options below describe possible relationship dynamics, not additional family facts.
+
+| Possible relationship position | Resentment dynamic | What this version contributes | Main risk |
+|---|---|---|---|
+| Older sibling in the same maternal branch | Feels responsible for protecting the branch and resents the protagonist's appetite for risk or attention | Strong fit for the current stability-versus-ambition concept; can combine care, duty, envy and frustration | Can become a parental substitute or seem entitled to control the protagonist |
+| Younger sibling in the same maternal branch | Fears losing their place, security or closeness within the branch as attention shifts toward the protagonist | Makes resentment more emotionally vulnerable and can expose how family hierarchy affects children differently | The resentment may feel under-motivated unless the sibling has an independent stake and meaningful agency |
+| Sibling close in age or standing | Experiences the protagonist as a direct comparison and fears being left behind | Creates a more symmetrical rivalry, with both characters measuring themselves against each other | Can collapse into a conventional talent or status competition |
+| Sibling whose relationship with the mother differs sharply | Interprets the mother's care, sacrifices or past differently from the protagonist | Makes the family branch emotionally complex without requiring an external antagonist | Risks inventing unequal affection or a specific maternal history unless the author establishes it |
+
+#### Editorial recommendation
+
+**Preferred conditional fit: an older sibling who has learned to value reliability and feels responsible for the branch's stability.**
+
+This position best supports the existing proposal because the resentment can grow from a credible conflict of responsibility: the sibling believes someone must think about consequences while the protagonist pursues a chance to become more than the status assigned to him.
+
+The recommendation is conditional, not a decision about canon. If neither of the two siblings is older, do not alter the family structure to preserve this concept. Instead, adapt the same central tension to the actual relationship position:
+
+- If the resentful sibling is younger, make the fear about security, comparison or losing a place—not assumed responsibility for the branch.
+- If the sibling is close in age, make the conflict about competing definitions of achievement and fairness.
+- If the sibling's relationship with the mother differs, ground the conflict in confirmed experiences rather than presumed favouritism.
+
+#### Minimum family map needed before naming or fixing the character
+
+Record only the following facts once the author confirms them:
+
+1. The two other siblings' genders.
+2. Their birth order relative to the protagonist.
+3. Whether both share the protagonist's mother.
+4. Which sibling secretly resents him.
+5. Whether the resentment is known to anyone else in the branch.
+
+Names, ages, personalities, abilities and beast relationships can be developed afterward. Do not use the resentful sibling's proposed practical goal as evidence of their birth order or gender.
+
+**Current decision status:** The older-sibling version is the recommended design route, but no sibling identity or family relationship has been selected. The Story Bible remains unchanged until the author confirms the family map.
