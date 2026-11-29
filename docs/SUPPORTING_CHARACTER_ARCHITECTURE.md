@@ -335,3 +335,155 @@ This order is a recommendation, not a commitment to a fixed number of characters
 This is the strongest first individual because the resentment is an established story fact, but the person and motive remain open. Designing the sibling carefully can establish the emotional and political dynamics of the fourth-concubine branch without inventing a new plot event.
 
 The first design session should determine the sibling's independent goal, the source of resentment, what the sibling gets right about the family, what the sibling misunderstands about the protagonist, and the conditions under which the relationship could change. The character's name, age, gender and exact sibling position should remain open until confirmed by the author.
+
+## 12. Character proposal 01 — The sibling who secretly resents him
+
+> **Status:** Working proposal only. Nothing in this section is canon until the author approves it.  
+> **Identity:** Unresolved. Do not assign a name, age, gender, birth order, exact sibling position, cultivation level, beast, or past incident yet.
+
+### 12.1 Recommended core concept
+
+**Working direction:** This sibling measures survival through stability and dependable contribution. The protagonist measures it, at least in part, through becoming strong and valuable enough that nobody can dismiss him. The sibling's resentment grows because they interpret his pursuit as a risk that the maternal branch may be forced to pay for.
+
+This is more useful than making the sibling simply jealous of the protagonist. It gives both characters a defensible concern:
+
+- The protagonist is trying to escape the helplessness of being treated as replaceable.
+- The sibling wants the branch to have a future that does not depend on a gamble, a sudden rise in status or the favour of powerful people.
+- The sibling may see the protagonist's ambition as a threat to stability; the protagonist may see the sibling's caution as another demand that he accept a small place.
+
+Neither interpretation should be treated as the whole truth.
+
+This direction does **not** assume that the sibling has been assigned a clan duty, that the protagonist has received special resources, or that a particular past incident caused the resentment. Those details require author confirmation.
+
+### 12.2 Independent goal and personal stakes
+
+**Proposed external goal:** Establish a dependable source of security, standing or practical value for the maternal branch through competence and reliability rather than a dramatic rise in power.
+
+The exact form remains open. It could eventually involve a practical skill, a recognised responsibility, a stable position or another contribution that the author considers appropriate to the world. Do not select a profession or clan role until the family structure and available opportunities are clearer.
+
+**Why it matters to the sibling:** If the branch's future depends on something reliable, the sibling can point to tangible work and results. If its future depends on the protagonist's ambition, the sibling fears that years of effort may be exposed to a risk they cannot control.
+
+**Private fear:** Becoming unnecessary—or watching the branch lose what little security it has—because everyone turns toward the protagonist's potential.
+
+**Contradiction:** The sibling wants to protect the family, but resentment may lead them to withhold cooperation from the very person whose success could help it.
+
+### 12.3 The source of resentment: recommended interpretation
+
+The resentment should be built from a belief, not a random dislike:
+
+> "Why should all of us bear the risk of his need to prove that he matters?"
+
+This is the sibling's possible private interpretation, not an objective statement about the protagonist.
+
+The sibling may believe that the protagonist's pursuit of recognition is a personal need being disguised as a family benefit. That belief can contain a partial truth: his approved psychological wound is conditional worth, and his desire to become valuable can sometimes influence his decisions. But the sibling can still misread his motives, overlook his genuine concern for others and treat uncertainty as proof of selfishness.
+
+**Important distinction:** The resentment is not necessarily caused by the protagonist receiving more affection, resources or opportunities. None of those facts has been established. If the author later confirms unequal treatment, it can become an additional source of resentment, but it should not be silently inserted here.
+
+### 12.4 What the sibling gets right—and gets wrong
+
+| The sibling may be right about… | The sibling may be wrong about… |
+|---|---|
+| The protagonist's need to prove his worth can make him underestimate the cost of a risky choice. | Every ambitious choice is selfish or reckless. |
+| A family cannot survive on potential alone; food, safety, resources and dependable work matter. | Stability is always safer than change. Refusing risk has consequences too. |
+| The protagonist's questions and attention to details can make others feel examined or challenged. | He asks questions only to expose, embarrass or manipulate people. |
+| A person who wants recognition may sometimes confuse being needed with being valued. | The protagonist is incapable of caring about the branch beyond his own standing. |
+| Good intentions do not erase the cost of a decision. | A mistake proves that the protagonist should never be trusted again. |
+
+This balance matters. If the sibling is wrong about everything, the resentment becomes a shallow obstacle. If the sibling is right about everything, the protagonist's arc becomes a simple lesson in obedience.
+
+### 12.5 How the resentment appears without being confessed
+
+The sibling should not constantly insult or confront the protagonist. Secret resentment is more convincing when it leaks through selective, defensible behaviour.
+
+Possible behavioural expressions:
+
+- Offers practical help to the branch but becomes noticeably less forthcoming when the protagonist is the one asking.
+- Corrects the protagonist's assumptions in front of others, framing the correction as a matter of accuracy or safety.
+- Notices the cost of his decisions faster than the benefit.
+- Gives warnings in a blunt, practical form rather than expressing fear directly.
+- Does not celebrate his progress as readily as others might, but may still recognise genuine competence.
+- Keeps their own plans and worries private because they do not trust the protagonist to understand the consequences.
+- Helps when the branch faces a real threat, even if they refuse to help him personally.
+
+These are behavioural options, not a checklist. Choose only a few that fit the eventual personality. Do not make every exchange hostile.
+
+### 12.6 Psychological response under pressure
+
+Use this as a scene-writing guide once the sibling's identity and circumstances are approved.
+
+| Layer | Possible response |
+|---|---|
+| Trigger | The protagonist makes a bold decision that may affect the branch, receives visible recognition, or questions a practice the sibling relies on. |
+| Automatic reaction | The sibling becomes alert to cost, risk, missing preparation and who will have to clean up the consequences. |
+| Immediate interpretation | "He is thinking about what this can make him—not what happens if it fails." |
+| Emotion beneath the surface | Fear, resentment, envy, protectiveness and shame may coexist. The sibling may dislike recognising envy in themselves. |
+| Physical response | A tightened jaw, stillness, a controlled breath, fingers pausing over a task, or an answer delivered too quickly. Select details sparingly. |
+| Visible behaviour | Asks for proof, points out a practical weakness, withholds agreement or redirects the conversation to consequences. |
+| Private afterthought | The sibling may replay the exchange and wonder whether the warning was fair, then defend it by recalling the possible cost. |
+| Choice | Either raises the concern honestly, acts around the protagonist, or lets resentment decide how much help to give. |
+
+The sibling's outward restraint should not mean they feel little. Their emotional control can be a learned strategy for remaining useful and avoiding vulnerability.
+
+### 12.7 Relationship tension with the protagonist
+
+The central disagreement is not simply "ambition versus caution." It is a disagreement about what makes a person safe to depend on.
+
+- **The protagonist's likely reading:** The sibling wants him to stay small, accept the place assigned to him and stop reaching for more.
+- **The sibling's likely reading:** The protagonist wants the freedom to take risks while other people absorb the consequences.
+- **What each fails to see:** The protagonist may not recognise how his pursuit affects people who cannot choose the same risks. The sibling may not recognise that demanding permanent caution can also deny the branch a future.
+
+Their conflict should survive a single explanation. Even if the protagonist explains his intentions, the sibling still needs evidence that his decisions account for other people. Even if the sibling admits fear, the protagonist still needs room to make meaningful choices.
+
+### 12.8 A possible change arc for the sibling
+
+This is a flexible progression model, not a requirement that every stage receive equal chapter time.
+
+1. **Denial:** The sibling calls the resentment practicality. They insist they are only pointing out risks.
+2. **Recognition with resistance:** They realise the protagonist's success bothers them, but argue that the feeling is justified because the risks are real.
+3. **Cost becomes visible:** Their resentment begins to damage cooperation or causes them to misjudge a situation. They notice the harm but still doubt that changing their behaviour will make the branch safer.
+4. **Possibility of change:** They consider separating a legitimate warning from the personal satisfaction of seeing the protagonist fail.
+5. **Responsibility:** They recognise that withholding useful help or distorting a judgement can endanger more than the protagonist. The branch may pay for their resentment too.
+6. **Effort:** They give accurate information, state a concern directly or cooperate on a limited task without pretending trust has been restored.
+7. **Transformation:** They accept that protecting the family sometimes requires allowing a person to take a considered risk—and that caution must answer to evidence, not resentment.
+
+**Do not make transformation equal instant affection.** The sibling may become fairer and more reliable while remaining emotionally guarded. The protagonist does not automatically owe forgiveness, and the sibling does not have to agree with every future decision.
+
+### 12.9 What could make the relationship move
+
+Potential turning pressures—not established events:
+
+- The protagonist accepts a cost himself instead of quietly passing it to the branch.
+- The sibling's cautious choice prevents one loss but creates another, forcing them to face the limits of their approach.
+- The protagonist asks for the sibling's practical judgement and genuinely uses it, without surrendering his own decision-making.
+- The sibling discovers that the protagonist's ambition includes obligations they had not considered.
+- A crisis requires them to divide responsibility and trust each other's competence before their feelings are resolved.
+
+Avoid a single rescue, apology or shared danger that instantly erases accumulated resentment. Change should be demonstrated through repeated choices.
+
+### 12.10 First-scene design principle
+
+When this sibling first becomes prominent, do not stage a dramatic confession of jealousy. Let the reader notice a discrepancy:
+
+- The sibling gives a sensible warning.
+- The warning is partly correct.
+- The protagonist reacts to the implied judgement, not only to the practical point.
+- The sibling's response is slightly more personal than the situation requires.
+- Neither character fully understands what has just surfaced.
+
+The scene should leave the reader able to understand both sides while recognising that the sibling's resentment is shaping their judgement.
+
+### 12.11 Decisions deliberately left open
+
+The following must be answered by the author before this becomes a fixed character profile:
+
+- Which of the protagonist's maternal-branch siblings is this?
+- What are the sibling's name, age, gender and exact birth order?
+- What is the sibling's actual competence or chosen contribution?
+- What concrete experience, if any, first created the resentment?
+- Does the sibling resent the protagonist himself, the attention around his potential, the risks attached to his choices, or a combination?
+- How does the sibling relate to their mother and the other sibling?
+- Does the sibling know anything about the Dark Family's hidden history, or are they operating only from ordinary family experience?
+- What is the sibling's own relationship with beasts, if any?
+
+Until those questions are answered, use the neutral label **"the resentful sibling"** in planning notes. Do not create a name or insert this proposal into the Story Bible as established fact.
+
