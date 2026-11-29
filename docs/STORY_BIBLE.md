@@ -466,3 +466,24 @@ Later, the protagonist corrects the record about the handling exercise. The supe
 **Arc position:** Stage 6 effort under emotional pressure. It tests whether he can tolerate disapproval without making agreement the price of acting responsibly. It is not Stage 7 or proof that his need for recognition has disappeared.
 
 **Status boundary:** The mother, brother, supervisor, beast, inspection, transfer, dialogue and outcome are illustrative proposals only. No names, beast identity, species, element, rank, contract, diagnosis, permanent injury, family event or new world rule are established. See [Section 27 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#27-the-choice-she-couldnt-understand--editorial-proposal).
+
+
+### 13.13 The reason he did not want to admit — aftermath of his mother's misunderstanding (editorial proposal, not canon)
+
+**Status: PROPOSAL ONLY. Not canon.** This is the immediate aftermath of Section 13.12, focused on the protagonist's mixed motives rather than another external ordeal.
+
+**Proposed outcome:** The inspection is completed under the older brother's lead. A handler finds tenderness around a joint; the cause is not diagnosed, and the transfer is postponed pending appropriate assessment. The protagonist's observation is validated, but he receives no formal reward. His brother briefly acknowledges that he noticed the irregularity first.
+
+**Mixed motive:** The protagonist feels a quick surge of satisfaction at being acknowledged and immediately wonders whether his father will hear about it. His mother has left food for him, showing that her care remains, but she is emotionally reserved. She asks whether he hopes his father will hear. He admits that he does, at least a little.
+
+**Emotional discovery:** His mother says she cannot always tell whether he acts from conviction or from the hope that someone will finally notice him. He initially feels accused and wants to defend himself. He then recognises that he cannot honestly separate those motives in this instance. He still believes the beast needed examination. Wanting recognition does not erase the practical value of the decision, but pretending he had no desire for recognition would leave that desire unexamined.
+
+**Relationship consequences:** His mother remains caring but distant; leaving food is not forgiveness or approval. His brother's brief acknowledgement is not reconciliation or proof of changed family standing. No response from the father is required.
+
+**Character purpose:** The scene avoids the simplistic conclusion that he was "right for the wrong reasons." His practical reason was valid, and his desire for recognition was also real. The growth lies in admitting the mixed motive without retracting a necessary decision or demanding comfort from his mother.
+
+**Arc position:** Stage 6 effort deepened by self-examination. He can admit a mixed motive while maintaining that the inspection was necessary. This is not Stage 7, complete self-knowledge or proof that future choices will be free of approval-seeking.
+
+**Private question:** "If nobody ever knew I was the one who noticed, would I still do it?" This is a prompt for future self-examination, not a purity test that every action must pass.
+
+**Status boundary:** The mother, brother, handler, beast, inspection, finding, transfer delay, dialogue and outcome are illustrative proposals only. No names, beast identity, species, element, rank, contract, diagnosis, permanent injury, family event or new world rule are established. See [Section 28 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#28-the-reason-he-didnt-want-to-admit--editorial-proposal).
