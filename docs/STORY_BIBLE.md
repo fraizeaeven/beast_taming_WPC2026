@@ -447,3 +447,22 @@ Later, the protagonist corrects the record about the handling exercise. The supe
 **Arc position:** A Stage 6 effort that tests whether the emerging Stage 5 realisation can become accountability. It is not proof of completed transformation. The protagonist still wants the trainee to recognise his effort, but he does not make that recognition a condition for correcting the harm.
 
 **Status boundary:** The trainee, earlier exercise, transport frame, supervisor, handling instruction, lost assignment, dialogue and outcome are proposals only. No named character, permanent relationship, beast identity, species, element, rank, contract, new beast-taming rule or canon family event is established. See [Section 26 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#26-accountability-when-the-other-person-refuses-his-help--editorial-proposal).
+
+
+### 13.12 A principled choice misunderstood by his mother — editorial proposal, not canon
+
+**Status: PROPOSAL ONLY. Not canon.** This scenario tests whether the protagonist can maintain a considered decision when his mother, whose approval matters deeply to him, misunderstands his reasons.
+
+**Proposed situation:** During preparations for a beast transfer, the protagonist notices an irregularity in a beast's behaviour and movement. He cannot diagnose its cause, but he reports that the available information is insufficient to clear the beast for transfer. The supervisor orders a physical inspection before authorisation. The protagonist's older brother remains the assigned lead; the protagonist is asked to accompany him because he made the original observation.
+
+**Emotional conflict:** His mother hears that he has agreed to accompany the brother selected by their father. Without knowing the full sequence, she interprets his decision as accepting another diminished role and allowing himself to be used in the hope of earning recognition. Her fear is grounded in the years she has watched him be overlooked. She urges him to refuse, believing he is again confusing usefulness with worth.
+
+**Protagonist's choice:** He explains that the inspection must happen before the beast is cleared. He does not claim certainty about the beast's condition or accuse his brother of bad intent. He recognises that part of him still wants his father to notice that his observation mattered. Nevertheless, he attends because the concern remains unresolved, not to serve his brother or regain his father's favour. He gives his mother an honest explanation once and does not manipulate her fear, withdraw affection, or abandon the decision merely to regain her approval.
+
+**Emotional cost:** His mother remains unconvinced and tells him not to return expecting praise. He leaves hurt, with trembling hands and a strong desire to turn back and make her understand. He does not feel triumphant; he still questions himself and still wants her to be proud.
+
+**Character purpose:** The scene distinguishes principled persistence from stubbornness. His mother is not irrational: she may be right that his family could use his labour without recognising him. Her conclusion that he should refuse can still be wrong for the immediate practical situation. He must remain open to evidence that his own judgement is mistaken.
+
+**Arc position:** Stage 6 effort under emotional pressure. It tests whether he can tolerate disapproval without making agreement the price of acting responsibly. It is not Stage 7 or proof that his need for recognition has disappeared.
+
+**Status boundary:** The mother, brother, supervisor, beast, inspection, transfer, dialogue and outcome are illustrative proposals only. No names, beast identity, species, element, rank, contract, diagnosis, permanent injury, family event or new world rule are established. See [Section 27 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#27-the-choice-she-couldnt-understand--editorial-proposal).
