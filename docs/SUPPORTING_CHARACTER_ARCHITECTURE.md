@@ -315,13 +315,14 @@ This order is a recommendation, not a commitment to a fixed number of characters
 ## 10. Continuity safeguards
 
 - Do not promote any proposal in this document to canon without the author's approval.
-- Do not invent names, ages, genders, sibling order, motives, beast species, elements, ranks, contracts or historical events.
+- Do not treat proposed names, ages, genders, sibling positions, motives, beast species, elements, ranks, contracts or historical events as canon without author approval. The current resentful-sibling proposal is a female older sister, provisionally named Mira and aged 19.
 - The protagonist's previously described two other maternal-branch siblings need clarification before their exact profiles are fixed.
 - At least one sibling's secret resentment is established; its identity and cause are not.
 - The mother’s crippled cultivation is established; its cause and possible restoration are not.
 - The patriarch's secret protectiveness is established; its exact expression and motive are not.
 - The ancient beast soul remains undecided and must not be assigned an identity or relationship here.
 - The protagonist's unnamed peers and trainees from the development blueprint are illustrative placeholders, not confirmed cast members.
+- The resentful sibling's female gender, older-sister position, provisional name (Mira) and proposed age (19) are development decisions awaiting explicit author approval; they must not be copied into the Story Bible as established facts.
 - Beast independence must remain compatible with whatever contract, control and bond rules are later approved.
 - Romance must not replace the protagonist's own growth or reduce the romantic lead to a supporting reward.
 - Significant characters should retain agency when the protagonist is absent.
@@ -330,16 +331,16 @@ This order is a recommendation, not a commitment to a fixed number of characters
 
 ## 11. Immediate next development decision
 
-**Recommended first character to design:** the sibling who secretly resents the protagonist.
+**Selected working proposal:** a female older sister who secretly resents the protagonist.
 
-This is the strongest first individual because the resentment is an established story fact, but the person and motive remain open. Designing the sibling carefully can establish the emotional and political dynamics of the fourth-concubine branch without inventing a new plot event.
-
-The first design session should determine the sibling's independent goal, the source of resentment, what the sibling gets right about the family, what the sibling misunderstands about the protagonist, and the conditions under which the relationship could change. The character's name, age, gender and exact sibling position should remain open until confirmed by the author.
+The resentment is an established story fact; the identity below is a deliberate editorial proposal for the author to approve or revise. The proposed older-sister position gives the existing stability-versus-ambition conflict a credible family dimension without making her a substitute parent or a one-note antagonist.
 
 ## 12. Character proposal 01 — The sibling who secretly resents him
 
 > **Status:** Working proposal only. Nothing in this section is canon until the author approves it.  
-> **Identity:** Unresolved. Do not assign a name, age, gender, birth order, exact sibling position, cultivation level, beast, or past incident yet.
+> **Identity proposal:** Female older sister; provisionally named **Mira**, age **19**. She is older than the 16-year-old protagonist. Her exact birth order relative to the other maternal-branch sibling, cultivation level, beast and any formative past incident remain unresolved.
+>
+> **Approval status:** All identity details in this section are proposals awaiting the author's approval. They are not Story Bible canon.
 
 ### 12.1 Recommended core concept
 
@@ -476,8 +477,8 @@ The scene should leave the reader able to understand both sides while recognisin
 
 The following must be answered by the author before this becomes a fixed character profile:
 
-- Which of the protagonist's maternal-branch siblings is this?
-- What are the sibling's name, age, gender and exact birth order?
+- Does the author approve the proposed identity: female older sister, provisionally named Mira, age 19?
+- What is her exact birth order relative to the other maternal-branch sibling?
 - What is the sibling's actual competence or chosen contribution?
 - What concrete experience, if any, first created the resentment?
 - Does the sibling resent the protagonist himself, the attention around his potential, the risks attached to his choices, or a combination?
@@ -489,7 +490,7 @@ Until those questions are answered, use the neutral label **"the resentful sibli
 
 ### 12.12 Identity-selection framework — choose the relationship before the biography
 
-The Story Bible confirms two other siblings in the fourth-concubine branch, but leaves their genders, birth order and whether both share the protagonist's mother unresolved. It also identifies the protagonist as the third son of the fourth concubine. These statements do not, by themselves, establish which of the two siblings is older, younger, male, female or the resentful one.
+The Story Bible confirms two other siblings in the fourth-concubine branch, but leaves their genders, birth order and whether both share the protagonist's mother unresolved. It also identifies the protagonist as the third son of the fourth concubine. These statements do not, by themselves, establish the other siblings' exact positions. The current proposal selects one of them as a female older sister, but this remains subject to author approval.
 
 **Continuity rule:** Do not infer a sibling's identity from the phrase "third son" or from the number of other siblings. Confirm the family structure first. The options below describe possible relationship dynamics, not additional family facts.
 
@@ -524,4 +525,65 @@ Record only the following facts once the author confirms them:
 
 Names, ages, personalities, abilities and beast relationships can be developed afterward. Do not use the resentful sibling's proposed practical goal as evidence of their birth order or gender.
 
-**Current decision status:** The older-sibling version is the recommended design route, but no sibling identity or family relationship has been selected. The Story Bible remains unchanged until the author confirms the family map.
+**Current decision status:** The working character proposal now selects a female older sister, provisionally named Mira and aged 19. Her exact position relative to the other sibling, shared parentage confirmation, name and age remain subject to author approval. The Story Bible remains unchanged until the author approves the proposal and confirms the family map.
+
+
+### 12.13 Selected identity proposal — Mira, the older sister
+
+This subsection records a concrete design choice so the character can be developed consistently. It does not silently establish canon.
+
+| Field | Working proposal | Status / continuity note |
+|---|---|---|
+| Name | **Mira** | Provisional; may be renamed |
+| Gender | Female | Proposed; awaiting author approval |
+| Relationship | Older sister of the protagonist | Proposed; exact birth order relative to the other sibling is open |
+| Age | 19 | Proposed; three years older than the 16-year-old protagonist |
+| Maternal branch | Fourth-concubine branch | The branch is established; whether Mira shares the protagonist's mother still requires confirmation |
+| Core disposition | Dependable, observant, restrained, practical and protective of stability | Character proposal |
+| Independent goal | Build a reliable source of security and standing for herself and the family branch through useful competence | Character proposal; exact vocation or duty remains open |
+| Resentment | Believes the protagonist's need to prove his worth may expose the branch to risks whose costs will fall on others | Character proposal; not an objective verdict |
+| Strength | Notices practical consequences, remembers obligations and follows through when others lose interest | Character proposal |
+| Flaw | Can turn caution into control, interpret uncertainty as recklessness and withhold cooperation when resentment is triggered | Character proposal |
+| Relationship with mother | Cares about the branch's survival, but the precise emotional relationship and history remain undecided | Do not invent unequal affection or a specific sacrifice |
+| Beast-taming connection | Undecided | Do not assign a beast, element, contract or cultivation rank |
+| Past incident | None selected | Do not invent a formative incident to justify the resentment |
+
+#### Why an older sister is the strongest current fit
+
+An older sister can have a meaningful sense of responsibility without automatically becoming a parental figure. At nineteen, Mira is old enough to have formed her own practical priorities, but still young enough to be affected by the household hierarchy and uncertain future of the branch.
+
+Her resentment should not be framed as simple envy of a younger brother. She fears that his desire to become impossible to disregard may cause him to take risks that other members of the branch cannot afford. She may also envy the possibility that his rise will make him the person everyone watches, while her quieter contributions remain unnoticed. She is ashamed of that envy because it conflicts with the dependable person she believes herself to be.
+
+This gives her two simultaneous motives:
+- She genuinely wants the branch to become secure.
+- She wants her own contribution to matter and fears being treated as replaceable if her brother becomes important.
+
+The second motive should complicate the first, not erase its sincerity.
+
+#### How to write Mira in scenes
+
+Mira does not need to announce that she resents him. Her tension appears in the precision of her attention: she notices missing preparation, asks who will bear the cost if a plan fails, and remembers promises that the protagonist may have made impulsively. Her criticism is often useful, which makes it harder for him to dismiss.
+
+When he succeeds, she may first look for the cost rather than celebrate. If the success is undeniable, she can acknowledge it in a brief, restrained way and then return to the work in front of her. That restraint should sometimes be fair-minded discipline and sometimes concealed envy; the reader should gradually learn to tell the difference.
+
+Under pressure, her automatic response is to calculate what can still be protected. Her body may go still, her fingers may pause over a task, or she may speak more sharply than intended. Afterwards, she may replay the moment and defend her reaction by focusing on the real risk—avoiding the more uncomfortable question of whether she wanted him to fail.
+
+#### What she must not become
+
+- Not a permanently hostile sister who exists only to obstruct the protagonist.
+- Not a second mother who controls his choices because she is older.
+- Not secretly correct about every risk or wrong about every ambition.
+- Not instantly reconciled after one rescue, apology or emotional confession.
+- Not defined only by her brother; her own work, relationships and future must continue outside his scenes.
+
+#### Approval checklist
+
+The author is being asked to approve or revise these specific proposals:
+1. Mira as her provisional name.
+2. Female gender.
+3. Older-sister relationship to the protagonist.
+4. Proposed age of 19.
+5. The stability-and-dependability goal as the foundation of her resentment.
+6. Her practical, restrained temperament and the envy/protectiveness contradiction.
+
+The exact birth order relative to the other sibling, whether she shares the protagonist's mother, her vocation, cultivation, beast relationship and formative history remain deliberately open.
