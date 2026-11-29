@@ -430,3 +430,20 @@ The protagonist returns after the assessment briefing has begun. His place has b
 **Arc position:** A Stage 6 effort under a different pressure. It is evidence of a deliberate choice, not proof of completed transformation or a stable habit.
 
 **Status boundary:** The assessment, trainee, gate, transfer, supervisor, instructor, dialogue and outcome are proposals only. No named character, permanent relationship, beast identity, species, element, rank, contract, new beast-taming rule or canon family event is established. See [Section 25 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#25-when-helping-costs-him-an-opportunity--editorial-proposal).
+
+
+### 13.11 Accountability when help is refused — editorial proposal, not canon
+
+**Status:** Editorial scene proposal only; not canon. This follows the costly-help test in Blueprint Section 25 and examines whether the protagonist can acknowledge harm without using an apology or an offer of help to demand renewed trust.
+
+The protagonist sees a younger trainee struggling with an unstable transport frame and offers to inspect it. The trainee refuses because, during an earlier handling exercise, the protagonist interpreted the trainee's pause as fear and told the supervisor the trainee was not ready for the assignment. He had not asked why the trainee stopped; the trainee had been following an instruction from another handler. The protagonist's assumption contributed to the trainee losing the next handling assignment.
+
+The trainee reminds him that he judged without asking. The protagonist initially feels defensive and wants to focus only on the equipment problem. He then admits the specific mistake, accepts that the trainee does not want his help, and offers to correct his earlier statement. When the frame shifts, he reports the safety concern and calls the supervisor rather than taking control. The supervisor secures the frame and asks the trainee directly what happened.
+
+Later, the protagonist corrects the record about the handling exercise. The supervisor agrees to review the assignment decision but does not promise to reverse it. The trainee offers only a brief nod later; trust and forgiveness remain unresolved.
+
+**Character purpose:** The scene separates intention from action and impact. The protagonist believed he was protecting the beast, but he made an assumption about another person's state of mind and presented it as fact. Accountability requires him to name the mistake, correct the record and respect the trainee's refusal without demanding reassurance.
+
+**Arc position:** A Stage 6 effort that tests whether the emerging Stage 5 realisation can become accountability. It is not proof of completed transformation. The protagonist still wants the trainee to recognise his effort, but he does not make that recognition a condition for correcting the harm.
+
+**Status boundary:** The trainee, earlier exercise, transport frame, supervisor, handling instruction, lost assignment, dialogue and outcome are proposals only. No named character, permanent relationship, beast identity, species, element, rank, contract, new beast-taming rule or canon family event is established. See [Section 26 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#26-accountability-when-the-other-person-refuses-his-help--editorial-proposal).
