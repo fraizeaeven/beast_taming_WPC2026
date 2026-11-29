@@ -415,3 +415,18 @@ While checking a gate latch before a scheduled beast transfer, the protagonist n
 **Arc position:** An early Stage 6 effort built on an emerging Stage 5 realisation. This is one deliberate attempt, not proof that Stage 5 is complete or that the new behaviour is stable.
 
 **Status boundary:** The gate, latch, transfer, handler, repair, dialogue and consequences are illustrative proposals. No named character, beast identity, species, element, rank, contract, family event or new beast-taming rule is established. See [Section 24 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#24-asking-before-he-breaks--an-early-effort-to-seek-help).
+
+
+### 13.10 Helping when it costs him an opportunity — editorial proposal, not canon
+
+**Status:** Editorial scene proposal only; not canon. This follows the early help-seeking effort in Blueprint Section 24 and tests a different behaviour: offering help when doing so threatens an opportunity the protagonist genuinely wants.
+
+The protagonist is selected for a modest practical assessment. Before the briefing, a younger trainee asks him to check a western pen gate that has been slipping ahead of a scheduled transfer. He initially resists because he has worked to earn the assessment opportunity and does not want to lose it because someone else's arrangements have failed. After noticing the trainee's anxiety, he agrees to inspect the gate. He observes that the pin shifts under pressure but cannot confidently determine whether the pin or lower bracket is the source, so he calls the supervisor rather than forcing a repair. The gate is checked and repaired before transfer.
+
+The protagonist returns after the assessment briefing has begun. His place has been given to another trainee, and he is allowed to observe this round. The instructor does not restore his place or praise him. The younger trainee later thanks him and apologises; the protagonist says it was not the trainee's fault, but his disappointment remains.
+
+**Character purpose:** Section 24 tested whether he could ask for help and accept another person's expertise. This test asks whether he can offer help when the cost falls on his own hopes for recognition. His choice is mixed: he feels resentment and hopes the inspection will be quick, but ultimately allows the legitimate safety concern to matter. He does not become instantly selfless or pleased with the sacrifice.
+
+**Arc position:** A Stage 6 effort under a different pressure. It is evidence of a deliberate choice, not proof of completed transformation or a stable habit.
+
+**Status boundary:** The assessment, trainee, gate, transfer, supervisor, instructor, dialogue and outcome are proposals only. No named character, permanent relationship, beast identity, species, element, rank, contract, new beast-taming rule or canon family event is established. See [Section 25 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#25-when-helping-costs-him-an-opportunity--editorial-proposal).
