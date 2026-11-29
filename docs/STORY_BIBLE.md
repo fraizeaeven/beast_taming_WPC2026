@@ -487,3 +487,22 @@ Later, the protagonist corrects the record about the handling exercise. The supe
 **Private question:** "If nobody ever knew I was the one who noticed, would I still do it?" This is a prompt for future self-examination, not a purity test that every action must pass.
 
 **Status boundary:** The mother, brother, handler, beast, inspection, finding, transfer delay, dialogue and outcome are illustrative proposals only. No names, beast identity, species, element, rank, contract, diagnosis, permanent injury, family event or new world rule are established. See [Section 28 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#28-the-reason-he-didnt-want-to-admit--editorial-proposal).
+
+
+### 13.14 Praise from an untrusted senior trainee — editorial proposal, not canon
+
+**Status: PROPOSAL ONLY. Not canon.** This scenario follows the protagonist's admission that he wants recognition and tests whether he can accept accurate praise without allowing the speaker to define his worth or obligations.
+
+**Proposed situation:** A senior trainee hears that the protagonist noticed an irregularity in a beast's movement before the previous inspection. The senior trainee sincerely praises his observational ability and invites him to help assess a group of beasts before a scheduled process. The senior trainee is efficient but has a demonstrated habit of treating less powerful handlers as tools and showing little concern for their dignity.
+
+**Conflict:** The senior trainee wants the protagonist to identify anything that might slow the process down. When asked what happens if the protagonist notices something the senior trainee does not consider important, the senior trainee says he must learn to judge what matters, without clearly committing to having every concern examined by the responsible handler. The protagonist remembers the senior trainee humiliating a younger handler through repeated public correction. He does not know whether the senior trainee intends harm in this assignment, but he does not trust the man's judgement.
+
+**Protagonist's response:** He is genuinely pleased that someone has noticed his ability and briefly imagines the praise reaching his father. He asks who will assess the observations. He offers to help record them but says he will also report concerns to the assigned handler and will not decide which concerns can be ignored. The senior trainee calls him difficult and threatens to find someone else. The protagonist feels the rejection but does not agree to unclear conditions simply to preserve the opportunity.
+
+**Psychological discovery:** The senior trainee has recognised something real; that does not make the senior trainee trustworthy. The protagonist's dislike of the senior trainee does not make the praise false. He begins separating whether praise is accurate, whether the speaker is trustworthy, and whether the conditions attached to the praise are acceptable.
+
+**Character purpose:** He need not reject praise as a defence against dependence. He can appreciate that someone noticed his ability while refusing to let that person's approval determine how he uses it. He does not become immune to praise or rejection; he still replays the compliment and imagines his father hearing about it.
+
+**Arc position:** Stage 6 effort, with emerging independent judgement about recognition and authority. This is not Stage 7 or proof that he is free from approval-seeking.
+
+**Status boundary:** The senior trainee, younger handler, group of beasts, assessment, invitation, dialogue and outcome are illustrative proposals only. No names, beast identity, species, element, rank, contract, diagnosis, injury, family event or new world rule are established. See [Section 29 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#29-praise-from-the-wrong-person--editorial-proposal).
