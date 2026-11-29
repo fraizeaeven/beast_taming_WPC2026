@@ -7220,3 +7220,396 @@ The proposed nine-realm structure provides a coherent starting point, but the fo
 15. How do universal realms relate to the known beast ranks and the wider classification of mana crystals?
 
 **Design principle:** The universal realms should measure the development of a mana core, while elemental paths express how that power is trained, beasts develop according to their own nature, and partnerships describe how two individuals work together. No single number should replace all four dimensions.
+
+
+# 23. Beast Cultivation and Evolution System
+
+**Status: Proposed shared framework for author review.** This section develops the beast side of the universal mana system introduced in Section 22. It is designed to work alongside the proposed nine human cultivation realms without forcing beasts to follow human biology, social expectations or training methods. The framework does not yet make the nine human realm names canon.
+
+## 23.1 Foundational principles
+
+Beasts are living individuals with their own biological needs, instincts, intelligence, temperaments, social behaviours and developmental potential. Mana changes how they grow, but it does not erase their species identity.
+
+The system rests on eight principles:
+
+1. **Beasts cultivate according to their nature.** A flying beast, burrowing beast, aquatic beast and territorial guardian should not share identical training requirements.
+2. **Core development and physical maturity are related but separate.** A beast can possess a developed mana core while still growing physically, or reach adult size without having exceptional mana refinement.
+3. **Evolution is not an automatic reward for reaching a realm.** It requires a compatible biological and mana structure, suitable conditions and a successful transformation process.
+4. **Species identity matters.** A powerful individual does not automatically become a different species, and a rare lineage should not be treated as an ordinary upgrade available to every member.
+5. **The beast remains an individual.** Bonding does not turn it into equipment, property without agency or an extension of the tamer's body.
+6. **Growth has costs.** Food, habitat, rest, recovery, training time, mana resources and skilled care remain necessary.
+7. **Power does not equal obedience.** Intelligence, temperament, trust, fear, experience and willingness influence what a beast can safely do.
+8. **No single classification describes the whole creature.** Records should distinguish species, lineage, physical maturity, core development, capabilities, health and partnership condition.
+
+The purpose is to make beasts feel like a genuine part of the world's ecology and civilisation, not merely a collection of combat abilities.
+
+## 23.2 Six dimensions of beast development
+
+A beast's development record should use six separate dimensions.
+
+| Dimension | What it measures | What it does not automatically prove |
+|---|---|---|
+| Species | The creature's recognised biological kind | Its individual strength |
+| Lineage | Inherited traits and recognised branches within a species | Guaranteed superiority |
+| Physical maturity | Growth, body development and adult characteristics | Core refinement |
+| Core development | Mana capacity, stability and refinement | Intelligence or combat skill |
+| Capability profile | What the beast can actually do under stated conditions | Universal superiority |
+| Partnership development | Trust, coordination and shared techniques with a tamer | Ownership or complete obedience |
+
+A beast registry should not compress these dimensions into a single rank. Two beasts of the same species and core realm may differ greatly in maturity, health, experience, temperament and specialised ability.
+
+**Example:** An adult Ironback Turtle with a stable but modest core may be an excellent defensive companion. A younger turtle with a more advanced core may produce greater mana output but lack the body mass, endurance or experience needed to protect a formation for a long period.
+
+## 23.3 Physical life stages
+
+The following life stages are a proposed general vocabulary. Species-specific records may use more precise terms.
+
+1. **Newborn / Hatchling:** Dependent on parents or specialist care. Its body and mana system are fragile. Formal high-intensity cultivation is inappropriate.
+2. **Juvenile:** Developing basic movement, feeding behaviour, social responses and environmental adaptation. Safe mana awareness may emerge naturally.
+3. **Adolescent:** Rapid physical and behavioural development. Species traits become clearer, and controlled training may begin where medically appropriate.
+4. **Adult:** Reaches the species' ordinary physical maturity. This does not mean its core or abilities have reached their maximum potential.
+5. **Mature Adult:** Has stable physical development and may possess extensive experience. Some species continue to refine their core for many years.
+6. **Elder:** An age-related stage, not necessarily a higher cultivation rank. An elder may be powerful, weakened, specialised or simply experienced.
+7. **Exceptional Longevity / Ancient Individual:** A rare description for individuals whose lifespan or development exceeds ordinary species expectations. It is not a universal stage that every beast can reach.
+
+Not every species uses all seven stages in the same way. Some have short lifespans, seasonal growth, metamorphic development, long juvenile periods or unusual reproductive cycles. Aquatic, aerial, subterranean and magical species may require different clinical and husbandry standards.
+
+## 23.4 Beast core development and the nine-realm comparison
+
+**Integration recommendation:** Beasts possess internal mana structures that can be assessed using the same broad nine-realm concepts proposed for humans in Section 22, but their core anatomy, circulation and development are species-specific.
+
+The proposed comparison is:
+
+| Proposed universal realm | General beast-side interpretation |
+|---|---|
+| Mana Gathering | Natural absorption and internal circulation of ambient mana |
+| Core Seed | Formation of an early, unstable mana structure |
+| Core Formation | Establishment of a functioning core or species-equivalent mana organ |
+| Core Tempering | Improved stability and refinement under suitable conditions |
+| Core Expansion | Greater capacity and circulation, subject to anatomy |
+| Core Resonance | More controlled response to affinity, instinctive patterns and trained techniques |
+| Core Manifestation | Reliable mana expression beyond ordinary internal processes |
+| Domain Formation | Sustained influence over a limited area or environment, where the species can support it |
+| Transcendent Core | Exceptional core refinement and output, extremely rare and individually variable |
+
+These are comparison labels, not an instruction to force every beast into identical tests. Some species may use multiple mana organs, distributed mana channels, external organs or symbiotic structures. A specialist must interpret the creature's anatomy before assigning a comparable realm.
+
+A beast that cannot safely perform a human-style circulation exercise is not deficient. Its natural method may involve movement, flight, swimming, burrowing, heat exchange, feeding, sleep cycles, social activity or environmental exposure.
+
+## 23.5 Natural mana growth versus deliberate cultivation
+
+Beasts naturally interact with mana through their species biology. Deliberate cultivation is a further process, not a requirement for being a healthy or successful creature.
+
+Possible natural processes include:
+
+- Absorbing ambient mana through specialised organs, skin, scales, feathers, roots, gills or other structures.
+- Processing mana-rich food or minerals.
+- Following migration routes or seasonal habitats with suitable mana conditions.
+- Using instinctive movement, calls, hunting patterns or defensive behaviours that circulate mana.
+- Resting in nests, dens, pools, caves or other environments suited to recovery.
+- Learning from parents, groups or older members of the species.
+
+Deliberate cultivation may refine these natural processes through carefully designed routines, enrichment, controlled exposure, physical conditioning and guided technique practice.
+
+A tamer should not impose a human cultivation script on a beast without evidence that the method is biologically compatible. A beast-specific routine may use movement, sound, feeding intervals, temperature, water flow, flight patterns or other species-appropriate stimuli.
+
+## 23.6 Species maturity is not cultivation rank
+
+The system must prevent a common classification error: treating age, size, core realm and combat strength as interchangeable.
+
+- **Age** describes time lived.
+- **Physical maturity** describes biological development.
+- **Core realm** describes the state of the mana structure.
+- **Experience** describes learned behaviour and practical knowledge.
+- **Combat capability** describes performance in particular conditions.
+- **Evolutionary status** describes a recognised change in species form or lineage.
+
+A young beast may have unusual affinity and a rapidly developing core but remain physically vulnerable. An old beast may have excellent instincts and experience despite a modest core. A large species may have powerful physical attacks without advanced mana control.
+
+Official records should show the dimensions separately, especially in military procurement, beast-market sales, academy assessments and medical treatment.
+
+## 23.7 Evolution, maturation and lineage advancement
+
+For this framework, **evolution** means a substantial and lasting biological and mana transformation that changes a beast's recognised form, capabilities or lineage status. It is not simply becoming older, larger, stronger or more experienced.
+
+Four different processes should be distinguished:
+
+1. **Ordinary maturation:** Normal growth within the existing species.
+2. **Individual adaptation:** A lasting improvement or specialised trait developed by one individual without changing its recognised species.
+3. **Lineage advancement:** A rare, inheritable or historically recognised branch change within a species.
+4. **Evolutionary transformation:** A major transformation that produces a materially different form or recognised species classification.
+
+These terms are proposed for consistent use; exact taxonomic rules remain open.
+
+Evolution should be uncommon enough to matter. It should not happen every time a beast reaches a particular core realm. A high realm may provide the energy or stability needed for a transformation, but it does not guarantee that the beast has the required biology, compatibility, environment or developmental trigger.
+
+## 23.8 Conditions and mechanisms of evolution
+
+A successful evolutionary transformation may require several conditions at once:
+
+- **Biological compatibility:** The beast's species and lineage must be capable of the proposed transformation.
+- **Core stability:** Its mana structure must withstand the change.
+- **Developmental readiness:** Its body must have reached a suitable stage.
+- **Environmental conditions:** Certain habitats, mana veins, temperatures, water conditions, minerals or seasonal cycles may be necessary.
+- **Nutritional support:** Transformation may require substantial food, minerals or specialised resources.
+- **Behavioural or experiential development:** Some transformations may depend on learned skills, migration, survival experience or social roles.
+- **Recovery capacity:** The creature must be healthy enough to endure the process.
+- **Time:** A transformation may take days, months or longer; sudden transformations should be exceptional rather than routine.
+
+No single condition should work as a universal evolutionary key. A rare crystal, for example, may help stabilise a process but should not turn any ordinary beast into a legendary species.
+
+The transformation process may be gradual, staged or sudden depending on species. A successful outcome is not guaranteed. An attempted evolution can fail, be abandoned or leave the beast temporarily weakened. Permanent injury should be possible in genuinely dangerous cases, but should not be used as an arbitrary punishment every time a character takes a risk.
+
+## 23.9 Evolutionary branches and species identity
+
+A species may have several recognised lineages. These should be developed as coherent biological histories rather than simple rarity tiers.
+
+Possible lineage relationships include:
+
+- **Regional lineage:** A population adapted to a particular climate or habitat.
+- **Elemental lineage:** A population with a stable affinity or specialised mana expression.
+- **Physical lineage:** A branch with distinctive body structure, armour, wings, fins, horns or sensory organs.
+- **Ancient lineage:** A branch with a rare inherited trait and documented historical continuity.
+- **Hybrid ancestry:** A population with mixed ancestry, where viable reproduction and stable traits are established by the setting's biology.
+- **Transformed lineage:** A recognised branch resulting from a major evolutionary event.
+
+A lineage is not automatically better than its parent species. A mountain-adapted branch may be stronger on rocky terrain but less capable in wetlands. An aerial branch may be faster but more vulnerable to injury or exhaustion when grounded.
+
+The world's scholars may disagree about whether a rare transformed population is a new species, a subspecies or an exceptional lineage. Classification disputes can create research, trade and political conflicts without requiring the biology itself to be arbitrary.
+
+## 23.10 Aptitude, potential and individual limits
+
+Every beast has an individual development profile. Potential is not a promise.
+
+A useful assessment may consider:
+
+- Core formation potential.
+- Natural mana absorption and efficiency.
+- Species-typical physical capacity.
+- Affinity compatibility.
+- Sensory and cognitive development.
+- Stress tolerance and recovery.
+- Health, inherited conditions and prior injury.
+- Temperament, curiosity, caution and willingness to cooperate.
+- Habitat and resource requirements.
+- Compatibility with a particular tamer or training environment.
+
+Potential assessments are estimates, not fate. A beast with an ordinary early assessment may develop exceptional skill through good care and suitable conditions. A beast described as high-potential may never fulfil that estimate because of illness, poor habitat, injury, lack of resources or its own preferences.
+
+Breeders and sellers may exaggerate potential to raise prices. Independent appraisers should disclose uncertainty and distinguish observed ability from projected development.
+
+## 23.11 Beast training and cultivation methods
+
+Training should be species-aware and should develop more than raw mana output.
+
+A responsible programme may include:
+
+1. **Health assessment:** Confirm that the beast is fit to train and identify injury, illness, stress or nutritional problems.
+2. **Habituation and trust:** Establish safe handling, communication and predictable routines without coercive treatment.
+3. **Natural movement:** Develop the physical activities suited to the species, such as flight, swimming, running, climbing or burrowing.
+4. **Mana awareness:** Observe how the beast naturally senses and processes mana.
+5. **Controlled refinement:** Introduce compatible exercises at a level the beast can tolerate.
+6. **Technique learning:** Develop a limited set of useful abilities with attention to accuracy, cost and recovery.
+7. **Environmental practice:** Train under varied but controlled conditions so the beast can adapt without being placed in needless danger.
+8. **Rest and review:** Monitor recovery, behaviour and health; adjust or stop the programme when required.
+
+A beast should not be trained continuously. Rest, play, exploration, social contact and natural behaviour are part of healthy development.
+
+## 23.12 Family-bred beasts and wild beasts
+
+The six elemental families and Dark have established breeding traditions and species with strong compatibility to their cultivation methods. These traditions are important, but they should not imply that every family-bred beast is superior to every wild beast.
+
+**Family-bred beasts** may offer:
+- More predictable temperament and developmental records.
+- Generations of selective breeding and specialist care.
+- Familiarity with family training methods.
+- Better access to lineage records and medical support.
+- Greater availability for established family roles.
+
+Potential disadvantages include:
+- Narrower genetic diversity if breeding is poorly managed.
+- Traits selected for prestige rather than health.
+- Institutional control over breeding access.
+- Reduced adaptability if a line is raised in overly controlled conditions.
+- Political disputes over ownership, inheritance and breeding rights.
+
+**Wild beasts** may offer:
+- Rare regional adaptations and unusual abilities.
+- Greater genetic diversity and less standardised development.
+- Behaviour and skills shaped by natural survival.
+- Discovery of undocumented lineages.
+
+Potential disadvantages include:
+- Unknown health and developmental history.
+- Difficult or dangerous handling.
+- Uncertain compatibility with a tamer.
+- Environmental stress after capture or relocation.
+- High costs for safe transport, assessment and rehabilitation.
+
+Wild does not mean stronger, and family-bred does not mean obedient. A wild beast may be calm and cooperative; a family-bred beast may be proud, fearful or unwilling to accept a particular partner.
+
+## 23.13 Bonding, consent and partnership development
+
+A beast bond is a relationship between two individuals, not a transfer of ownership over the beast's will.
+
+The bonding process should account for:
+- Mutual compatibility and willingness.
+- Species-specific communication and behaviour.
+- Safe introduction and gradual trust-building.
+- The beast's ability to refuse, withdraw or show distress.
+- The tamer's ability to provide appropriate care and long-term commitment.
+- The possibility that a bond may not form even when a beast is rare, expensive or powerful.
+
+The Dark military partnership qualifications in Section 3.6C remain a Dark institutional assessment framework. They should not automatically become universal beast-bond ranks. Other families may create their own terminology, but the underlying principles of mutual development, safety and individual agency should remain consistent.
+
+A bonded beast retains its own core, health, needs, temperament and developmental path. A tamer's advancement does not automatically advance the beast. Likewise, a beast's evolution does not automatically grant its tamer equivalent power.
+
+## 23.14 Partnership techniques and shared development
+
+A tamer and beast may develop techniques together, but the partnership does not merge their bodies or cores.
+
+Joint techniques may depend on:
+- Each partner's separate core development.
+- Timing and communication.
+- Mutual trust and willingness.
+- Physical distance and environmental conditions.
+- The beast's species capabilities.
+- The tamer's knowledge and control.
+- The stamina and recovery limits of both individuals.
+
+The safest effective output of a demanding paired technique is limited by whichever essential component is least prepared. This is not always the partner with the lower realm: poor timing, injury, fear, unfamiliar terrain or an unsuitable technique may be the limiting factor.
+
+Partnership training should include stopping signals, emergency separation, recovery procedures and ways to protect the beast from being pushed beyond its capacity.
+
+## 23.15 Beast welfare, medicine and recovery
+
+A developed beast-care profession is necessary for a world where beasts are central to cultivation, transport, trade, agriculture and warfare.
+
+Specialists may include:
+- Beast physicians and veterinary cultivators.
+- Species-specific handlers and behaviour specialists.
+- Core diagnosticians.
+- Nutritionists and habitat keepers.
+- Breeding and lineage researchers.
+- Recovery trainers and rehabilitation carers.
+- Independent welfare inspectors.
+
+Common risks include core strain, mana exhaustion, physical overtraining, failed transformations, stress, malnutrition, habitat deprivation, incompatible techniques and injuries caused by forced deployment.
+
+Healing may stabilise or treat many conditions, but it should not guarantee complete restoration. Some injuries leave lasting consequences. Recovery time matters, and a beast should not be returned to duty merely because its tamer or owner wants it back.
+
+The death of a bonded beast is a major personal loss. As established in the Dark military framework, death does not automatically provide a replacement partner. A new bond, if pursued, is a new relationship and begins from its own foundation.
+
+## 23.16 Ecology, habitats and population sustainability
+
+Beast populations must exist within functioning ecosystems. If powerful beasts are endlessly captured, bred, sold or killed without consequence, the world's ecology and economy will become implausible.
+
+A coherent beast ecology should account for:
+- Food chains and prey populations.
+- Breeding seasons and reproductive limits.
+- Territory, migration and nesting grounds.
+- Mana-rich habitats and mana-vein effects.
+- Competition between species.
+- Predators, disease and environmental threats.
+- Human settlement, roads, mining and cultivation activity.
+- Protected habitats and conservation practices.
+- The impact of capturing breeding adults or juveniles.
+
+Some beasts may be abundant but difficult to tame. Others may be rare because they reproduce slowly, require a narrow habitat or have low survival rates during infancy. A species can also be locally common but globally threatened.
+
+Family breeding programmes should have ecological and genetic consequences. Selective breeding that ignores health, diversity or natural behaviour may create short-term prestige and long-term instability.
+
+## 23.17 Rarity and valuation
+
+Beast rarity should use several separate categories rather than one universal rarity label.
+
+| Rarity dimension | Meaning |
+|---|---|
+| Population rarity | How many individuals exist in the wild |
+| Geographic rarity | How restricted the species' natural range is |
+| Breeding rarity | How difficult it is to breed and raise healthy offspring |
+| Lineage rarity | How uncommon a recognised inherited branch is |
+| Bonding rarity | How uncommon a compatible and willing partnership is |
+| Capability rarity | How unusual a particular ability is |
+| Evolutionary rarity | How rarely a recognised transformation occurs |
+
+A beast's market value may also reflect health, age, training, lineage documentation, temperament, legal status, transport difficulty, habitat needs and long-term care costs.
+
+Rarity does not equal combat strength or suitability. A common beast may be an excellent partner for a particular profession. An exceptionally rare beast may be unsuitable for a novice, require expensive habitat conditions or prefer not to bond at all.
+
+The market should distinguish lawful breeding, rescue and trade from poaching, false lineage claims, trafficking and the sale of protected juveniles.
+
+## 23.18 Beast records, appraisal and public standards
+
+A credible appraisal record should include, where safely observable:
+
+- Recognised species and confidence of identification.
+- Lineage and evidence supporting the claim.
+- Physical life stage and estimated age range.
+- Core development and method of assessment.
+- Health, injuries and known conditions.
+- Observed abilities and the conditions under which they were demonstrated.
+- Temperament and handling requirements.
+- Habitat, diet and care requirements.
+- Known training history.
+- Bonding history, where disclosure is lawful and consensual.
+- Uncertainties, disputed classifications and assessor identity.
+
+No appraisal should promise future evolution or guaranteed loyalty. Instruments can be inaccurate, records can be falsified and unusual species may not fit standard tests.
+
+Independent appraisers, beast physicians and registries can help prevent fraud. However, their institutions must be accountable: a registry should not become a tool for automatically confiscating unusual beasts or denying legitimate ownership and care.
+
+## 23.19 How the seven families relate to beast development
+
+Each family's breeding and cultivation traditions should influence its preferred training environments without making that family the sole owner of a species or elemental expression.
+
+- **Dark / Eternal Abyss Clan:** Its hidden multi-element tradition may create unusual research into cross-element compatibility, but this does not mean every Dark beast can cultivate all elements. The limits and exclusivity of this capacity remain open.
+- **Earth / Mountain Throne Clan:** Emphasises structural strength, endurance, subterranean adaptation, load-bearing ability and stable mana circulation. Training must account for body mass, terrain and habitat pressure.
+- **Wind / Heavenly Sky Clan:** Emphasises flight, navigation, balance, sensory range, aerial coordination and recovery from high-energy movement. Flight capability should remain species-specific.
+- **Lightning / Thunder Sovereign Clan:** Emphasises precision, controlled discharge, sensory response, mana measurement and safe handling of unstable output. Research must not justify reckless experimentation on living beasts.
+- **Light / Sacred Dawn Clan:** Emphasises health, rehabilitation, protective roles, social stability and carefully documented care. Healing and restoration remain limited, and Light's historical betrayal does not make every beast or descendant complicit.
+- **Fire / Crimson Flame Clan:** Emphasises heat tolerance, controlled energy release, endurance, forging environments and safe work around furnaces or volcanic conditions. Heat resistance is not immunity to all fire or exhaustion.
+- **Water / Azure Tide Clan:** Emphasises aquatic health, pressure adaptation, swimming, migration, water quality, flood response and sustained movement. A water-affinity beast should not automatically be able to live in every aquatic environment.
+
+These are broad institutional tendencies, not exclusive biological laws. Species may cross family borders through migration, trade, diplomacy, rescue or independent breeding.
+
+## 23.20 Beast evolution and story balance
+
+Evolution should create narrative possibilities rather than erase the world's established limits.
+
+A transformed beast may gain a new capability while losing or changing another. A larger body may require more food and space. A new organ may need time to stabilise. A specialised ability may work only in a particular environment. A rare lineage may attract political attention, poaching or unwanted breeding pressure.
+
+The following safeguards are recommended:
+
+- No guaranteed evolution from a single rare resource.
+- No automatic transformation at every realm breakthrough.
+- No universal evolution path shared by all species.
+- No assumption that the most evolved form is always the healthiest or happiest.
+- No instant mastery of new abilities after transformation.
+- No automatic transfer of a beast's new power to its tamer.
+- No resurrection or immortality as a default evolutionary reward.
+- No removal of an individual's temperament, agency or needs merely because it becomes more powerful.
+
+A beast's decision to accept, resist or avoid a transformation can itself become a meaningful character and ethical conflict.
+
+## 23.21 Open decisions before the beast system becomes canon
+
+The proposed framework establishes a consistent foundation, but the following author decisions remain open:
+
+1. Should the nine human realm names also be used as the formal comparison labels for beast core development, or should beasts have their own official realm terminology?
+2. Should all beasts possess a clearly identifiable core, or can some species use distributed or unusual mana organs?
+3. Should the general physical life stages be accepted, or should the world use a shorter set of standard stages?
+4. Is evolution available to every species in principle, or are some species biologically incapable of major transformation?
+5. Should lineage advancement be inheritable, individual-only, or possible in both forms depending on the case?
+6. Can a beast evolve without a tamer, through natural conditions and its own development?
+7. Can a tamer meaningfully assist evolution, and what limits prevent the process from becoming a purchased upgrade?
+8. Should failed evolution sometimes cause permanent injury, or should permanent consequences be limited to unusually dangerous cases?
+9. How much intelligence and communication ability should ordinary beasts possess, and how does this vary by species?
+10. Should beasts have a universal lifespan framework, or should lifespan remain entirely species-specific?
+11. Can beasts reproduce after bonding, evolution or long-term cultivation, and what biological restrictions apply?
+12. Should family-bred species be legally protected by family breeding rights, shared ecological law or a combination?
+13. What legal rights and protections should wild, bonded, rescued and protected beasts receive?
+14. Should a universal beast registry exist, or should independent registries cooperate through shared minimum standards?
+15. How should beast evolution interact with the known beast ranks and any existing species-rank terminology in the repository?
+
+**Final integration principle:** A beast should be understood through its species, lineage, physical maturity, core development, individual capabilities, health and relationship with its tamer. Evolution is a biological and mana transformation, not a simple level-up. A powerful beast remains a living individual with needs, limits and agency.
