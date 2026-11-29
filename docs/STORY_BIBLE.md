@@ -389,3 +389,16 @@ The protagonist's three loss-of-control tests have been extended into aftermath 
 **Arc position:** Stage 4 begins to emerge through deliberate effort, but Stage 5 is not yet established. He has not fully grasped the wider cost of refusing to change.
 
 **Status boundary:** The beast, location, feeding routine, dialogue and behaviour remain illustrative. No recovery status, species, temperament, trust level, contract or bond is established. See Section 22 of the Protagonist Development Blueprint.
+
+
+### 13.8 Responsibility when patience has a cost — editorial proposal, not canon
+
+**Status:** Editorial scene proposal only. This continues the illustrative beast-handling tests in Blueprint Sections 21–23; it does not establish a canon event.
+
+A sudden yard accident leaves a worker trapped beneath a fallen support beam. The protagonist's assigned beast could potentially help move it, but the animal refuses to approach amid the noise and urgency. He is tempted to keep trying because the beast's cooperation would be the fastest solution and would reassure him that their previous encounter has improved. He eventually stops trying to make the beast cooperate, secures it away from the work area, calls for additional handlers and equipment, and helps free the worker.
+
+**Character purpose:** The test distinguishes respecting an unwilling creature from abandoning responsibility. The protagonist's mistake is not that he refuses to force the beast; it is that he spends too long hoping for its cooperation before choosing and communicating an alternative. He recognises that his need for reassurance and fear of repeating his previous failure can make another person bear the cost.
+
+**Arc position:** Stage 4 moves towards Stage 5. His admission that he should have called for help sooner is an initial acknowledgement, not proof that he has fully understood or transformed.
+
+**Status boundary:** The accident, worker, beast response, equipment, injury, dialogue and outcome are illustrative proposals. No beast identity, species, element, rank, contract, permanent injury, named character or family event is established. See [Section 23 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#23-when-patience-is-no-longer-enough--responsibility-under-urgency).
