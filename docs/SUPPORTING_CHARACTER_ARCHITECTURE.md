@@ -67,6 +67,123 @@ This is a role map, not a fixed cast list. Several roles may eventually be combi
 | Romantic lead | Emotional intimacy and a parallel character arc | Her own goal, agency, values, boundaries, relationships and beast-taming perspective | Not designed; should be developed after the core cast architecture |
 | Beast characters | Independent non-human agency | Needs, preferences, fears, habits, memory, social behaviour, limits and choices | No first beast or species established; ancient beast soul remains an undecided earlier direction |
 
+
+## 3A. Side characters: small encounters that move the plot
+
+**Yes—side characters belong in the cast plan.** The story should include a deliberately designed layer of minor and episodic characters who can move events through a brief encounter, a practical task, a warning, a disagreement or a few lines of dialogue.
+
+Not every person who appears needs a full biography or a seven-stage transformation arc. Their purpose is to make the world feel inhabited and to let the plot advance through believable human contact rather than convenient narration.
+
+### Side-character tiers
+
+| Tier | Typical presence | Story function | Development depth |
+|---|---|---|---|
+| Recurring minor character | Appears across several chapters | Carries a continuing local problem, provides access or expertise, tracks a consequence, or becomes a familiar face in the clan | Short profile: goal, role, voice, attitude, useful knowledge, limitation and continuity notes |
+| Episodic plot mover | Appears in one short sequence or a few scenes | Delivers a specific obstacle, clue, opportunity, request, rumour, service or decision that changes what the protagonist can do next | Functional profile: immediate need, reason for encounter, information they can credibly know, and scene outcome |
+| Background world character | Brief appearance, sometimes unnamed | Makes the setting operational and believable: workers, visitors, customers, guards, handlers, trainees and ordinary clan members | Usually no biography; give them a clear task, behaviour and natural line of dialogue |
+| Named one-scene character | One encounter with a memorable consequence | Creates a personal impression, reveals a social rule, exposes a contradiction or leaves behind a lead that may matter later | Compact profile; only expand if the story brings them back |
+
+These tiers are flexible. A background character can become recurring if the story gives them a meaningful reason to return. Do not promote a one-scene character into a major cast member merely because they have a name.
+
+### Useful side-character roles for this novel
+
+These are a **story-function list**, not a fixed cast or a list of established characters. Roles can be combined, renamed, reassigned or omitted.
+
+| Role | Simple encounter or dialogue | How it can move the plot |
+|---|---|---|
+| Beast-feed seller or supplier | Mentions a shortage, a changed delivery route or a customer buying an unusual quantity | Introduces resource pressure, a lead or a practical clan problem |
+| Stable or beast-yard worker | Casually reports that a beast refuses a familiar handler, feed or route | Gives an observable detail that prompts investigation without explaining the answer |
+| Gate attendant | Stops someone because the authorisation, seal or schedule does not match | Creates a small obstacle and reveals how clan procedures work |
+| Record clerk | Cannot find a transfer entry, notices a duplicate name or asks who authorised a request | Exposes a record gap, administrative weakness or hidden discrepancy |
+| Messenger or courier | Delivers a message but cannot answer the question the recipient most wants to ask | Advances timing, creates uncertainty or forces a decision before clarification arrives |
+| Travelling merchant | Offers a trade, refuses a price or recognises an item from another territory | Opens a route to external markets, scarcity or political connections |
+| Caravan guard | Shares a practical observation about road conditions, attacks or unusual movement | Makes the wider world tangible and can foreshadow danger through limited eyewitness knowledge |
+| Apprentice handler | Asks a basic question, repeats a rumour or makes a small mistake | Lets the reader learn through interaction and shows how clan knowledge is passed on |
+| Beast healer's assistant | Requests a missing ingredient, refuses an unsafe shortcut or reports a change in a beast's condition | Connects beast welfare to resources, expertise and consequences |
+| Cook, cleaner or household worker | Notices who has been visiting, which rooms are being prepared or what supplies are disappearing | Reveals household routines and social patterns without turning the character into an all-knowing gossip |
+| Local child | Misunderstands an adult rule, repeats something overheard or asks an inconveniently direct question | Offers an unfiltered view of reputation, public belief or the effect of clan decisions |
+| Minor clan member | Raises a concern about rations, training access, safety or a family decision | Makes clan-building consequences visible to ordinary members |
+| Visiting retainer or representative | Uses careful courtesy while asking for a concession | Introduces negotiation, social pressure or a small test of the clan's standing |
+| Unsuccessful applicant or rejected trainee | Challenges a decision, asks for another chance or leaves with resentment | Shows the human cost of selection policies and can create a later ally or critic |
+| Beast owner from outside the clan | Requests help, complains about treatment or disputes a handling fee | Allows the protagonist to encounter different beast-taming practices and social expectations |
+
+### The side-character scene rule
+
+A side character should do at least one useful thing in the scene:
+
+1. **Change access:** allow, delay, deny or redirect the protagonist.
+2. **Change knowledge:** provide a fact, partial account, rumour, contradiction or eyewitness detail.
+3. **Change resources:** offer, withhold, sell, lose or request something needed.
+4. **Change a relationship:** show trust, prejudice, gratitude, resentment, fear or obligation.
+5. **Change the clock:** introduce a deadline, delay, warning or missed opportunity.
+6. **Change interpretation:** make the protagonist reconsider what he thought he understood.
+7. **Change the stakes:** reveal who else will be affected by a seemingly small decision.
+
+A scene does not need a dramatic revelation. A gate attendant asking for the correct authorisation can reveal that the protagonist has no authority to enter; a supplier saying a delivery is late can make the clan's shortage concrete; a stable worker refusing to call a frightened beast "disobedient" can reveal a different handling philosophy.
+
+### Keep dialogue ordinary and purposeful
+
+Side characters should not speak like walking encyclopaedias. Let them speak from their job, mood, knowledge and immediate concern.
+
+- A supplier talks about payment, stock, delivery and risk—not the entire economy.
+- A guard talks about what they personally saw—not the enemy's secret plan.
+- A clerk talks about records and procedure—not the whole political history.
+- A handler talks about the beast's observable behaviour—not a diagnosis beyond their expertise.
+- A child may repeat a rumour but should not automatically know whether it is true.
+
+Use partial knowledge. Let two people describe the same event differently. Distinguish what the character witnessed, what they heard, what they assume and what they deliberately conceal.
+
+### Five compact encounter patterns
+
+The following are reusable scene patterns, not canon events:
+
+**1. The practical obstacle**  
+The protagonist needs to collect or move something. A worker stops him because the order is incomplete. A short exchange reveals a procedure he did not know, and he must find the person authorised to resolve it. The scene advances the task and establishes the institution.
+
+**2. The ordinary remark with an important detail**  
+A stable worker complains that a particular beast has stopped eating when a certain cart arrives. The worker does not know why. The detail is small, credible and potentially useful; the protagonist must verify it rather than treat it as proof.
+
+**3. The transaction with a hidden cost**  
+A supplier offers a cheaper option but explains that delivery will be delayed or quality is uncertain. The protagonist must weigh cost against risk and may need to report the choice to someone with authority.
+
+**4. The rumour that changes direction**  
+A trainee repeats a story about a family or beast. Another character corrects one detail but admits they do not know the rest. The protagonist leaves with a question, not a convenient answer.
+
+**5. The brief human consequence**  
+A worker asks whether a delayed transfer means losing a day's pay or a trainee worries that a missed assessment will affect their place. The exchange makes a clan decision matter to someone who is not a leader.
+
+### Avoid these side-character traps
+
+- **Exposition vending machine:** they exist only to explain lore the protagonist could not otherwise learn.
+- **Convenient omniscience:** they know exactly the secret the plot needs, despite having no credible access to it.
+- **Disposable obstacle:** they block the protagonist only to be humiliated or defeated.
+- **Instant loyalty:** one kind exchange turns a stranger into a devoted follower.
+- **Rumour as fact:** hearsay is treated as confirmed truth without verification.
+- **Unnecessary cast inflation:** every shopkeeper, guard and passer-by gets a name, backstory and arc.
+- **False importance:** a one-scene character is framed as mysterious or significant without any payoff.
+- **Plot teleportation:** a character appears only because the author needs someone to deliver an object or message, with no believable reason they are there.
+
+The strongest side characters feel as though they were already doing something before the protagonist arrived and will continue doing it after he leaves.
+
+## 3B. Side-character quick-build card
+
+Use this short card for minor characters. Leave fields blank when they are not needed.
+
+1. **Name or identifier:** Name only if useful; otherwise role label.
+2. **Tier:** Recurring minor / episodic plot mover / background / named one-scene.
+3. **Current task:** What were they doing before the protagonist arrived?
+4. **Immediate want:** What do they want in this encounter?
+5. **Knowledge boundary:** What did they witness, hear, assume or conceal?
+6. **Voice marker:** One natural speech habit, level of formality or characteristic phrase pattern—not a forced catchphrase.
+7. **Attitude to the protagonist/clan:** Why do they respond this way?
+8. **Plot movement:** What changes because of this encounter?
+9. **After-effect:** What remains unresolved, remembered or consequential?
+10. **Return potential:** None / possible / planned recurring appearance.
+11. **Status:** Proposal / approved / unresolved.
+
+For a background character, items 1, 5, 8 and 10 may be enough. Do not overdesign people whose only purpose is to make a location or process feel real.
+
+
 ## 4. The strongest starting cluster: the fourth-concubine branch
 
 **Editorial recommendation:** Begin detailed character development with the protagonist's immediate family branch, especially the siblings, while keeping the mother and patriarch as already-established anchors.
