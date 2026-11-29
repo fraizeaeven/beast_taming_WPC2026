@@ -523,3 +523,20 @@ Later, the protagonist corrects the record about the handling exercise. The supe
 **Arc position:** Stage 6 effort. He practises trust and accountability but still wants reassurance that others have noticed his improvement. This is not Stage 7 or proof that trust has been restored.
 
 **Status boundary:** The trainee, barrier, transport frame, handler, instructor, transfer, delay, dialogue and outcome are illustrative proposals only. No names, beast identity, species, element, rank, contract, diagnosis, injury, family event or new world rule are established. See [Section 30 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#30-the-person-he-had-already-judged--editorial-proposal).
+
+
+### 13.16 When a trusted peer makes a mistake — editorial proposal, not canon
+
+**Status: PROPOSAL ONLY. Not canon.** This scenario tests whether the protagonist can respond to a trusted person's genuine mistake without treating disappointment as proof that nobody can be trusted.
+
+**Proposed situation:** During a routine beast transfer, a gate's lower fastening shifts under pressure. Its secondary catch holds, but the transfer is stopped. The protagonist's peer, with whom he has gradually rebuilt trust, was responsible for securing the pin. The peer thought he had completed the task, was called away to help with another frame, and failed to check again when he returned. The mistake is real and consequential but not malicious.
+
+**Protagonist's response:** His first reaction is anger and the urge to take over, blame the peer publicly, or distance himself from the mistake. He calls the responsible handler rather than attempting to approve the fastening himself. When asked what happened, he gives an accurate account of the peer's explanation; he neither conceals the error to protect the friendship nor exaggerates it to protect his reputation. The handler secures the fastening and delays the transfer while adjoining barriers are inspected. The peer reports the incomplete check and helps inspect the remaining fastenings under supervision.
+
+During the checks, the protagonist notices himself watching the peer more closely because his confidence has been shaken. When the peer finds another misaligned bracket, the protagonist tells him to report it himself rather than taking over. Later, he tells the peer he is angry and needs him to check properly, especially after an interruption. They agree to verify the handover before the next transfer. The friendship is not instantly restored to its previous ease.
+
+**Psychological purpose:** Trust does not mean assuming someone will never make a mistake. Accountability does not require treating one mistake as proof that a person is permanently unreliable. The protagonist can be disappointed, require honest reporting and insist on a better check without turning the incident into a loyalty test. He can allow the peer to continue contributing instead of taking control of every task.
+
+**Arc position:** Stage 6 effort under relational disappointment. He holds the peer accountable without withdrawing all trust, but still feels the urge to monitor and protect himself. This is not Stage 7 or proof that his trust is stable.
+
+**Status boundary:** The peer, gate, fastening, handlers, transfer, delay, dialogue and outcome are illustrative proposals only. No names, beast identity, species, element, rank, contract, diagnosis, injury, family event or new world rule are established. See [Section 31 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#31-when-trust-is-disappointed--editorial-proposal).
