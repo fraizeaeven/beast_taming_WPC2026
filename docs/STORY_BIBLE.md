@@ -540,3 +540,22 @@ During the checks, the protagonist notices himself watching the peer more closel
 **Arc position:** Stage 6 effort under relational disappointment. He holds the peer accountable without withdrawing all trust, but still feels the urge to monitor and protect himself. This is not Stage 7 or proof that his trust is stable.
 
 **Status boundary:** The peer, gate, fastening, handlers, transfer, delay, dialogue and outcome are illustrative proposals only. No names, beast identity, species, element, rank, contract, diagnosis, injury, family event or new world rule are established. See [Section 31 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#31-when-trust-is-disappointed--editorial-proposal).
+
+
+### 13.17 The protagonist's own mistake costs someone an opportunity — editorial proposal, not canon
+
+**Status: PROPOSAL ONLY. Not canon.** This is the final planned major test of the protagonist's current development arc. Having learned to trust others and hold them accountable, he must face a mistake of his own that costs someone he cares about a real opportunity.
+
+**Proposed situation:** The protagonist and a trusted peer prepare an eastern transfer route before an afternoon beast-handling assessment. The peer checks the upper fastening; a handler checks the lower catch. The protagonist checks the main gate, hears that the transport frame is ready, but does not personally inspect the wheel assembly. He reports the entire route as ready. Before the assessment, a handler discovers that a wheel catches against the side rail because its bracket has shifted. The transfer and assessment are postponed.
+
+**The protagonist's mistake:** He initially says he assumed the remaining part had been checked. He then recognises that nobody told him the wheel assembly had been inspected. He joined separate pieces of information into a conclusion he had not verified. The error is his unsupported overall confirmation, not the peer's limited and accurate report.
+
+**Consequence:** The peer loses the afternoon assessment slot, which is reassigned to another prepared trainee. The protagonist corrects the report: the peer checked only the upper fastening, the handler checked the lower catch, and the protagonist confirmed readiness without checking the frame. The record is amended, but the lost slot is not restored.
+
+**Emotional and relational response:** The protagonist wants to explain that he relied on what he heard, but recognises that intention does not remove responsibility. He apologises specifically for making an unsupported confirmation and for the peer losing the opportunity because of it. The peer is hurt and does not want to talk. The protagonist accepts the distance without demanding forgiveness or reassurance.
+
+**Psychological purpose:** Responsibility is not about appearing dependable. It requires honesty about what one knows, what one has not verified, and what one's actions cost other people. Correcting the report is necessary but does not restore the lost opportunity. An apology does not purchase forgiveness, and doing the right thing afterward does not guarantee that damage can be undone.
+
+**Arc position:** Stage 6 effort, approaching the deeper realisation required for Stage 7. He owns his mistake and accepts that the harm cannot be fully undone. This is not Stage 7 or proof of complete transformation.
+
+**Status boundary:** The peer, handler, transfer route, equipment defect, assessment slot, dialogue and outcome are illustrative proposals only. No names, beast identity, species, element, rank, contract, diagnosis, injury, family event or new world rule are established. See [Section 32 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#32-the-mistake-he-couldnt-blame-on-anyone-else--editorial-proposal).
