@@ -2772,3 +2772,71 @@ Do not label Stage 5 fully complete. He has not yet demonstrated a broad underst
 ### 24.7 Development question carried forward
 
 Can he begin asking for another person's judgement before he has already tried to prove himself—and can he accept help without turning the favour into a debt he must repay immediately?
+
+
+## 25. When helping costs him an opportunity — editorial proposal
+
+> **Status:** Editorial scene proposal only; not canon. This is a follow-up character test to Section 24. It tests whether the protagonist can offer help when doing so threatens something he genuinely wants, rather than merely whether he can ask for help when he is uncertain.
+
+### 25.1 The dramatic test
+
+The protagonist is selected for a modest practical assessment opportunity. It is not a major promotion or a life-changing reward, but it matters because it represents a chance to be trusted with work beyond assisting others. Before the briefing, a younger trainee asks him to check a western pen gate that has been slipping ahead of a scheduled transfer. The trainee has already raised the concern, but the responsible supervisor needs someone to inspect it before the transfer.
+
+The protagonist initially tells the trainee to wait or ask someone else. He looks at the assessment notice and understands that helping may cost him the briefing or his place. He has earned the opportunity and does not want to lose it because someone else's arrangements have failed.
+
+He notices the trainee's anxious hand movement, recognises a gesture he himself makes when expecting rejection, and agrees to inspect the gate. He does not promise to repair it. At the gate, he observes that the pin shifts under pressure but cannot confidently determine whether the pin or lower bracket is the source. He stops rather than forcing a repair and calls the supervisor. The supervisor and another handler inspect and arrange a safe repair and delayed transfer.
+
+By the time the protagonist returns, the assessment briefing has begun and his place has been assigned to another trainee. The instructor allows him to observe this round but does not restore his place or praise his choice. The younger trainee later thanks him and apologises for the missed opportunity. The protagonist says it was not the trainee's fault, but his response is flat and his disappointment remains.
+
+### 25.2 Why the choice matters
+
+The opportunity must be real. He has wanted to be selected for a practical assessment because it offers visible evidence that he is trusted. Losing it touches the same conditional-worth wound as earlier scenes.
+
+His decision is not pure or effortless:
+- He initially resents being approached when he finally has something important to protect.
+- He considers refusing and has a legitimate right to protect his own opportunity.
+- He notices the trainee's anxiety partly because it resembles his own experience of asking for help.
+- He chooses to inspect the gate, but still hopes the task will be quick enough for him to return.
+- When he loses his place, he feels anger and disappointment rather than instant moral satisfaction.
+- He does not demand gratitude or turn the help into a debt, but he is not suddenly free of resentment.
+
+The scene should not imply that every request from another person overrides his own needs. The test is whether he can weigh another person's legitimate need without treating his own opportunity as the only thing that matters.
+
+### 25.3 Emotional and behavioural breakdown
+
+- **Trigger:** A younger trainee asks for help with a gate that must be checked before a scheduled transfer, just as the protagonist is about to attend an assessment for which he has been selected.
+- **Automatic reaction:** His attention returns to the assessment notice; irritation rises before he consciously weighs the safety concern.
+- **Interpretation:** He thinks the trainee is asking him to sacrifice an opportunity he has worked to earn because other people failed to arrange their responsibilities.
+- **Emotional mixture:** Pride, anticipation, resentment, anxiety, sympathy, guilt and disappointment.
+- **Physical response:** His thumb lingers on the notice; his stomach tightens as he hears the briefing bell; after losing his place, the disappointment feels heavy beneath his ribs.
+- **Visible expression:** He answers too quickly at first, then becomes practical and focused at the gate. When told his place has been given away, he keeps his response controlled.
+- **Concealment:** He tells himself he is helping only because the gate needs checking, not because he recognises the trainee's fear. He also avoids admitting how much the assessment mattered.
+- **Choice:** He agrees to inspect the gate, recognises the limits of his knowledge, and calls the supervisor instead of forcing a repair.
+- **Consequence:** The gate is checked and repaired before transfer, but he misses the briefing and loses his place for this round. He receives no immediate reward.
+- **Continuity:** He has begun making deliberate efforts to change, but his old belief that recognition is scarce remains active.
+
+### 25.4 Seven-stage arc placement
+
+**Primary movement: Stage 6 effort under a different kind of cost.**
+
+Section 24 tested whether he could seek help and accept another person's expertise. Section 25 tests whether he can offer help when doing so threatens his own chance to be recognised.
+
+Do not present the decision as proof of completed transformation. He still feels the loss, still wants recognition and may privately wonder whether he should have protected his place. The growth lies in the choice he makes while those feelings remain—not in becoming selfless or indifferent to his own future.
+
+### 25.5 Editorial assessment and guardrails
+
+1. The assessment opportunity must be meaningful to him, even if it is modest in the wider story.
+2. The trainee's need must be legitimate and time-sensitive, not a contrived trick or an attempt to exploit him.
+3. The protagonist must have a real choice. Do not make refusal automatically villainous or helping automatically virtuous.
+4. He should not be expected to perform a technical repair beyond his competence. His useful action is to inspect, report what he observes and involve the responsible supervisor.
+5. The supervisor and instructor should remain ordinary authority figures, not perfect mentors who deliver a lesson.
+6. The lost place must be a proportionate consequence of missing the briefing, not a punishment engineered to prove the moral point.
+7. Do not restore his opportunity immediately, award him a promotion, or have his father praise him for the choice.
+8. The trainee may be grateful and uncomfortable, but must not become a perfect moral guide or therapist.
+9. The protagonist's disappointment is valid. Do not shame him for wanting the opportunity or imply that caring about his own future is selfish.
+10. Do not make this a permanent pattern in which he sacrifices every opportunity for anyone who asks.
+11. No names, sibling identities, permanent relationships, beast identity, species, element, rank, contract, new beast-taming rule or canon family event are established.
+
+### 25.6 Development question carried forward
+
+Can he learn to consider another person's need without treating his own hopes as worthless—and can he keep choosing responsibly when doing so does not guarantee recognition, gratitude or a future reward?
