@@ -2909,3 +2909,61 @@ This scene does not establish Stage 7 transformation. The protagonist still feel
 ### 26.6 Development question carried forward
 
 Can he take responsibility for the harm caused by his judgement without making the injured person responsible for relieving his guilt—and can he accept that doing the right thing may not restore what he damaged?
+
+
+## 27. The Choice She Couldn't Understand — Editorial Proposal
+
+**Status: PROPOSAL ONLY. Not canon.** This section tests the protagonist's ability to maintain a principled decision when someone whose approval matters deeply to him misunderstands that decision. The mother is the proposed loved one because her opinion is emotionally significant to him and because his protective instinct toward her can conflict with her agency and perspective.
+
+### 27.1 Core test
+
+Can he tolerate being seen as disloyal, foolish or wrong by his mother without immediately defending himself, manipulating her feelings, withdrawing affection, or abandoning a necessary decision simply to regain her approval?
+
+The intended growth is not emotional detachment. He still wants her to understand and be proud of him. The change is that her agreement no longer becomes the price he must pay before acting on a judgement he has honestly examined.
+
+### 27.2 Proposed situation and causal sequence
+
+1. During preparations for a beast transfer, the protagonist notices an irregularity in one beast's behaviour and movement. He cannot diagnose its cause, but he believes the available report is insufficient to clear it for transfer.
+2. He reports only what he has observed to the responsible supervisor. The supervisor orders a physical inspection before authorising the transfer.
+3. The protagonist's older brother remains the assigned lead for the inspection. Because the protagonist made the original observation, he is asked to accompany the inspection and explain what he noticed. His role is subordinate and practical; he does not take over his brother's assignment.
+4. His mother hears that he has agreed to accompany the brother whom their father selected. She does not know the full sequence and interprets his decision as accepting another diminished position in the family, possibly allowing himself to be used in order to remain near his father's favour.
+5. She urges him to refuse. Her concern is credible: she has watched him be overlooked and fears that he is once again confusing usefulness with being valued.
+6. He explains that the inspection must happen before the beast is cleared. He does not claim certainty about the beast's condition and does not portray his brother as malicious.
+7. His mother remains unconvinced. She believes he could step away and let the family bear the consequences of its own decision.
+8. He feels the old pull to surrender the assignment, make his mother feel guilty for doubting him, or explain repeatedly until she agrees. He recognises that part of him also wants his father to notice that his observation mattered.
+9. He chooses to attend the inspection because the concern remains unresolved, not because he wants to serve his brother or secure his father's approval. He gives his mother an honest explanation once and allows her to remain upset.
+10. She tells him not to return expecting praise or reassurance. He leaves hurt and uncertain, still wishing she understood.
+
+### 27.3 Emotional and behavioural design
+
+- **Automatic reaction:** His jaw tightens; his fingers curl; he begins assembling facts and explanations as if a complete report could force her to see his intention.
+- **Interpretation:** He initially hears her concern as another judgement that he is weak or incapable. Beneath that defensive reading, he understands that she is afraid he will be hurt again.
+- **Mixed emotions:** Frustration at being misunderstood; guilt because he knows she has reasons to worry; shame at how badly he wants her approval; quiet pride that he noticed a real concern; fear that the choice will cost him closeness with her.
+- **Physical response:** Tight jaw, curled fingers, a held breath, and trembling hands after he leaves. Avoid melodramatic collapse.
+- **Old coping options:** Over-explain; imply she is preventing him from doing the right thing; withdraw warmth; abandon the decision to earn back her approval.
+- **New effort:** State what he observed and why the inspection matters. Admit uncertainty. Do not use his mother's fear against her. Do not demand that she understand. Continue with the decision while accepting its emotional cost.
+- **Residual flaw:** He still wants her to be proud, and he may privately replay her words or question whether he is being used. His mixed motive does not invalidate the practical reason for attending.
+
+### 27.4 The mother's perspective and agency
+
+The mother must not be written as irrational or merely obstructive. Her fear is grounded in her knowledge of how often the protagonist has been overlooked and how easily he turns an opportunity to be useful into a chance to prove his worth. She may correctly identify that his father or brother could benefit from his work without giving him recognition. Her conclusion that he should refuse can still be wrong for the immediate practical situation.
+
+She does not owe him instant understanding, comfort or praise. Her hurt may remain after he leaves. Do not make her apologise simply to validate his choice.
+
+### 27.5 Editorial guardrails
+
+1. Keep the practical sequence clear: concern reported → supervisor orders inspection before clearance → brother remains lead → protagonist accompanies because he made the observation. Do not write the transfer as already stopped and the inspection completed before he agrees to attend.
+2. The protagonist cannot diagnose the beast. He reports observable behaviour and asks for proper examination.
+3. The brother is not automatically a villain; his motives and competence remain open.
+4. The father does not need to be present or secretly reward the protagonist.
+5. Do not make the protagonist wholly selfless. Recognition from his father and approval from his mother still tempt him.
+6. Do not make silence or withholding information the supposed virtue. He communicates honestly once; the test is tolerating disagreement, not manufacturing miscommunication.
+7. Do not reward him with immediate praise, reconciliation, affection or a better family position.
+8. Do not imply that every disagreement with his mother should be endured without reconsideration. He must remain open to evidence that his decision is wrong.
+9. No names, beast identity, species, element, rank, contract, diagnosis, permanent injury, family event or new world rule are established.
+
+### 27.6 Arc placement and development question
+
+**Arc position:** Stage 6 effort under emotional pressure. It tests whether he can keep making a considered choice while someone he loves withholds approval. It is not Stage 7, not proof that he has outgrown his need for recognition, and not a stable new habit.
+
+**Development question:** Can he remain truthful and responsible when doing what he believes is necessary makes someone he loves think less of him—and can he keep listening to her concerns without making her approval the condition for his decision?
