@@ -3096,3 +3096,64 @@ He does not need to reject praise as a defence against dependence. He can apprec
 **Arc position:** Stage 6 effort, with emerging independent judgement about recognition and authority. He still wants praise and feels rejected when the opportunity is withdrawn. This is not Stage 7 or proof that he is free from approval-seeking.
 
 **Development question:** Can he accept that someone has accurately recognised his ability without accepting that person's values, authority or conditions as the price of being recognised?
+
+
+## 30. The Person He Had Already Judged — Editorial Proposal
+
+**Status: PROPOSAL ONLY. Not canon.** This test follows the protagonist's accountability failure involving a younger trainee. It asks whether he can change how he treats someone he previously misjudged, especially when success depends on listening to that person rather than taking control.
+
+### 30.1 Proposed situation
+
+The protagonist is assigned a modest coordination task in a beast-transfer yard: check the route's gates, confirm handlers are ready, and report before the transfer begins. A younger trainee is checking a side barrier. This is the same illustrative trainee from Section 26, whose hesitation the protagonist previously misread as fear and whose opportunity was affected by his inaccurate report.
+
+The trainee says the barrier's lower catch shifts when the transport frame turns near a corner. The trainee has already reported it. The protagonist initially responds with questions that imply doubt and irritation, then notices a scrape near the catch and asks when it shifts. The trainee demonstrates the problem using the empty frame. The catch moves under pressure.
+
+The protagonist recognises that he was more ready to question this trainee than he might have been with someone else. He allows the trainee to explain the issue directly to the handler while he keeps the route clear. The handler examines the barrier, confirms it needs adjustment, and delays the transfer until it is safe. After repair, a second check is requested before the transfer proceeds.
+
+### 30.2 The protagonist's response
+
+- His first reaction is suspicion and irritation. He asks whether the trainee has tried locking the catch and why it has not been fixed.
+- The trainee says the problem was already reported. The protagonist feels the weight of his earlier mistake but does not immediately become warm or apologetic.
+- He asks for specific observations: when the catch shifts and how often the trainee has seen it.
+- He checks the physical evidence and watches the trainee demonstrate the problem.
+- He chooses not to take over the report. He tells the trainee to explain it to the handler while he keeps the route clear.
+- When the instructor asks about the delay, the protagonist accurately says the trainee reported the shifting catch and he checked it. He does not hide the trainee's contribution or claim sole credit.
+- The instructor notes that the equipment check should have been completed before the scheduled transfer. The protagonist accepts the operational criticism without pretending he caused the defect.
+- After the transfer, he apologises specifically for having judged the trainee's earlier hesitation without asking why it happened.
+- The trainee says he still does not know whether he can trust the protagonist with his reports. The protagonist initially feels irritated and wants recognition for having changed, but does not demand reassurance.
+
+### 30.3 Core psychological discovery
+
+The protagonist's earlier apology and correction did not automatically restore trust. He must now behave differently when the same person has information he needs.
+
+Trust is not blind acceptance. He asks concrete questions, checks the evidence, and then gives the trainee room to communicate directly with the responsible handler. The trainee's observation matters; the protagonist's role is to listen, verify, coordinate and avoid taking over.
+
+The protagonist also learns that accountability is not a transaction. Correcting the record does not purchase forgiveness, and one good decision does not erase the earlier harm.
+
+### 30.4 Emotional response and behaviour
+
+- **Automatic reaction:** He slows when he recognises the trainee, becomes guarded, and begins questioning the report.
+- **Interpretation:** He may tell himself he is simply being thorough. Gradually he notices that his scrutiny is coloured by his earlier judgement and his reluctance to admit it.
+- **Mixed emotions:** Suspicion, irritation, guilt, embarrassment, respect for the evidence, anxiety about the delayed task, and a desire to be seen as fair.
+- **Physical response:** Tight jaw, pressure in his palm, brief tension when the trainee says he has already reported the issue, and heaviness in his chest when the trainee says trust has not returned.
+- **Old coping options:** Take over the task, dismiss the trainee's report, defend his earlier judgement, or demand credit for behaving better now.
+- **New effort:** Ask for observable details, verify the claim, let the trainee speak for himself, report the trainee's contribution accurately, and accept that trust may take longer than one scene to rebuild.
+- **Residual flaw:** He still wants the trainee to acknowledge his improvement. The trainee's refusal to offer reassurance irritates him.
+
+### 30.5 Editorial guardrails
+
+1. The trainee must retain agency and competence. He is not present merely to teach the protagonist a lesson.
+2. The trainee's caution is justified by the earlier harm. Do not make him instantly forgive or warmly praise the protagonist.
+3. The protagonist should not trust blindly. His choice follows specific observations and a demonstration he can verify.
+4. The protagonist is not a mechanic or final safety authority by default. The responsible handler examines and approves the barrier.
+5. The transfer delay has a real operational cost and may be recorded as part of the protagonist's assignment. Do not make the instructor unfair merely to punish him.
+6. The protagonist must not claim sole credit or erase the trainee's prior report.
+7. His apology should identify the earlier mistake—assuming the trainee was afraid without asking why he stopped—not ask the trainee to comfort him.
+8. Do not resolve the trainee's lost opportunity or relationship in this scene. A future review may be possible, but no reversal is promised.
+9. No names, beast identity, species, element, rank, contract, diagnosis, injury, family event or new world rule are established.
+
+### 30.6 Arc placement and development question
+
+**Arc position:** Stage 6 effort. He begins practising trust and accountability through behaviour, but still wants reassurance that others have noticed his improvement. This is not Stage 7 or proof that trust has been fully restored.
+
+**Development question:** Can he give someone he previously misjudged a fair chance to be heard—even when doing so requires him to surrender control and accept that the person may still not trust him?
