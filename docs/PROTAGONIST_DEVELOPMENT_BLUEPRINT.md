@@ -2528,3 +2528,247 @@ Stage 5 should not be treated as complete merely because he admits, "I should ha
 ### 23.7 Development question carried forward
 
 The next test should examine whether he can take responsibility before a crisis forces him to: can he communicate uncertainty, ask for help and make a plan without interpreting those actions as proof that he is weak or unworthy?
+
+
+## 24. Asking before he breaks — an early effort to seek help
+
+> **Status:** Editorial scene proposal only; not canon. This is a follow-on character test to Section 23. The yard, equipment, task, handler and dialogue are illustrative. No beast identity, species, element, rank, contract, family event or named character is established.
+
+### 24.1 Purpose of the test
+
+Section 23 showed the protagonist recognising, under pressure, that he should have called for help sooner. That admission is not enough. The next test must show whether he can act on the lesson when there is no emergency forcing him to do so.
+
+Give him a modest responsibility with a real but preventable risk. He notices something he cannot confidently assess. His old instinct is to hide the uncertainty, complete the task alone and protect the impression that he is capable. The changed behaviour is to report what he has noticed and ask someone more experienced to check it before the task proceeds.
+
+**Central question:** Can he ask for help while there is still time—and before anyone has to pay for his pride?
+
+### 24.2 Scene draft — The Question He Nearly Swallowed
+
+The latch would not sit properly.
+
+He pushed the gate closed and tried the pin again. It caught halfway, then slipped back with a dull metallic click.
+
+He frowned.
+
+The beast enclosure was empty for the moment. The next transfer was not scheduled for another hour, but the gate had to be checked before then. It was a small task. Exactly the sort of task he had wanted people to trust him with.
+
+He crouched and examined the hinge.
+
+The lower bracket sat slightly out of line. He could see that much. The pin was worn, too, though he could not tell whether the wear was the reason it slipped or merely an old mark.
+
+He pressed the gate inward with his shoulder and tried again.
+
+The pin caught.
+
+For a moment, satisfaction warmed his chest.
+
+There. It worked.
+
+Then he released the gate.
+
+The metal shifted. The pin slid halfway out.
+
+His hand remained on the latch.
+
+He could try bending the bracket back. There was a hammer in the maintenance box. He had watched the workers do repairs like this. It did not look difficult.
+
+He could probably make it hold.
+
+Probably.
+
+The word irritated him.
+
+He glanced towards the yard entrance. A handler was checking the transfer equipment. If he called him over, the man might ask why he had not noticed the problem sooner. Worse, he might decide the task was too much for him and give it to someone else.
+
+The protagonist rubbed his thumb against the side of his finger.
+
+It was a small repair. He should be able to manage it.
+
+He looked at the pin again.
+
+If it slipped during the transfer, the gate could swing open. He did not know how the beast would react. He did not know whether the other workers would be close enough to stop it safely.
+
+He knew what he wanted to say.
+
+*I can fix it.*
+
+The words stayed behind his teeth.
+
+He stood and called across the yard.
+
+"Can you check something?"
+
+The handler looked up. "What?"
+
+"The lower latch. It isn't holding."
+
+"Did you repair it?"
+
+"No."
+
+"Then why are you calling me?"
+
+The question landed harder than it should have.
+
+He felt his shoulders tighten.
+
+"I don't know if the bracket is bent or the pin is worn," he said. "I can see it slipping, but I don't know which part needs replacing. Can you check it with me before the transfer?"
+
+The handler studied him for a moment.
+
+"Show me."
+
+The protagonist stepped aside.
+
+The man crouched, tested the gate and pulled the pin free. He examined the lower bracket, then turned the pin between his fingers.
+
+"Bracket's shifted. Pin's worn as well."
+
+"So both?"
+
+"Looks that way."
+
+The protagonist nodded, trying not to look relieved.
+
+"Can it be repaired?"
+
+"Yes. But not by forcing the gate shut."
+
+He looked at the latch.
+
+"I didn't force it."
+
+The handler glanced at the fresh scrape beside the bracket.
+
+The protagonist followed his gaze.
+
+He had.
+
+"Not much," he muttered.
+
+"Enough to make more work."
+
+The handler stood and called for a replacement pin and a second worker. The protagonist moved to help, but the man stopped him.
+
+"Hold the gate steady. Don't touch the bracket."
+
+He obeyed.
+
+They worked together. The second worker brought the replacement part. The handler realigned the bracket while the protagonist kept the gate from shifting. It took longer than he expected. The transfer schedule had to be delayed.
+
+When the latch finally held, the handler tested it several times before nodding.
+
+"That will do for now. It needs a proper repair later."
+
+The protagonist looked at the pin in the man's hand.
+
+"Would it have held if I had bent the bracket back?"
+
+"Maybe. Maybe it would have cracked."
+
+He did not like that answer.
+
+"How am I supposed to know the difference?"
+
+"You're not. Not yet."
+
+The words were not cruel. They were not especially kind, either.
+
+The handler placed the worn pin in the maintenance box.
+
+"Next time, report it before you start forcing things."
+
+The protagonist's face warmed.
+
+"I did report it."
+
+"After you tried to make it hold."
+
+He looked at the scrape again.
+
+There was no point arguing.
+
+The second worker gave him a brief glance. "Could've been worse."
+
+That was not praise. It sounded more like a warning.
+
+The protagonist nodded.
+
+"Yes."
+
+He wanted to explain that he had called for help before the transfer. That he had stopped. That he had not repeated the mistake from the yard accident.
+
+But the gate had still been damaged further because he had tried to make it work first.
+
+He had changed one decision.
+
+Not all of them.
+
+As the workers left, he stayed beside the enclosure and tested the latch once more under the handler's supervision.
+
+It held.
+
+He stepped back.
+
+The task had not been completed by him alone. The delay would be recorded. Someone else had done the repair.
+
+He felt the familiar sting of being less useful than he had wanted to be.
+
+Then he looked at the gate.
+
+It was secure.
+
+That had to count for something, even if nobody praised him for it.
+
+### 24.3 Emotional and behavioural breakdown
+
+- **Trigger:** A modest task reveals a fault he can observe but cannot confidently diagnose or repair.
+- **Automatic reaction:** He tries the latch repeatedly and begins considering an improvised repair.
+- **Interpretation:** Asking for help may make him appear incapable and cost him the responsibility he wanted.
+- **Emotional mixture:** Frustration, embarrassment, fear of being judged, concern about the transfer and a reluctant awareness that the risk is not his alone.
+- **Physical response:** Thumb rubbing against his finger, shoulders tightening, hand lingering on the latch and warmth rising into his face when the handler identifies the scrape.
+- **Visible expression:** He tries to sound practical rather than uncertain. His answer becomes more direct only after he decides to call the handler.
+- **Concealment:** He nearly presents the problem as a simple repair he can manage. After the handler arrives, he wants to defend the small amount of force he used.
+- **Choice:** He reports what he can observe, admits what he cannot determine and asks for a joint inspection before the transfer.
+- **Consequence:** The transfer is delayed, the repair is completed by a more experienced handler, and the protagonist's earlier attempt has caused a little extra work. The gate is safe, but he does not receive sole credit.
+
+### 24.4 What this demonstrates
+
+**A genuine first effort:**
+- He asks before the risk becomes an emergency.
+- He gives the other person useful information instead of merely saying, "I can't do it."
+- He accepts that the task may be delayed and that someone else may take over.
+- He does not claim that asking for help makes him suddenly comfortable with dependence.
+
+**The remaining flaw:**
+- He still tries to make the latch work before asking.
+- He still worries more than he wants to admit about losing the responsibility.
+- He still feels diminished when someone else completes the repair.
+- He may privately count the delay as a failure, even though reporting the fault prevented a greater risk.
+
+The change is real because he chooses differently while the old impulse is still present. It is incomplete because he waits until he has already tried to protect his image.
+
+### 24.5 Seven-stage arc placement
+
+**Primary movement: early Stage 6 effort, built on an emerging Stage 5 realisation.**
+
+Section 23 introduced the possibility that his hesitation can make others bear the cost. This scene gives him a chance to act on that recognition before anyone is hurt.
+
+Do not label Stage 5 fully complete. He has not yet demonstrated a broad understanding of how his coping habits affect others across different situations. Nor has he embraced Stage 6 as a stable pattern. This is one deliberate attempt, and the emotional cost remains visible.
+
+### 24.6 Editorial guardrails
+
+1. The fault must be visible enough for him to notice but technically uncertain enough that asking an experienced handler is sensible.
+2. Do not make him incompetent at every practical task. His limitation here is a gap in experience, not stupidity.
+3. Do not make the handler cruel or magically insightful. A direct, ordinary correction is enough.
+4. Do not reward him with instant praise, promotion or his father's approval.
+5. Keep the consequence proportionate: a delayed transfer and minor extra work, not an avoidable disaster.
+6. His request should contain useful observations and a specific ask. He is learning to communicate uncertainty, not merely call for rescue.
+7. Let him feel embarrassed and disappointed. A good decision does not have to feel good immediately.
+8. Do not treat the repaired latch as proof of a beast bond or as a new beast-taming mechanic.
+9. The scene should not erase the earlier delay in Section 23. His progress is incremental.
+10. No named character, beast identity, species, element, rank, contract, family event or permanent world-system rule is established.
+
+### 24.7 Development question carried forward
+
+Can he begin asking for another person's judgement before he has already tried to prove himself—and can he accept help without turning the favour into a debt he must repay immediately?
