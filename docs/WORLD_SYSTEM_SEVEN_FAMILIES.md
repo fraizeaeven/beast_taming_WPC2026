@@ -6901,3 +6901,322 @@ The following are the most consequential author decisions. They are not resolved
 10. Should the Sixfold Accord have formally ended, remain dormant, or survive as a collection of secret and public agreements?
 
 **Phase 2 design principle:** The seven families should share the same underlying laws of cultivation, bonding, ecology, politics and consequence, while expressing those laws through different institutions, cultures, military doctrines and economic strengths. Consistency should make the families believable—not make them identical.
+
+
+# 22. Universal Cultivation Realms — Shared Mana-Core Progression
+
+**Development status:** Proposed universal framework for author review. This section develops the world's common cultivation progression. It does not confirm final realm names or numerical limits until the author accepts them. The family elemental paths remain specialised disciplines, and Dark's six military partnership qualifications remain a separate assessment system.
+
+## 22.1 Purpose and core design
+
+The seven families share one underlying mana system. Their elemental affinities, training traditions and bonded beasts may differ, but the fundamental process of accumulating, refining and controlling mana follows common principles.
+
+**Core principle:** Universal cultivation realm measures the development and capacity of an individual's mana core. It does not directly measure intelligence, combat experience, elemental mastery, bond quality, military rank or political authority.
+
+The proposed system has nine universal realms, preceded by a non-realm preparatory condition. Each realm represents a qualitative change in the cultivator's mana core and ability to use mana safely. The names are provisional and can be revised without changing the underlying structure.
+
+This structure is intended to be easy to understand in the novel: readers can recognise a person's broad cultivation stage while still seeing meaningful differences in skill, affinity, experience, beast partnership and tactics.
+
+## 22.2 Mana and the formation of a human core
+
+Mana exists throughout the environment, though its density and stability vary by region, terrain, season and local mana veins. Living beings interact with ambient mana in different ways. Humans generally need disciplined breathing, concentration and repeated exposure to begin accumulating it.
+
+An ordinary person may spend many years breathing and slowly gathering ambient mana before forming a stable internal core. The established worldbuilding estimate of approximately **seventy years for natural, unassisted core maturation** should be treated as a broad baseline, not an exact biological deadline for every person.
+
+The **cultivation script** is a recited catalyst that organises breathing, attention and mana circulation. It accelerates accumulation and helps prevent wasteful or unstable practice. It does not create mana from nothing, guarantee talent, or remove the need for time, discipline and suitable conditions.
+
+The script's effectiveness may vary according to:
+- The quality and accuracy of the script.
+- The cultivator's natural sensitivity and physical condition.
+- Access to ambient mana and safe cultivation environments.
+- Instruction, consistency and understanding.
+- Compatibility between the cultivator's affinity and the method being practised.
+
+A script can be taught, copied, misremembered, corrupted or deliberately restricted. This creates room for schools, family traditions, regional variations, forged manuals and disputes over access to cultivation knowledge.
+
+### Preparatory condition: Mana Awareness
+
+Before entering the first realm, a person may develop **Mana Awareness**: the ability to sense, notice or respond to ambient mana in a limited way.
+
+Mana Awareness is not a cultivation realm and does not mean that the person possesses a formed core. It is an early aptitude that can be trained with breathing exercises and instruction. Some people show sensitivity young; others develop it slowly or never achieve reliable awareness.
+
+A person without Mana Awareness may still learn ordinary physical, academic or professional skills. Lack of cultivation aptitude should not make someone socially worthless or incapable of contributing to society.
+
+## 22.3 Proposed nine universal cultivation realms
+
+The following names and sequence are recommended for all seven families.
+
+| Realm | Name | Core development | General capability |
+|---|---|---|---|
+| 1 | **Mana Gathering** | Ambient mana begins to accumulate in the body and follow repeatable circulation patterns | Basic sensing, controlled breathing and small, short-lived mana effects |
+| 2 | **Core Seed** | Accumulated mana condenses into an unstable internal seed | The cultivator can retain mana more reliably but remains vulnerable to disruption |
+| 3 | **Core Formation** | The seed becomes a coherent, functioning mana core | Sustained basic techniques and the beginning of dependable beast-bond cultivation |
+| 4 | **Core Tempering** | The core becomes denser and more stable under repeated circulation and controlled strain | Greater efficiency, resilience and technique consistency |
+| 5 | **Core Expansion** | The core's usable capacity and circulation reach increase | Longer techniques, broader practical output and more demanding bonded cooperation |
+| 6 | **Core Resonance** | The core responds more efficiently to the cultivator's affinity and trained mana patterns | More precise elemental expression and improved coordination with compatible beasts |
+| 7 | **Core Manifestation** | The cultivator can project a stable expression of their mana beyond ordinary close-range circulation | Advanced techniques with a clear range, duration and energy cost |
+| 8 | **Domain Formation** | The cultivator establishes a limited, sustained field in which their mana influence is organised | Local environmental or battlefield influence within strict conditions and limits |
+| 9 | **Transcendent Core** | The core reaches an exceptional state of refinement, stability and output | Rare high-level applications; still subject to physical, environmental and strategic limits |
+
+These realms are not equal jumps in raw destructive power. Each realm changes what the cultivator can safely sustain, refine or coordinate. A higher realm generally offers greater capacity and control, but a lower-realm expert may still defeat a careless or poorly matched opponent.
+
+### Realm stages
+
+For ease of narration and assessment, each realm may have three internal stages:
+
+- **Initial:** The cultivator has entered the realm but has not stabilised its full characteristics.
+- **Established:** The realm's core structure and capabilities are reliable under normal conditions.
+- **Peak:** The cultivator has reached the current realm's practical limit and is prepared to attempt advancement.
+
+These are descriptive stages, not additional realms. A person at Peak Core Tempering has not entered Core Expansion until the breakthrough is achieved and stabilised.
+
+## 22.4 Breakthroughs and advancement
+
+Advancement should require more than collecting enough mana. Each breakthrough involves a change in the core's structure or function.
+
+A typical advancement process may require:
+
+1. **Accumulation:** Sufficient mana is gathered for the next stage.
+2. **Refinement:** Impurities, unstable patterns or inefficient circulation are addressed through controlled practice.
+3. **Structural adaptation:** The core adjusts to a denser, larger or more complex mana pattern.
+4. **Stabilisation:** The cultivator demonstrates that the new structure can operate without dangerous fluctuation.
+5. **Application test:** The cultivator uses mana in a controlled practical task to prove the breakthrough is functional.
+
+The exact process differs between realms and individuals. A breakthrough may occur quickly after years of preparation, or fail despite abundant resources if the core is not ready.
+
+### Failure and recovery
+
+A failed breakthrough should not always mean permanent damage. Possible consequences include exhaustion, temporary loss of control, mana leakage, pain, reduced efficiency or a period of recovery. Severe failure can damage the core, especially when the cultivator uses dangerous methods or attempts an advancement far beyond their preparation.
+
+Recovery depends on the cause and severity. Rest, guided circulation, medical care, suitable mana environments and specialist treatment may help. No medicine, beast ability or family technique should guarantee a complete cure for every core injury.
+
+## 22.5 What the realms do — and do not — measure
+
+Universal realms measure core development. They do not automatically determine:
+
+- The amount of knowledge a person possesses.
+- The skill or refinement of a particular elemental path.
+- Combat experience, courage or tactical judgement.
+- The quality of a bonded relationship.
+- The beast's independent intelligence or temperament.
+- A person's military rank, title, wealth or political influence.
+- Whether the cultivator can defeat every opponent in a lower realm.
+
+A high-realm cultivator may have poor technique, little combat experience or a badly matched beast. A lower-realm cultivator may win through preparation, terrain, teamwork, specialised knowledge or an opponent's weakness.
+
+The system should avoid treating realm as an absolute power-level answer to every conflict.
+
+## 22.6 Elemental paths are disciplines, not separate realms
+
+Each family teaches elemental paths that express the shared mana system through different traditions.
+
+| Family | Existing proposed paths | What the paths specialise in |
+|---|---|---|
+| Dark | Dark traditions and specialised multi-element study | Counterbalance, suppression, harmonisation and difficult cross-element understanding |
+| Earth | Loam, Stone, Ironroot, Mountain | Stability, reinforcement, terrain, endurance and structural control |
+| Wind | Breeze, Gale, Storm, Horizon | Movement, pressure, mobility, observation and aerial coordination |
+| Lightning | Spark, Arc, Storm Circuit, Thunder Crown | Precision, conduction, timing, controlled disruption and technical applications |
+| Light | Lantern, Dawn, Radiance, Solar | Illumination, protection, restoration, guidance and disciplined radiance |
+| Fire | Hearth, Furnace, Wildfire, Phoenix | Heat, transformation, sustained output, controlled destruction and recovery traditions |
+| Water | Spring, River, Tide, Deep Current | Flow, adaptation, pressure, cycles, endurance and aquatic coordination |
+
+The paths do not replace the nine realms. A cultivator may be at Core Expansion while practising the River Path, or at Core Resonance while specialising in Furnace techniques.
+
+A path's mastery can be described through training grades, certifications or narrative terms, but those grades should not be confused with universal cultivation realms.
+
+## 22.7 The bonded beast's cultivation progression
+
+**Integration recommendation:** Beasts should use the same nine broad cultivation realms in principle, but their biology and development should be expressed through species-specific growth.
+
+This provides a common language for comparing tamer and beast cultivation without forcing every species to mature at the same speed or in the same way.
+
+A beast's progression may depend on:
+- Species and lineage.
+- Natural lifespan and maturity.
+- Habitat and access to suitable mana.
+- Nutrition, health and ecological conditions.
+- Individual aptitude and temperament.
+- Training, experience and the quality of its relationship with a tamer.
+- Whether its species naturally forms, stores or circulates mana differently from humans.
+
+Some species may reach early realms quickly and plateau later. Others may mature slowly but possess exceptional resilience or specialised abilities. Rare lineage does not guarantee rapid advancement.
+
+### Beast core and natural growth
+
+A beast's mana core is a natural part of its development. Its core may differ in shape, structure, circulation or elemental expression from a human core. The shared realm names describe comparable levels of development, not identical anatomy.
+
+A beast should not be required to imitate human breathing, recitation or training methods. Its cultivation may involve movement, feeding, environmental exposure, instinctive circulation, sleep cycles, social behaviour or species-specific practices.
+
+A beast's maturity and cultivation realm are related but not identical. A physically mature beast may have a modest core; a younger beast may show unusual mana development but lack adult strength, judgement or endurance.
+
+## 22.8 Tamer and beast: two cores, one partnership
+
+The tamer and bonded beast retain individual cores. Bonding creates a relationship that can improve communication, mana coordination and combined techniques, but it does not turn them into one creature or automatically equalise their cultivation realms.
+
+**Strong integration recommendation:** Use three separate records for a bonded pair:
+
+1. **Tamer realm:** The human's individual universal cultivation realm.
+2. **Beast realm:** The bonded beast's individual universal cultivation realm.
+3. **Partnership development:** The quality and maturity of their coordination, trust, shared techniques and safe mana interaction.
+
+The pair may have unequal realms. This is not automatically a failed bond. However, a large difference may limit the techniques they can safely perform together.
+
+### The weaker-partner constraint
+
+For demanding paired techniques, the effective safe output is limited by the partner who is less prepared for that specific technique. This is not always the partner with the lower realm: a higher-realm beast may lack the control needed for a precise technique, while a lower-realm tamer may understand the pattern but lack the core capacity to sustain it.
+
+The pair must account for:
+- Core capacity and stability.
+- Control and technical understanding.
+- Physical durability and recovery.
+- Elemental compatibility.
+- Trust, communication and willingness.
+- Environmental conditions and technique demands.
+
+Training together can improve efficiency and coordination, but should not instantly transfer one partner's realm, knowledge or physical resilience to the other.
+
+## 22.9 Relationship to Dark's six partnership qualifications
+
+Dark's military framework uses six named partnership qualifications:
+
+1. Bond Initiate
+2. Tempered Bond
+3. Harmonised Bond
+4. Resonant Bond
+5. Domain Synchronisation
+6. Abyssal Resonance
+
+These levels measure the maturity and military usefulness of a tamer–beast partnership. They are not universal cultivation realms.
+
+A pair's two individual cultivation realms can be recorded alongside its partnership qualification. A high partnership qualification does not automatically mean both partners have reached a high universal realm. Likewise, a high-realm tamer and beast may still have poor coordination and a low partnership assessment.
+
+**Integration recommendation:** Keep the six names as the Dark military's established assessment terminology for now. Whether other families adopt equivalent terminology or use their own systems remains open.
+
+## 22.10 Mana scripts, teaching and access
+
+The cultivation script is a catalyst for organising the body's interaction with ambient mana. The world may contain multiple script traditions, but they should share the same underlying mana principles.
+
+Possible categories:
+
+- **Common breathing scripts:** Widely taught foundational methods with modest, reliable benefits.
+- **Family scripts:** Refined traditions that align with inherited affinity and family training.
+- **Specialist scripts:** Methods designed for particular environments, professions, species or cultivation difficulties.
+- **Advanced scripts:** Complex methods requiring supervision, preparation and a mature understanding of mana circulation.
+- **Restricted scripts:** Methods whose risks, strategic value or historical significance justify controlled access.
+
+A script's quality should depend on accuracy, suitability and the user's ability to practise it—not simply on how secret or ancient it is.
+
+A script cannot:
+- Generate unlimited mana.
+- Guarantee a breakthrough.
+- Remove the need for rest, nutrition or physical health.
+- Make incompatible elemental techniques safe.
+- Replace a beast's independent cultivation.
+- Grant mastery merely through recitation.
+- Make a lower-realm cultivator invulnerable to higher-realm threats.
+
+The existence of scripts creates social questions: who teaches them, whether basic instruction is a public good, whether families restrict advanced methods, and how independent schools and neutral academies verify their safety.
+
+## 22.11 Mana density, veins, crystals and external resources
+
+Ambient mana is not uniform. Mana veins are natural concentrations or flows of mana within the world. Their location, stability, accessibility and elemental characteristics may influence settlement, agriculture, beast habitats, cultivation academies, trade and conflict.
+
+Mana crystals may occur in different natural forms, including rounded deposits, spheres, diamonds, crystal clusters, ores or embedded mineral formations. Their shape alone should not determine quality.
+
+**Integration recommendation:** Evaluate mana resources using several independent properties:
+
+- **Density:** How much usable mana is stored or available.
+- **Stability:** Whether the mana can be safely accessed and stored.
+- **Affinity:** Whether its pattern is neutral or aligned with a particular element.
+- **Purity:** How much disruptive or unusable material is present.
+- **Accessibility:** How difficult and dangerous it is to extract or use.
+- **Renewal:** Whether the source replenishes, slowly recovers or is effectively finite.
+
+Mana crystals can support cultivation, research, transport, infrastructure and trade, but they should not become a universal shortcut that removes the need for training. Poorly refined or incompatible crystals may be inefficient or dangerous.
+
+## 22.12 The ninth realm and the limits of exceptional power
+
+Transcendent Core is intentionally rare. Reaching it should represent an extraordinary level of refinement and control, not automatic omnipotence, immortality or freedom from consequences.
+
+Even a Transcendent cultivator remains constrained by:
+- Available mana and the environment.
+- The range, duration and complexity of techniques.
+- Physical limits and recovery.
+- Preparation, information and tactical circumstances.
+- The independent capabilities and willingness of bonded beasts.
+- Countermeasures, terrain and coordinated opponents.
+- Political, social and logistical consequences.
+
+A Transcendent cultivator may change the outcome of a major conflict, but should not casually resolve every political, economic or military problem alone.
+
+The story should also avoid making the ninth realm a mandatory destination for every major character. A world feels more believable when capable people pursue different professions, values and ambitions.
+
+## 22.13 Social consequences of cultivation
+
+A shared cultivation system affects more than combat.
+
+- **Education:** Basic mana awareness and safe breathing instruction may be taught in schools, while advanced scripts remain specialised.
+- **Work:** Cultivators may use modest techniques in agriculture, construction, medicine, transport, craft and public services.
+- **Economy:** Mana-rich regions attract settlement, trade, security services, research and political competition.
+- **Inequality:** Access to good instruction, safe environments, mana resources and family scripts may create significant advantages.
+- **Public safety:** Poorly supervised cultivation can cause accidents, fires, structural damage, contamination or beast distress.
+- **Medicine:** Core injuries and mana exhaustion require trained practitioners; healing is not guaranteed.
+- **Military:** Realm is relevant to capability and deployment, but rank and command remain separate.
+- **Family politics:** Inherited affinity and access to family training can shape opportunity, but individual talent and personal choices still matter.
+
+The system should allow non-cultivators and low-realm citizens to remain important. Engineers, merchants, physicians, scholars, navigators, administrators and skilled craftspeople can influence the world without becoming elite combatants.
+
+## 22.14 Dark and cross-element cultivation
+
+Dark's unusual ability to cultivate and study all six other elemental relationships is a distinctive part of its history and the reason other families feared it. This should not be reduced to the idea that every Dark cultivator can freely use every element.
+
+**Integration recommendation:** Preserve three distinctions:
+
+1. **Affinity:** A person's natural or inherited compatibility with an elemental expression.
+2. **Study and adaptation:** The ability to understand, analyse or train techniques outside one's primary affinity.
+3. **True multi-element cultivation:** The rare and difficult ability to sustain more than one elemental pattern within a coherent cultivation system.
+
+Dark's tradition may provide methods for the third category, but those methods require knowledge, compatibility, time, resources and control. Not every descendant will possess the aptitude or opportunity to use them.
+
+For the other six families, limited cross-element cooperation may still be possible through paired techniques, equipment, environmental interaction or joint formations. Such cooperation is not the same as independently cultivating a second element.
+
+**Open decision:** Whether rare individuals outside Dark can develop limited true cross-element cultivation, or whether that capacity is exclusive to Dark's hidden tradition.
+
+## 22.15 Assessment, records and verification
+
+Cultivation should be assessable without relying entirely on reputation or family claims.
+
+Possible assessment methods include:
+- Core stability readings using calibrated instruments.
+- Controlled mana output tests.
+- Circulation efficiency and recovery observation.
+- Elemental technique demonstrations.
+- Beast-core assessment by qualified specialists.
+- Paired technique trials that monitor both partners.
+- Medical review after a suspected breakthrough or injury.
+
+No single instrument should be infallible. Measurement can be distorted by concealment, unusual species anatomy, incompatible testing conditions, damaged cores or deliberate fraud.
+
+A fair assessment records the method, conditions, uncertainty and assessor. Families may maintain their own advanced tests, but joint institutions need agreed minimum standards for cross-family comparison.
+
+## 22.16 Open decisions before the universal system becomes canon
+
+The proposed nine-realm structure provides a coherent starting point, but the following decisions remain for the author:
+
+1. Are the nine realm names and their sequence accepted, or should the progression use different terminology?
+2. Does the approximately seventy-year natural maturation estimate refer to reaching a stable first core, reaching Core Formation, or another specific milestone?
+3. How much can cultivation scripts shorten the natural timeline, and what limits or costs prevent effortless advancement?
+4. Can children safely enter Mana Gathering, or should formal cultivation begin only at a defined age or level of physical maturity?
+5. Do all humans have the potential to cultivate, or are there people who can never form a core?
+6. Do beasts use the same nine realm names in formal records, or do specialists use species-specific equivalents?
+7. Are the nine realms divided into three broad stages only, or should there be additional sub-stages?
+8. Does a breakthrough require a teacher, a ritual, a resource or a practical trial, or can it occur through individual cultivation?
+9. How common are realms at each level, and what is the expected distribution across ordinary citizens, professionals, military personnel and family elites?
+10. Can a damaged core be permanently repaired, partially restored or only stabilised?
+11. Are mana crystals consumed during cultivation, used as catalysts, or both depending on refinement and method?
+12. Are the six Dark partnership qualifications recognised outside Dark, and do other families use equivalent assessments?
+13. Is true multi-element cultivation exclusive to Dark's hidden tradition?
+14. What are the precise effects of cultivation realms on lifespan, physical durability and natural recovery?
+15. How do universal realms relate to the known beast ranks and the wider classification of mana crystals?
+
+**Design principle:** The universal realms should measure the development of a mana core, while elemental paths express how that power is trained, beasts develop according to their own nature, and partnerships describe how two individuals work together. No single number should replace all four dimensions.
