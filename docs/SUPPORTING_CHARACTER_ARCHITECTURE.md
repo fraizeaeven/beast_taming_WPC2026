@@ -587,3 +587,244 @@ The author is being asked to approve or revise these specific proposals:
 6. Her practical, restrained temperament and the envy/protectiveness contradiction.
 
 The exact birth order relative to the other sibling, whether she shares the protagonist's mother, her vocation, cultivation, beast relationship and formative history remain deliberately open.
+
+---
+
+## 13. Supporting character proposals 02–04 — Peer, beast specialist and clan organiser
+
+> **Status:** All three profiles are working proposals for author review. Names, genders, ages, histories and functions below are not canon. They must not be copied into the Story Bible as established facts without approval. No beast species, elements, cultivation ranks, contracts, institutional appointments or past events are being fixed here.
+
+These three characters are designed as a small functional ensemble. Each should challenge a different part of the protagonist's growth and the novel's central pillars without becoming a convenient mentor, loyal follower or walking explanation.
+
+### 13.1 Proposal 02 — The peer who competes without hating him
+
+**Working identity:** Joren  
+**Gender / age proposal:** Male, 16  
+**Relationship function:** Peer; potential friend and recurring rival  
+**Status:** Provisional name, gender and age; all awaiting author approval.
+
+#### Core concept
+
+Joren believes that competence should be demonstrated through repeatable results, not promises or potential. He does not automatically dislike the protagonist. He dislikes being asked to trust a plan that has not been tested, and he is uncomfortable when people receive attention for what they might become rather than what they have actually done.
+
+Where the protagonist remembers details and asks unusual questions, Joren tends to observe the immediate task, identify the measurable requirement and practise until he can perform it reliably. He is not unintelligent or incurious; he simply trusts evidence he can reproduce.
+
+#### Independent goal
+
+**Proposed goal:** Earn a reputation for dependable competence in a field connected to beast handling or training, so that his future does not depend on family favour or another person's recommendation.
+
+The exact institution, assessment system, training track and opportunity are deliberately unspecified until the world's training structure is confirmed.
+
+**Personal stakes:** If he cannot demonstrate reliable results, he fears being passed over for someone with a stronger name, louder confidence or more impressive potential.
+
+#### Strengths and flaws
+
+- **Strength:** Consistent practice, honest assessment of his own current limits, and willingness to repeat unglamorous work.
+- **Flaw:** Can mistake measurable performance for the whole of competence. He may dismiss unusual approaches before testing them.
+- **Blind spot:** He believes he is impartial because he judges results, but he may overlook how access to resources and opportunities affects those results.
+- **Quiet virtue:** When someone makes a genuine mistake and admits it, Joren is more willing to work with them than his blunt manner initially suggests.
+
+#### Relationship with the protagonist
+
+Their tension should begin with a difference in standards rather than instant hostility.
+
+- Joren asks, "Can you do it again?" when the protagonist is excited by a discovery.
+- The protagonist may interpret that question as disbelief or an attempt to diminish him.
+- Joren may interpret the protagonist's unusual questions as unnecessary complication until one of those questions exposes a factor he missed.
+- Each can recognise the other's competence without immediately liking the other's method.
+
+Joren should sometimes be right. A clever observation does not automatically make the protagonist's plan safe or repeatable. Equally, Joren's reliable method may fail when the situation changes and the task requires interpretation rather than repetition.
+
+#### Scene behaviour and emotional expression
+
+When challenged, Joren's first response is likely to become more exact: he repeats the requirement, asks for a demonstration or points to the result. If embarrassed, he may become quiet and practise privately rather than argue. His frustration is most visible when someone treats his steady work as ordinary while praising another person's unproven potential.
+
+Do not make him emotionless. He can feel envy, pride, insecurity and admiration at the same time, but he is more comfortable turning those feelings into work than discussing them.
+
+#### Development direction
+
+His growth is not learning to admire the protagonist. It is learning that evidence includes context, adaptation and the ability to recognise a new possibility—not only repeating a known procedure.
+
+Possible progression:
+1. **Denial:** He insists that his judgement is based only on results.
+2. **Resistance:** He notices that he dismisses the protagonist before a fair test, but calls it sensible caution.
+3. **Cost:** A situation changes beyond the conditions he practised for; repeating the method is insufficient.
+4. **Consideration:** He begins to ask what evidence would justify trying a different approach.
+5. **Responsibility:** He recognises that his dismissal can deprive a team of a useful idea.
+6. **Effort:** He tests an unfamiliar method under controlled conditions and gives credit where it is due.
+7. **Transformation:** He keeps his respect for discipline but no longer mistakes familiarity for proof of correctness.
+
+**Guardrail:** Joren must retain his own ambitions and friendships. He is not required to become the protagonist's best friend, subordinate or permanent rival. Trust should be earned through repeated cooperation and disagreement.
+
+---
+
+### 13.2 Proposal 03 — The beast specialist who refuses to confuse obedience with understanding
+
+**Working identity:** Master Eryn  
+**Gender / age proposal:** Female, 34  
+**Relationship function:** Recurring beast-handling specialist; potential instructor, consultant or experienced practitioner  
+**Status:** Provisional identity and role; exact occupation, authority and access remain undecided.
+
+#### Core concept
+
+Eryn is an experienced, observant practitioner who believes that a handler must understand what a beast is communicating before deciding what to do. She is not a romantic idealist who believes every beast can be safely befriended. Her philosophy is **pragmatic stewardship**: beasts are living agents with needs and limits, but a handler is also responsible for the safety of people and the consequences of a decision.
+
+She is willing to use firm boundaries. What she refuses to do is call every refusal disobedience or every moment of compliance trust.
+
+#### Independent goal
+
+**Proposed goal:** Improve the reliability and safety of beast-care and handling practices, especially where poor observation, rushed decisions or inherited assumptions put beasts and handlers at risk.
+
+Her personal stake is professional as well as ethical: she wants her work judged by whether it prevents avoidable harm, not by whether she appears impressive or wins arguments.
+
+The story has not yet established whether she serves the Dark Family, works independently, belongs to an institution or is encountered through a temporary need. Do not assign her an appointment.
+
+#### Strengths and flaws
+
+- **Strength:** Reads observable behaviour carefully, distinguishes evidence from assumption and knows when a situation exceeds her expertise.
+- **Flaw:** Can be slow to approve action when she believes important information is missing.
+- **Blind spot:** Her caution may underestimate the pressure faced by people who must make decisions with limited time and resources.
+- **Quiet virtue:** She is willing to say "I don't know" rather than invent a diagnosis to protect her reputation.
+
+#### Beast-taming philosophy
+
+Eryn's central distinction:
+
+- **Control** can produce an immediate response.
+- **Cooperation** requires a reason for the beast to participate.
+- **Trust** develops through repeated experience and can be damaged.
+- **Understanding** is not the same as agreement; a handler may understand a beast's refusal and still need to make a difficult safety decision.
+
+These are her working beliefs, not universal system rules. The actual mechanics of contracts, control and bonds must remain governed by the approved beast-taming system.
+
+#### Relationship with the protagonist
+
+Eryn can recognise the protagonist's attention to small details while challenging his tendency to interpret a detail too quickly.
+
+She might ask:
+- What did you actually observe?
+- What are you assuming?
+- What else could explain the same behaviour?
+- What will you do if your interpretation is wrong?
+- Who bears the cost if you test your theory?
+
+This makes her useful without turning her into a lore dispenser. She should teach through tasks, observation and consequences rather than long lectures.
+
+The protagonist may initially find her frustrating because she does not reward a clever question with immediate approval. She wants him to verify what he thinks he has noticed.
+
+#### Scene behaviour and emotional expression
+
+Eryn's first response to a risky handling decision is to assess the beast and the surrounding people. Her voice may become quieter and more precise rather than louder. If someone treats a frightened beast as deliberately troublesome, she may interrupt with a concrete observation instead of a moral speech.
+
+Her emotional flaw appears when urgency makes her feel that others are ignoring preventable danger. She can become too controlling of the process and fail to explain why she is delaying it.
+
+#### Development direction
+
+Eryn does not need a dramatic personality transformation. Her arc can be quieter and focused on professional limits.
+
+- She begins confident that careful observation will usually reveal the safest response.
+- She encounters circumstances where waiting for certainty creates its own danger.
+- She recognises that responsible handling sometimes means making a decision with incomplete information.
+- She learns to communicate uncertainty and delegate judgement rather than holding every decision herself.
+- She retains her ethical standards while becoming more adaptable under pressure.
+
+**Guardrail:** Do not make her infallible. She can misread a beast, lack relevant knowledge, disagree with another expert or make a decision that requires correction. Her experience should make her better at recognising limits, not immune to mistakes.
+
+---
+
+### 13.3 Proposal 04 — The clan organiser who counts what ambition costs
+
+**Working identity:** Dalen  
+**Gender / age proposal:** Male, 27  
+**Relationship function:** Recurring practical organiser; potential logistics, stores or resource coordinator  
+**Status:** Provisional identity and function. No appointment or formal authority is established.
+
+#### Core concept
+
+Dalen believes a clan survives through systems that continue working after the inspiring speech ends. He pays attention to stores, delivery, labour, maintenance, schedules, waste and obligations. He is not opposed to ambition; he wants ambition translated into a plan that people can actually carry out.
+
+He is the character who asks how many people must work, what supplies are consumed, what happens if a delivery fails and who is responsible for the unfinished task.
+
+#### Independent goal
+
+**Proposed goal:** Build a dependable resource and logistics process that reduces waste and makes the clan less vulnerable to shortages, unreliable suppliers and avoidable internal confusion.
+
+His personal stake is to become someone whose work has visible, lasting value. He wants a system that functions because it is well designed, not because he personally works without rest to keep it alive.
+
+His exact role, authority, budget access and relationship to the patriarch or council remain open. The character can first be introduced as someone doing practical work without assuming he already holds a senior post.
+
+#### Strengths and flaws
+
+- **Strength:** Sees dependencies between resources, people and schedules; follows a problem through to its practical consequence.
+- **Flaw:** Can reduce a human concern to a line in a ledger or treat emotional needs as distractions from the task.
+- **Blind spot:** A system can be efficient on paper while distributing hardship unfairly.
+- **Quiet virtue:** He remembers the workers who carry the burden of a decision and notices when a plan repeatedly depends on the same people making sacrifices.
+
+#### Relationship with the protagonist
+
+Dalen challenges the protagonist at the point where personal ambition becomes a shared cost.
+
+The protagonist may propose a new training or beast-care idea. Dalen does not dismiss it; he asks what it consumes, who maintains it, what happens when it fails and whether the clan can afford to repeat it.
+
+The protagonist may initially read this as a lack of vision. Dalen may read the protagonist's impatience as a failure to understand that resources are obligations shared by many people.
+
+Their best scenes should show both sides learning:
+- The protagonist learns that a good idea must survive contact with labour, supply and maintenance.
+- Dalen learns that protecting existing resources without investing in improvement can preserve decline rather than prevent it.
+
+#### Scene behaviour and emotional expression
+
+Dalen's automatic response to a new request is to calculate its dependencies. He may pause before answering, ask for quantities or point out a missing person responsible for the work. When frustrated, he becomes more procedural and repeats the constraints.
+
+His deeper fear is that a failure will be blamed on the people who carried out the work when the plan itself was unrealistic. He may conceal that fear behind numbers and schedules.
+
+#### Development direction
+
+His change is not abandoning practical discipline. It is learning that a system must serve the clan's future, not merely keep today's shortages organised.
+
+- He initially treats predictable operation as the highest form of responsibility.
+- He recognises that the clan's current system may be orderly but inadequate.
+- He resists proposals that could disrupt the little stability he has built.
+- He sees that refusing every uncertain investment carries a cost.
+- He begins testing improvements with clear limits, assigned responsibility and review.
+- He accepts that sustainable clan-building requires both reliable operations and carefully chosen change.
+
+**Guardrail:** Dalen must not become a magical administrator who can solve every resource problem. He has limited information, competing demands and no automatic authority over every department.
+
+---
+
+### 13.4 How the four proposed supporting characters create useful friction
+
+Mira, Joren, Eryn and Dalen should not form a group that automatically agrees with one another or follows the protagonist.
+
+| Character | Main question they bring | What they challenge in the protagonist | What the protagonist can challenge in them |
+|---|---|---|---|
+| Mira — older sister | Who bears the risk if this fails? | His tendency to equate becoming valuable with taking consequential risks | Her tendency to let fear disguise itself as fairness |
+| Joren — peer | Can you demonstrate it consistently? | His confidence in an observation or idea before it has been tested | His tendency to treat familiar evidence as the only reliable evidence |
+| Eryn — beast specialist | What did the beast actually communicate? | His assumptions about behaviour, cooperation and control | Her tendency to delay action while seeking a safer interpretation |
+| Dalen — clan organiser | Who supplies, maintains and pays for this? | His tendency to focus on possibility before implementation | His tendency to protect a failing system because it is predictable |
+
+These characters should not all be present in the same scene. Their functions overlap only where the story naturally requires it. Mira belongs first to family tension; Joren to peer-level social and practical challenges; Eryn to beast-taming decisions; Dalen to the material reality of clan building.
+
+### 13.5 Relationship and continuity safeguards
+
+1. All names, genders and ages in this section are provisional proposals.
+2. Do not assume Joren and the protagonist attend a particular academy, training institution or assessment programme. The setting and structure must be confirmed first.
+3. Do not assign Eryn a beast, element, contract, cultivation level, formal title or employer until the system and cast needs support it.
+4. Do not give Dalen a formal clan office, access to the patriarch, control of stores or authority over workers without establishing how he obtained that responsibility.
+5. Do not assume any of these characters knows the Dark Family's hidden history.
+6. Do not make any character instantly loyal to the protagonist because he treats them fairly once.
+7. Their relationships with one another are not yet established. Do not assume they are friends, relatives, colleagues or members of the same household.
+8. Keep each character's goal active when the protagonist is absent.
+9. Their development arcs are flexible pressure maps, not mandatory seven-step chapter checklists.
+10. The Story Bible remains unchanged until the author approves the proposals and the facts that belong in canon are deliberately transferred.
+
+### 13.6 Author review — proposals awaiting approval
+
+| Proposal | Current selection | Still open |
+|---|---|---|
+| 02 — Peer | Joren; male; 16; evidence-driven, disciplined rival/friend | Name, gender, age, training context, family background, specific skill and relationship progression |
+| 03 — Beast specialist | Master Eryn; female; 34; pragmatic stewardship philosophy | Name/title, age, gender, employer, authority, specialisation, history and beast-related expertise |
+| 04 — Clan organiser | Dalen; male; 27; practical resource and logistics thinker | Name, gender, age, exact role, authority, skill set, family ties and first appearance |
+
+**Editorial recommendation:** Develop Joren first in actual scenes because a peer can reveal the protagonist's habits through ordinary interaction before the story introduces a more formal beast specialist or clan organiser. Eryn and Dalen can be introduced when the plot naturally creates a beast-care problem or a clan resource decision. This avoids making the supporting cast feel like a set of characters assembled solely to teach the protagonist lessons.
