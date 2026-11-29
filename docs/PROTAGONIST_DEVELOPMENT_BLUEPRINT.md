@@ -3157,3 +3157,68 @@ The protagonist also learns that accountability is not a transaction. Correcting
 **Arc position:** Stage 6 effort. He begins practising trust and accountability through behaviour, but still wants reassurance that others have noticed his improvement. This is not Stage 7 or proof that trust has been fully restored.
 
 **Development question:** Can he give someone he previously misjudged a fair chance to be heard—even when doing so requires him to surrender control and accept that the person may still not trust him?
+
+
+## 31. When Trust Is Disappointed — Editorial Proposal
+
+**Status: PROPOSAL ONLY. Not canon.** This test follows the protagonist's growing willingness to trust others. It asks whether he can respond to a trusted person's genuine mistake without turning disappointment into proof that nobody can be trusted.
+
+### 31.1 Proposed situation
+
+During a routine beast transfer, a gate's lower fastening shifts under pressure. The secondary catch holds, preventing an escape or injury, but the transfer must stop. The protagonist's peer—someone with whom he has gradually rebuilt trust—was responsible for securing the pin.
+
+The peer says he secured it. When questioned, he admits he thought he had finished the task but was called away to help with another frame and failed to check again when he returned. The mistake is real, consequential and understandable; it is not sabotage or betrayal.
+
+The handler examines the fastening, orders it secured, and delays the transfer while the adjoining barriers are inspected. The peer is required to report the incomplete check and help inspect the remaining fastenings under supervision.
+
+### 31.2 The protagonist's response
+
+- The metallic knock from the gate immediately draws his attention. He stops the transfer and sees that the lower pin has not passed properly through the bracket.
+- When the peer says he secured it, the protagonist feels the sting of having trusted him. His first impulse is to take over, blame him publicly, and protect himself from being associated with the failure.
+- He asks how the fastening came loose. The peer explains that he was interrupted and assumed he had completed the task.
+- The protagonist recognises the explanation as plausible but does not treat it as an excuse. The gate still needs inspection.
+- He calls for the responsible handler rather than attempting to repair or approve the fastening himself.
+- When asked what happened, he gives an accurate account, including the peer's explanation. He does not conceal the mistake to protect the friendship or exaggerate it to distance himself.
+- During the remaining checks, he notices himself watching the peer's hands. He admits internally that he is monitoring him because his confidence has been shaken.
+- When the peer finds another misaligned bracket, the protagonist tells him to report it himself. He does not take over or prevent the peer from contributing.
+- Later, he tells the peer plainly that he is angry and needs him to check properly, especially after an interruption. He does not demand a guarantee that mistakes will never happen.
+- They agree to verify the handover before the next transfer. Their friendship is not magically restored to its previous ease.
+
+### 31.3 Core psychological discovery
+
+Trust does not mean assuming another person will never make a mistake. Nor does accountability require treating one mistake as proof that the person is permanently unreliable.
+
+The protagonist must hold two truths together:
+- His peer made a real mistake with a real operational consequence.
+- The mistake does not automatically erase every reason the protagonist had to trust him.
+
+He can be disappointed, require honest reporting and insist on a better check without turning the incident into a loyalty test. He can also allow the peer to continue contributing rather than taking control of every task.
+
+### 31.4 Emotional response and behaviour
+
+- **Automatic reaction:** A sharp turn towards the gate, tightened fingers, immediate scrutiny of the peer, and a surge of anger when he learns the fastening was not checked.
+- **Interpretation:** His first private conclusion is close to "I trusted him, and now look what happened." He is tempted to treat the mistake as evidence that trusting people makes him vulnerable.
+- **Mixed emotions:** Anger, disappointment, fear, concern for safety, embarrassment at having trusted him, and reluctance to lose the friendship.
+- **Physical response:** Tightness behind the ribs, curled fingers, a clenched jaw, pressure in his palms, and lingering tension while the peer completes the checks.
+- **Old coping options:** Take over every task, expose the peer to protect himself, conceal the mistake to preserve the relationship, or demand a promise that removes uncertainty.
+- **New effort:** Stop the unsafe process, involve the responsible handler, report the facts accurately, distinguish explanation from excuse, state what must change, and allow the peer to retain appropriate responsibility.
+- **Residual flaw:** He monitors the peer more closely than before and still wants reassurance that the mistake will not happen again. His trust is shaken, not instantly restored.
+
+### 31.5 Editorial guardrails
+
+1. The peer's mistake must be genuine and have a plausible cause. Do not make the peer secretly malicious or use the event as a betrayal twist.
+2. The peer remains accountable. A sympathetic explanation does not erase the incomplete check or the transfer delay.
+3. The protagonist must not conceal the mistake to protect the friendship or exaggerate it to protect his own reputation.
+4. The protagonist is not the final safety authority. The responsible handler inspects and approves the fastening.
+5. The secondary catch prevents the incident from becoming an implausibly catastrophic disaster. No escape, injury or dramatic rescue is needed.
+6. The protagonist's anger is legitimate. Do not frame all disappointment as a character flaw.
+7. The protagonist should not instantly return to carefree trust. Some increased caution is reasonable; the question is whether caution becomes permanent suspicion and control.
+8. The peer is not a perfect emotional guide. Their conversation can remain awkward and unresolved.
+9. Do not turn the agreed handover check into a universal world rule. It is a proposed practical response to this particular mistake.
+10. No names, beast identity, species, element, rank, contract, diagnosis, injury, family event or new world rule are established.
+
+### 31.6 Arc placement and development question
+
+**Arc position:** Stage 6 effort under relational disappointment. He can hold someone accountable without withdrawing all trust, but still feels the urge to monitor and protect himself. This is not Stage 7 or proof that his trust is stable.
+
+**Development question:** Can he let a person remain worthy of trust after making a mistake, while still requiring that person to take responsibility for what happened?
