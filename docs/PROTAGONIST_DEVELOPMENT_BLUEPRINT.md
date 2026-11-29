@@ -2967,3 +2967,65 @@ She does not owe him instant understanding, comfort or praise. Her hurt may rema
 **Arc position:** Stage 6 effort under emotional pressure. It tests whether he can keep making a considered choice while someone he loves withholds approval. It is not Stage 7, not proof that he has outgrown his need for recognition, and not a stable new habit.
 
 **Development question:** Can he remain truthful and responsible when doing what he believes is necessary makes someone he loves think less of him—and can he keep listening to her concerns without making her approval the condition for his decision?
+
+
+## 28. The Reason He Didn't Want to Admit — Editorial Proposal
+
+**Status: PROPOSAL ONLY. Not canon.** This is the immediate aftermath of Section 27. It is not another external ordeal. The purpose is to let the protagonist examine the mixed motives behind a decision he still believes was necessary.
+
+### 28.1 Proposed outcome and relationship consequences
+
+- The inspection takes place with the older brother remaining the assigned lead and the responsible handlers examining the beast.
+- A handler finds tenderness around a joint. The cause is not diagnosed in this scene; the finding is sufficient to postpone the transfer until the beast can be assessed appropriately.
+- The protagonist's observation is validated, but he receives no formal reward or promotion.
+- His brother briefly acknowledges that the protagonist noticed the irregularity first. He does not become suddenly affectionate or offer extended praise.
+- The protagonist feels a quick lift of satisfaction at being acknowledged. Almost immediately, he wonders whether his father will hear about it.
+- His mother has left food for him, showing that her care has not disappeared, but she remains emotionally reserved. She asks whether he hopes his father will hear of the inspection.
+- He admits that he does, at least a little. His mother points out that she cannot always tell whether he acts from conviction or from the hope that someone will finally notice him.
+- He initially becomes defensive, but recognises that he cannot honestly separate the motives in this instance.
+- He does not retract the report or decide that the inspection was a mistake. He distinguishes the validity of the practical decision from the mixed motives that accompanied it.
+
+### 28.2 Core psychological discovery
+
+The protagonist initially wants to classify the choice as either wholly principled or secretly selfish. Both are incomplete.
+
+He genuinely noticed a concern that required examination. The beast's condition and the handlers' findings make the report consequential. At the same time, he wanted his father to hear that he had been useful, wanted his brother to acknowledge him, and wanted his mother to see him as capable.
+
+Wanting recognition does not erase the practical value of the decision. But pretending he had no desire for recognition would leave that desire unexamined and able to influence future choices without his awareness.
+
+**Key distinction:** Mixed motives do not automatically make a good decision bad. They do make honest self-examination necessary.
+
+### 28.3 Emotional response and behaviour
+
+- **Automatic reaction:** He feels a brief surge of pride when his brother acknowledges his observation, followed by an immediate wish that his father will hear about it.
+- **Interpretation:** He first treats his mother's question as an accusation that his decision was selfish. Beneath that defensive interpretation, he recognises that she is asking something he has avoided asking himself.
+- **Mixed emotions:** Satisfaction, shame, defensiveness, longing for recognition, concern for the beast, hurt at his mother's distance, and uncertainty about his own motives.
+- **Physical response:** Heat behind his ears, a dry mouth, a sharpening voice, and restless movement when he is alone. Keep the physical expression restrained.
+- **Old coping options:** Deny that recognition mattered; insist that the practical result proves every part of his reasoning was correct; turn his mother's concern into an accusation against her; or abandon his judgement just to restore her warmth.
+- **New effort:** Admit that he hopes his father will hear. Maintain that the beast still needed examination. Allow his mother to remain unconvinced without demanding comfort.
+- **Private question:** "If nobody ever knew I was the one who noticed, would I still do it?" He does not immediately know the answer.
+
+### 28.4 Relationship continuity
+
+**Mother:** She remains caring but distant. Leaving food for him is not reconciliation or approval. She may be right that his hunger for recognition makes him vulnerable to being used; she does not need to resolve his uncertainty for him.
+
+**Older brother:** His brief acknowledgement validates the observation, not the protagonist's entire character or their relationship. No rivalry resolution is implied.
+
+**Father:** No response from the father is required. Do not introduce a convenient report, praise or reward merely to complete the emotional beat.
+
+### 28.5 Editorial guardrails
+
+1. Do not frame the discovery as "he was right for the wrong reasons." That phrase oversimplifies the scene. His practical reason is valid; his desire for recognition is also real.
+2. The beast's tenderness around the joint is a handler's observation, not a protagonist diagnosis. No specific cause, treatment, injury severity or lasting consequence is established.
+3. The transfer is postponed pending proper assessment. Do not imply that the protagonist alone solved the problem.
+4. Do not turn the brother's brief acknowledgement into praise, reconciliation or proof of changed family standing.
+5. The mother's food is a small sign of continuing care, not a coded apology or instant forgiveness.
+6. Do not make the protagonist renounce his desire for praise. The growth is admitting that the desire exists and examining its influence.
+7. His private question is a prompt for future choices, not a new moral rule that every action must pass a purity test.
+8. No names, beast identity, species, element, rank, contract, diagnosis, permanent injury, family event or new world rule are established.
+
+### 28.6 Arc placement and development question
+
+**Arc position:** Stage 6 effort deepened by self-examination. He can admit a mixed motive without retracting a necessary decision. This is not Stage 7, complete self-knowledge or proof that future choices will be free of approval-seeking.
+
+**Development question:** Can he recognise when the desire to be seen is travelling alongside a genuine conviction—and learn to keep that desire from quietly deciding what he does?
