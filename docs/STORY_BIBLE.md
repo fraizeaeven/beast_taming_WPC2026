@@ -506,3 +506,20 @@ Later, the protagonist corrects the record about the handling exercise. The supe
 **Arc position:** Stage 6 effort, with emerging independent judgement about recognition and authority. This is not Stage 7 or proof that he is free from approval-seeking.
 
 **Status boundary:** The senior trainee, younger handler, group of beasts, assessment, invitation, dialogue and outcome are illustrative proposals only. No names, beast identity, species, element, rank, contract, diagnosis, injury, family event or new world rule are established. See [Section 29 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#29-praise-from-the-wrong-person--editorial-proposal).
+
+
+### 13.15 Trusting someone he previously misjudged — editorial proposal, not canon
+
+**Status: PROPOSAL ONLY. Not canon.** This scenario follows the accountability failure involving a younger trainee in Section 13.11 and tests whether the protagonist can change how he treats that same person when success depends on listening to them.
+
+**Proposed situation:** The protagonist is assigned a modest coordination task in a beast-transfer yard. The younger trainee from the earlier illustrative scenario reports that a side barrier's lower catch shifts when the transport frame turns near a corner. The trainee has already reported it. The protagonist initially questions the report with suspicion, then asks for specific observations, checks the physical evidence and watches the trainee demonstrate the problem using the empty frame.
+
+**Protagonist's choice:** He recognises that he was more ready to doubt this trainee than he might have been with someone else. Rather than taking over, he lets the trainee explain the issue directly to the responsible handler while he keeps the route clear. The handler confirms that the barrier needs adjustment and delays the transfer until it is safe. After repair, a second check is requested before the transfer proceeds.
+
+**Consequences:** The delay has an operational cost and the instructor notes that equipment checks should have been completed earlier. The protagonist accepts the criticism without claiming he caused the defect. He accurately credits the trainee's report. Later, he apologises for having interpreted the trainee's earlier hesitation as fear without asking why the trainee stopped. The trainee says he still does not know whether he can trust the protagonist with his reports. No forgiveness or restored opportunity is promised.
+
+**Psychological purpose:** The protagonist learns that an apology and a corrected record do not automatically restore trust. He must behave differently when the same person has information he needs. Trust is not blind acceptance: he asks for observable details, verifies the evidence, and gives the trainee room to speak directly to the responsible handler. Accountability is not a transaction; one good decision does not purchase forgiveness.
+
+**Arc position:** Stage 6 effort. He practises trust and accountability but still wants reassurance that others have noticed his improvement. This is not Stage 7 or proof that trust has been restored.
+
+**Status boundary:** The trainee, barrier, transport frame, handler, instructor, transfer, delay, dialogue and outcome are illustrative proposals only. No names, beast identity, species, element, rank, contract, diagnosis, injury, family event or new world rule are established. See [Section 30 of the Protagonist Development Blueprint](PROTAGONIST_DEVELOPMENT_BLUEPRINT.md#30-the-person-he-had-already-judged--editorial-proposal).
