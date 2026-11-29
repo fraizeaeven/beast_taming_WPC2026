@@ -2286,3 +2286,245 @@ Stage 4 is beginning to take shape: he considers that he should change his behav
 - Keep the beast's recovery and physical condition under appropriate observation; do not infer medical certainty from one visit.
 - The protagonist's restraint must not become a performance for praise. His mixed motives can remain visible to the reader.
 - Do not resolve the relationship in this scene. Repeated safe interactions, if later approved, would be needed before any meaningful trust or bond is established.
+
+
+## 23. When patience is no longer enough — responsibility under urgency
+
+> **Status:** Editorial scene proposal only; not canon. This is a continuation of the illustrative beast-handling encounters in Sections 21–22. It does not establish the beast's identity, species, element, rank, contract, permanent injury, or any new named character or family event.
+
+### 23.1 Purpose of the test
+
+The previous encounter tested whether the protagonist could respect a beast's distance without demanding immediate reassurance. This scene raises the pressure: another person's safety now depends on a timely decision, and the beast is unwilling to cooperate.
+
+The lesson is not that he should force the beast when the situation becomes urgent. It is that **respecting a refusal does not release him from responsibility**. He must stop treating the beast's cooperation as the solution to his own emotional need and find another way to act.
+
+This is intended to move the character towards Stage 5: recognising that his coping habits and hesitation can make other people bear the cost.
+
+### 23.2 Scene draft — The Help He Could Not Demand
+
+The shout came from the lower yard.
+
+At first, he thought someone had dropped a feed barrel. Then came a second shout, sharper than the first.
+
+"Get the beam off him!"
+
+He turned.
+
+A wooden support had fallen across the narrow work area beside the storage racks. One of the yard attendants was on the ground, his lower leg trapped beneath it. Another worker knelt beside him, trying to lift the beam with both hands.
+
+It did not move.
+
+"Don't pull it!" the protagonist called.
+
+The kneeling worker looked up. "Then help me!"
+
+He was already moving.
+
+The beast stood several paces behind him, its lead hanging loose from his hand. It had been calm enough while they crossed the yard. Now the shouting and the sudden movement had made it plant its feet.
+
+He looked from the trapped attendant to the beast.
+
+The beam was too heavy for two people to lift safely. The beast could move it. He had seen it shift heavier loads before.
+
+"Come on," he said, giving the lead a careful tug.
+
+The beast's head turned away.
+
+He stopped pulling.
+
+The attendant on the ground sucked in a breath. His hands had closed around his injured leg.
+
+"Please," the other worker said. "We need to move it."
+
+"I know."
+
+He faced the beast again. Its weight had shifted backwards. One foreleg scraped the ground. The lead tightened slightly between them.
+
+He remembered the last time he had pulled harder.
+
+The recoil. The stumble. The way the beast had moved away from him afterwards.
+
+He loosened his grip.
+
+"Come on," he tried again, quieter this time.
+
+Nothing.
+
+A part of him wanted to keep trying. Not because the beast was the only possible answer, he told himself. Because it was the fastest answer.
+
+That was true.
+
+It was also not the whole truth.
+
+If the beast came with him now, perhaps the last encounter would mean something. Perhaps it would show that the animal no longer expected him to hurt it. Perhaps he could finally do something right.
+
+The thought made his stomach tighten.
+
+The trapped attendant groaned.
+
+"Can you get it to move or not?" the worker snapped.
+
+He looked at the beast. It was not looking at him. Its ears had turned towards the fallen beam, then towards the noise behind them. Its body remained tense.
+
+He could force the lead.
+
+He knew how.
+
+The thought arrived so easily that he hated it.
+
+"Don't pull it," he said.
+
+The worker stared at him. "What?"
+
+"It won't come."
+
+"Then what are we supposed to do?"
+
+He had no answer ready.
+
+For one awful second, he stood between the beast and the trapped man, holding a lead that had become useless in his hand.
+
+He had learned not to force the beast.
+
+He had not learned what to do next.
+
+"Get two more people," he said at last. "And a lifting pole. The long one from the maintenance shed."
+
+"That will take too long."
+
+"Then run."
+
+The worker hesitated, anger and fear fighting across his face.
+
+"Go!" the protagonist shouted.
+
+The man ran.
+
+The protagonist lowered the lead and secured it away from the fallen beam. He did not try to make the beast follow. Instead, he moved far enough away to give it room, then ran to the maintenance shed himself.
+
+The long pole was where he remembered it. He dragged it out, nearly caught his foot on a loose board, and kept going.
+
+When he returned, two workers had arrived. One brought wooden wedges. The other had a length of rope.
+
+"Where were you?" the first worker demanded.
+
+"Getting this."
+
+"We could have used it sooner."
+
+He opened his mouth.
+
+The answer was ready: the beast would not move. He had needed to find another way.
+
+But that was not the whole truth either.
+
+He had spent too long hoping the beast would choose to help him.
+
+"I should have sent for you sooner," he said.
+
+The worker looked at him, surprised by the admission, then turned back to the beam.
+
+They worked together. One person positioned the pole. Another slid a wedge beneath the timber. The protagonist held the far end and pushed when they counted.
+
+"Now!"
+
+The beam shifted.
+
+The trapped attendant cried out.
+
+"Stop!" someone shouted. "His leg—"
+
+They eased the timber down onto the wedges, adjusted their positions and tried again. This time the beam lifted enough for the attendant to pull free.
+
+He did not stand.
+
+His face had gone pale, and he clutched his leg while the others supported him.
+
+"Get the healer," someone ordered.
+
+The protagonist stepped back.
+
+His hands were shaking. A splinter had cut across one palm. He had not noticed.
+
+The beast remained where he had left it. It had not run away, but it had not come closer either.
+
+He looked at it.
+
+For a moment, he wanted to explain.
+
+*I didn't force you.*
+
+As if that were enough.
+
+As if the injured man had been waiting for the beast to make the right choice.
+
+He closed his mouth.
+
+The worker who had first asked for help passed him without a word. The silence felt worse than being shouted at.
+
+He looked down at the lead in his hand.
+
+He had been so afraid of making the same mistake again that he had nearly made a different one. He had waited for the beast to give him an answer, when the responsibility had been his all along.
+
+The beast had refused.
+
+That was its choice.
+
+What he did after that had been his.
+
+### 23.3 Character analysis
+
+**Automatic reaction:** His attention immediately goes to the beast because it appears to offer the fastest solution. He also feels the temptation to treat its cooperation as evidence that the previous encounter has been repaired.
+
+**Interpretation:** He tells himself that the beast is the practical answer. This is partly correct, but his emotional need to see it cooperate distorts his priorities.
+
+**Emotional mixture:** Urgency, fear for the trapped attendant, frustration, shame, hope that the beast will trust him, and guilt when he realises how much time he has spent waiting.
+
+**Physical expression:** The lead tightens in his hand; his stomach contracts when he remembers the previous failure; his grip loosens, but his body remains poised to pull again. Later, he notices his shaking hands only after the immediate task is over.
+
+**Visible expression:** His usual controlled manner breaks when he shouts for the worker to run. The scene does not require his incongruent smile; not every emotional crisis should use that trait.
+
+**Concealment:** He initially hides his uncertainty behind practical instructions. After the rescue, he almost explains himself, but recognises that an explanation could become an excuse.
+
+**Choice:** He stops trying to obtain the beast's cooperation and organises an alternative rescue with other people and equipment.
+
+**Consequence:** The trapped attendant is freed, but the delay has mattered. The protagonist has to acknowledge that he should have called for help earlier. The other worker's anger and the injured attendant's condition are not erased by his eventual decision.
+
+### 23.4 What changes — and what does not
+
+**What changes:**
+- He begins to distinguish respecting a refusal from doing nothing.
+- He recognises that his emotional need for the beast to cooperate can interfere with his judgement.
+- He takes responsibility for the time lost instead of blaming the beast.
+- He acts without requiring the beast to validate his worth.
+
+**What does not change yet:**
+- He still wants the beast to trust him.
+- He may still feel resentment that it did not cooperate, even while knowing it had the right to refuse.
+- He has not fully understood the larger pattern behind his behaviour.
+- One responsible decision does not prove that he has transformed.
+
+### 23.5 Seven-stage arc placement
+
+**Primary movement: Stage 4 towards Stage 5.**
+
+He has begun to consider changing how he treats the beast. This crisis makes the cost wider: his hesitation and need for reassurance have affected another person.
+
+Stage 5 should not be treated as complete merely because he admits, "I should have sent for you sooner." The deeper realisation must emerge over time: his fear of being powerless, rejected or wrong can lead him to delay, control or avoid decisions, and other people may pay for that.
+
+### 23.6 Editorial guardrails
+
+1. The beast's refusal is not framed as betrayal, disobedience deserving punishment or a moral failure.
+2. Do not make the beast suddenly cooperate at the climax. The protagonist must solve the problem through human judgement, teamwork and available equipment.
+3. Do not imply that patience itself caused the injury. The protagonist's delay in choosing and communicating an alternative is the relevant failure.
+4. The injured attendant's condition must be assessed by an appropriate healer or qualified person; the protagonist does not diagnose it.
+5. Do not make the other worker instantly forgive or praise him. Their frustration is reasonable.
+6. Do not make the rescue effortless. The team needs coordination, tools and time.
+7. Do not turn the protagonist's admission into a polished speech. A short acknowledgement is more credible at this stage.
+8. The beast's remaining at a distance is not proof of trust, forgiveness or a bond.
+9. Keep the urgency proportionate. The scene should matter without becoming a catastrophic event that hijacks the larger story.
+10. No new beast identity, species, element, rank, contract rule, named character, permanent injury or family event is established by this exercise.
+
+### 23.7 Development question carried forward
+
+The next test should examine whether he can take responsibility before a crisis forces him to: can he communicate uncertainty, ask for help and make a plan without interpreting those actions as proof that he is weak or unworthy?
