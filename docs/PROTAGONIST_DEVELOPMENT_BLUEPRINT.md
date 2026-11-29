@@ -2840,3 +2840,72 @@ Do not present the decision as proof of completed transformation. He still feels
 ### 25.6 Development question carried forward
 
 Can he learn to consider another person's need without treating his own hopes as worthless—and can he keep choosing responsibly when doing so does not guarantee recognition, gratitude or a future reward?
+
+
+## 26. Accountability when the other person refuses his help — editorial proposal
+
+> **Status:** Editorial scene proposal only; not canon. This follows the costly-help test in Section 25. It tests whether the protagonist can acknowledge harm he caused without using an apology or an offer of help to demand renewed trust.
+
+### 26.1 The dramatic test
+
+The protagonist encounters a younger trainee struggling with an unstable transport frame. He notices a safety concern and offers to inspect it. The trainee refuses his help.
+
+The refusal is connected to an earlier handling exercise. The protagonist saw the trainee pause during the exercise, assumed the pause meant fear, and told the supervisor the trainee was not ready for the assignment. He did not ask why the trainee had stopped. The trainee had been following an instruction from another handler, and the protagonist's interpretation contributed to the trainee losing the next handling assignment.
+
+When the protagonist offers help with the frame, the trainee reminds him that he previously made a judgement without asking. The protagonist initially feels irritation and wants to focus on the immediate equipment problem. He then recognises that his earlier assumption harmed the trainee's standing.
+
+He admits what he did, names the specific mistake, and does not demand that the trainee accept his help or forgive him. He offers to correct his earlier statement to the supervisor. When the frame shifts, he reports the safety issue and calls the supervisor rather than overriding the trainee's refusal or taking control. The supervisor secures the frame, asks the trainee directly what happened, and hears the trainee's account.
+
+The protagonist later corrects the record about the handling exercise. The supervisor agrees to review the assignment decision but does not promise to reverse it. The trainee offers only a brief nod later; the relationship is not repaired.
+
+### 26.2 What makes this different from an apology scene
+
+The protagonist cannot measure accountability by whether the other person accepts his apology. The trainee has a legitimate reason to distrust him.
+
+The scene requires him to distinguish four things:
+
+- **Intention:** He thought he was protecting the beast and preventing an unsafe assignment.
+- **Action:** He interpreted the trainee's pause without asking and presented his interpretation to the supervisor as fact.
+- **Impact:** The trainee lost an opportunity and was judged on an assumption.
+- **Responsibility:** He must correct what he said and avoid speaking for the trainee again, regardless of whether the trainee forgives him.
+
+The protagonist may explain what he intended if asked, but he must not use that intention to erase the impact. He should not say that he was only trying to help as a defence.
+
+### 26.3 Emotional and behavioural breakdown
+
+- **Trigger:** He sees the trainee struggling with an unstable transport frame and offers help, but the trainee refuses.
+- **Automatic reaction:** Irritation, a desire to take control of the immediate problem, and an impulse to argue that the equipment issue matters more than their previous disagreement.
+- **Interpretation:** At first, he sees the refusal as unreasonable resistance. Then the trainee's reference to the earlier incident forces him to remember the specific harm he caused.
+- **Emotional mixture:** Embarrassment, defensiveness, guilt, frustration, concern about safety, and fear that admitting fault will confirm that he is unreliable.
+- **Physical response:** His hand stops before touching the frame; heat rises along his neck; his mouth dries when the trainee asks why he should trust him.
+- **Visible expression:** He initially speaks sharply, then becomes quieter and more direct. He does not perform a dramatic display of remorse.
+- **Concealment:** He wants to explain his good intention and present the apology as proof that he has changed. He recognises that this would make the trainee responsible for reassuring him.
+- **Choice:** He admits the exact mistake, accepts the trainee's refusal, calls the supervisor about the unstable frame, and later corrects his earlier statement.
+- **Consequence:** The frame is secured, the supervisor hears the trainee's account, and the earlier assignment decision may be reviewed. No immediate reversal, praise or forgiveness occurs.
+- **Continuity:** He has made a concrete attempt to repair harm, but he cannot control whether the injured person trusts him again.
+
+### 26.4 Seven-stage arc placement
+
+**Primary movement: Stage 6 effort, with an important test of Stage 5 accountability.**
+
+He is beginning to act differently, but the deeper test is whether he can accept that another person's hurt is not something he can resolve on his preferred schedule.
+
+This scene does not establish Stage 7 transformation. The protagonist still feels defensive and wants the trainee to recognise that he is trying. His growth lies in correcting the record and respecting the refusal even when he receives no emotional reward.
+
+### 26.5 Editorial assessment and guardrails
+
+1. The earlier mistake must be specific and consequential: he treated an assumption about the trainee's fear as fact and communicated it to an authority figure.
+2. The trainee's refusal must be understandable. Do not make the trainee cruel or unreasonable merely to test the protagonist.
+3. The protagonist must not be portrayed as malicious. His error comes from overconfidence, protective intent and failure to ask, not a desire to sabotage the trainee.
+4. The apology must name the action and its impact. Avoid vague lines such as "sorry if you felt hurt."
+5. Do not let the protagonist explain his intention as a defence or demand that the trainee acknowledge his good intentions.
+6. Respecting the refusal does not mean ignoring an immediate safety concern. He can report the unstable frame and call the responsible supervisor without taking control away from the trainee.
+7. The supervisor should hear the trainee directly rather than letting the protagonist narrate the trainee's experience again.
+8. Correcting the record is necessary, but it does not automatically restore the lost assignment or repair trust.
+9. The trainee may remain guarded. A nod is not forgiveness, renewed friendship or proof of trust.
+10. Do not reward the protagonist with instant praise, promotion, family approval or a restored opportunity.
+11. No names, permanent relationships, beast identity, species, element, rank, contract, new beast-taming rule or canon family event are established.
+
+### 26.6 Development question carried forward
+
+Can he take responsibility for the harm caused by his judgement without making the injured person responsible for relieving his guilt—and can he accept that doing the right thing may not restore what he damaged?
