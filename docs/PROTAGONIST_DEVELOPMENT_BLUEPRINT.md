@@ -3222,3 +3222,68 @@ He can be disappointed, require honest reporting and insist on a better check wi
 **Arc position:** Stage 6 effort under relational disappointment. He can hold someone accountable without withdrawing all trust, but still feels the urge to monitor and protect himself. This is not Stage 7 or proof that his trust is stable.
 
 **Development question:** Can he let a person remain worthy of trust after making a mistake, while still requiring that person to take responsibility for what happened?
+
+
+## 32. The Mistake He Couldn't Blame on Anyone Else — Editorial Proposal
+
+**Status: PROPOSAL ONLY. Not canon.** This is the final planned major test of the protagonist's current development arc. After learning to trust others and hold them accountable without withdrawing all trust, he must face a mistake of his own that costs someone he cares about a real opportunity.
+
+### 32.1 Proposed situation
+
+The protagonist and a trusted peer are involved in preparing an eastern transfer route before an afternoon beast-handling assessment. The peer checks the upper fastening. A handler checks the lower catch. The protagonist checks the main gate and hears that the transport frame is ready, but does not personally inspect the wheel assembly.
+
+Wanting the route ready and believing the checks have been completed, the protagonist reports the entire route as ready. Before the assessment begins, a handler moves the transport frame and discovers that a wheel catches against the side rail because its bracket has shifted. The transfer and assessment are postponed.
+
+The protagonist admits he confirmed readiness without inspecting the frame. When questioned, he initially says he assumed the remaining part had been checked, but then recognises that no one actually told him that. He joined separate pieces of information into a conclusion he had not verified.
+
+The peer loses the afternoon assessment slot, which is reassigned to another prepared trainee. The protagonist corrects his report: the peer checked only the upper fastening, the handler checked the lower catch, and the protagonist made the unsupported overall confirmation. The record is amended, but the lost slot is not restored.
+
+### 32.2 The protagonist's response
+
+- He wants the route ready and wants to be seen as someone who can coordinate a task reliably.
+- He hears the peer report the upper fastening and the handler's lower-catch check, then assumes the wheel assembly is also covered.
+- He reports the route as ready without personally verifying the transport frame.
+- When the defect is discovered, his first response is to look for an explanation that might spread responsibility. He says he assumed the rest had been checked.
+- He remembers the exact exchange and realises his peer never claimed to have inspected the wheel assembly.
+- He corrects the report voluntarily, explicitly stating that he confirmed readiness without checking the frame.
+- He does not ask the handler to restore the assessment slot when the other trainee has already been prepared and the schedule cannot be changed.
+- He apologises to the peer for the specific mistake and acknowledges that the peer should not have lost the slot because he made an unsupported confirmation.
+- The peer is hurt and does not want to talk. The protagonist accepts this without demanding forgiveness or reassurance.
+- Later, he reviews his notes and sees the missing check. He recognises that he confused being responsible for a report with knowing everything the report contained.
+
+### 32.3 Core psychological discovery
+
+Responsibility is not about appearing dependable. It requires being honest about what one knows, what one has not verified, and what one's actions cost other people.
+
+The protagonist has feared that other people's mistakes would make him look foolish for trusting them. Now he must accept that his own assumptions can make someone else pay.
+
+Correcting the report is necessary, but it does not restore the lost opportunity. An apology does not purchase forgiveness. Doing the right thing after causing harm does not guarantee that the damage can be undone.
+
+### 32.4 Emotional response and behaviour
+
+- **Automatic reaction:** Dry mouth, a glance towards the peer, tightening shoulders, and an urge to explain that he relied on the information he had been given.
+- **Interpretation:** At first he frames the failure as an incomplete handover. He then remembers that he converted partial checks into a full clearance without asking or verifying.
+- **Mixed emotions:** Fear of blame, embarrassment, guilt, defensiveness, concern for his peer, disappointment, and shame that his desire to appear dependable helped cause the loss.
+- **Physical response:** Dry mouth during questioning, heat behind the ears, tight shoulders, pressure in his chest when the assessment slot is reassigned, and a heavy stillness when the peer refuses to talk.
+- **Old coping options:** Spread responsibility across the group, defend his assumption, conceal the mistake, or seek immediate forgiveness to relieve guilt.
+- **New effort:** State exactly what he did and did not check, correct the record, accept the operational consequence, apologise without demanding comfort, and allow the harmed person to decide whether and when to speak to him.
+- **Residual flaw:** He still wants to explain his intention and wants his peer to understand that he never meant to cost him the opportunity. He must resist using that intention to dilute responsibility.
+
+### 32.5 Editorial guardrails
+
+1. The protagonist's error must be clear: he reports the whole route ready without personally checking the transport frame. Do not make the peer secretly responsible for the missing check.
+2. The peer's statements must remain accurate and limited to the parts actually inspected. The protagonist's assumption is his own.
+3. The equipment defect should be proportionate: a shifted wheel bracket delays the transfer; it does not cause an implausible catastrophe or injury.
+4. The responsible handler inspects and approves equipment. The protagonist does not suddenly become an expert mechanic or safety authority.
+5. The lost assessment slot must matter to the peer. Do not restore it immediately as a reward for the protagonist's confession.
+6. Correcting the record must protect the peer from false blame, but it cannot reverse the schedule or erase the consequence.
+7. The peer is entitled to anger and distance. Do not make him forgive the protagonist to validate the protagonist's growth.
+8. The protagonist's apology should name the action and impact, not centre his good intentions or ask the peer to make him feel better.
+9. Do not frame the protagonist as wholly incompetent. His error is an unsupported conclusion and failure to verify, not inability to perform every task.
+10. No names, beast identity, species, element, rank, contract, diagnosis, injury, family event or new world rule are established.
+
+### 32.6 Arc placement and development question
+
+**Arc position:** Stage 6 effort, approaching the deeper realisation required for Stage 7. He voluntarily owns his mistake and accepts that the harm cannot be fully undone. This is not Stage 7 or proof of complete transformation.
+
+**Development question:** Can he accept responsibility for the cost of his own mistake without hiding behind intention, shifting blame, or demanding forgiveness as proof that he has changed?
