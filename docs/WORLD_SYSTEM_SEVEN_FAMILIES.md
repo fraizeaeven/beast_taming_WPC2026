@@ -13763,3 +13763,458 @@ These examples illustrate how the proposed system might work; they do not establ
 24. What is the final structure and authority of the proposed neutral Beast Welfare Commission and Treaty Arbitration Chambers?
 
 **Integration principle:** Law should protect people, beasts and communities without granting unchecked authority to families, markets, guilds, armies or neutral institutions. A coherent legal order distinguishes ownership from partnership, custody from consent, rank from legal worth and emergency protection from permanent seizure. Its legitimacy depends on evidence, fair procedure, enforceable duties, independent review and accountability across borders.
+
+
+## 37. Beast Taming Warfare, Military Doctrine and Inter-Family Conflicts
+
+**Status:** Proposed shared warfare framework for development and consistency review. This section does not silently establish every historical example or military institution as canon. It integrates the seven family military identities with the shared cultivation, beast rank, beast ability, bonding, legal and civilian systems. Existing family-specific structures remain distinct.
+
+### 37.1. Purpose and Scope
+
+Beast warfare is not simply a contest between the strongest tamers or the highest-ranked beasts. It is the organised use of people, bonded beasts, trained unbonded beasts, terrain, intelligence, logistics, engineering, medical support, communications and political authority to achieve a defined military objective.
+
+This framework explains how the seven families fight, defend territory, conduct campaigns and limit the damage war causes to their own populations and the wider ecosystem. It covers battles ranging from patrol clashes to campaigns involving hundreds or thousands of beasts. It does not prescribe a single universal army structure, rank ladder or tactical doctrine.
+
+The central design rule is that a beast can change the course of a battle without making trained people, formations, logistics or command irrelevant.
+
+### 37.2. Principles of Beast Warfare
+
+All seven families recognise, to differing degrees and with different enforcement standards, the following operational realities:
+
+1. **Partnership is a capability, not ownership.** A bonded beast is an individual partner with agency, limits and welfare needs.
+2. **A formation is more than its strongest member.** Coordination, communication, discipline, supply and recovery determine how long a force remains effective.
+3. **Power has a delivery problem.** A devastating technique is useful only if the beast can reach the target, identify it, act safely and recover.
+4. **Terrain changes the value of abilities.** A technique that dominates open ground may be ineffective in a narrow pass, flooded district, dense forest or crowded city.
+5. **Information precedes commitment.** Reconnaissance and reliable reports reduce the chance of sending a force into a prepared counter.
+6. **Every deployment creates obligations.** Commanders must consider medical care, food, water, rest, transport, evacuation and the consequences of beast injury.
+7. **No element is an absolute answer.** Counters work through specific mechanisms and can fail when conditions change.
+8. **Victory has a political aftermath.** Occupation, civilian safety, captured personnel, damaged habitats and displaced communities matter after the battlefield falls silent.
+
+### 37.3. What Counts as a Military Beast
+
+Military planners distinguish beasts by their actual role and service status rather than assuming that every powerful beast is a soldier.
+
+- **Bonded combat partners:** individual beasts who have a recognised partnership with a tamer and voluntarily undertake combat service within the limits of that bond.
+- **Bonded specialist partners:** beasts used for reconnaissance, transport, communications, engineering, medicine, detection or rescue.
+- **Trained unbonded service beasts:** animals trained for defined tasks under professional handling and welfare controls. They are not treated as equivalent to bonded partners.
+- **Institutional and logistical beasts:** beasts assigned to transport, hauling, water management, construction, search, evacuation or supply.
+- **Wild or unregistered beasts:** not military assets merely because they inhabit a battlefield or can be induced to attack.
+- **Captured enemy beasts:** remain subject to legal status, welfare and custody rules; capture does not automatically make them obedient or available for deployment.
+
+A beast's Beast Rank, species or lineage does not by itself establish military suitability. Temperament, health, training, environmental tolerance, reliability and the beast's willingness to perform the task must be assessed separately.
+
+### 37.4. Military Roles and Battlefield Functions
+
+A campaign planner uses role categories as functional descriptions, not fixed species labels.
+
+| Role | Primary function | Typical limitations |
+|---|---|---|
+| Vanguard | Open or contest a route; pressure an enemy formation | High exposure, fatigue and isolation risk |
+| Line holder | Protect a position and prevent a breakthrough | Vulnerable to bypass, siege and supply denial |
+| Skirmisher | Harass, probe and disrupt movement | Limited ability to hold ground |
+| Reconnaissance | Observe, track, map and report | Detection risk; information can be misread |
+| Interdiction | Delay or restrict enemy movement | Requires accurate terrain and timing |
+| Siege and engineering | Breach, reinforce, excavate or disable structures | Slow, resource-intensive and collateral risks |
+| Counter-technique support | Interrupt, redirect or constrain dangerous abilities | Cannot guarantee cancellation |
+| Medical and recovery | Stabilise injured people and beasts; evacuate casualties | Requires secure access, supplies and time |
+| Transport and logistics | Move personnel, equipment, food, water and messages | Routes can be disrupted; loads impose limits |
+| Command and signal | Coordinate separate units and maintain situational awareness | Vulnerable to deception, interference and delay |
+
+A species may be trained for more than one role, but role assignment must follow demonstrated ability and suitability rather than stereotype. A Gale Falcon is not automatically a competent scout; a Flame Wolf is not automatically a frontline attacker; an Ironback Turtle is not automatically suited to every defensive formation.
+
+### 37.5. Tamer–Beast Tactical Teams
+
+The basic tactical unit is a tamer–beast team. Its effectiveness depends on several distinct dimensions:
+
+- The tamer's cultivation, perception, judgement and technical knowledge.
+- The beast's physical condition, core development, natural abilities, learned skills and technique mastery.
+- Communication quality, trust, compatibility and the ability to coordinate under stress.
+- Shared tactical understanding and clear limits on acceptable risk.
+- The team's capacity to withdraw, recover and continue functioning after disruption.
+
+A team's capability is not the arithmetic sum of its members' ranks. A powerful beast with an inexperienced tamer may be poorly coordinated; a highly skilled tamer cannot erase a beast's fatigue or injury. Partnership techniques are not assumed to be available to every team and should be recorded with their conditions, costs and failure modes.
+
+### 37.6. Unit Organisation and Scale
+
+Military organisations may group teams into sections, companies, battalions, wings, cohorts, legions or other family-specific formations. These terms are examples of organisational scale, not a mandatory shared table of ranks.
+
+A formation should have:
+- A defined objective and area of responsibility.
+- A commander and an explicit succession arrangement.
+- A reliable means of communication and fallback signals.
+- A reserve or withdrawal plan.
+- A support and recovery arrangement.
+- Rules for separating injured, exhausted or unwilling beasts from active combat.
+- A method for reporting losses and preserving records.
+
+Large formations are not simply crowds of powerful beasts. They require spacing, route planning, command discipline, supply capacity, medical stations and contingency plans for panic, weather, terrain failure or communication loss.
+
+### 37.7. Small-Unit Engagements
+
+Small-unit engagements usually involve patrols, escorts, border incidents, raids, ambushes, rescue operations or the seizure of a limited objective.
+
+The preferred sequence is:
+
+1. **Observe:** identify the terrain, likely enemy roles, civilian presence and escape routes.
+2. **Confirm:** distinguish verified information from assumptions, decoys or incomplete reports.
+3. **Position:** choose ground that allows the unit to communicate and withdraw.
+4. **Engage selectively:** use only the force necessary for the objective.
+5. **Disengage or consolidate:** avoid pursuing beyond the commander's ability to support the team.
+6. **Recover and report:** treat casualties, account for beasts and record what was learned.
+
+A successful small-unit action is not necessarily one that destroys the opposing force. Securing a route, preventing a capture, rescuing a civilian group or obtaining reliable intelligence may be the more important result.
+
+### 37.8. Large-Scale Battles
+
+Battles involving hundreds or thousands of beasts are controlled through layers of command and support rather than a single commander issuing detailed instructions to every team.
+
+A large battle generally includes:
+- Forward observation and screening.
+- Main formations assigned to separate objectives.
+- Reserves held outside the first engagement.
+- Communications and signal relays.
+- Medical and beast-recovery areas.
+- Supply corridors and protected water points.
+- Engineering teams for barriers, bridges, roads and field fortifications.
+- A command reserve able to respond to unexpected developments.
+
+Commanders must account for the physical footprint of beasts. Large bodies need space to turn, rest and move; flying beasts require air corridors and weather awareness; aquatic beasts need suitable water access; burrowing or subterranean beasts can undermine friendly positions as well as enemy ones.
+
+The number of beasts deployed is not a reliable measure of strength. A smaller force with better information, terrain and supply may defeat a larger force that cannot coordinate or sustain itself.
+
+### 37.9. Formation Design
+
+Formations are built around a task and terrain, not merely around elemental identity. Examples include:
+
+- **Screen formation:** dispersed observers and mobile teams detect and report approaching forces.
+- **Anchor formation:** durable teams protect a fixed position while other units manoeuvre.
+- **Corridor formation:** secures a route for evacuation, supply or civilian movement.
+- **Interdiction formation:** delays an enemy advance without committing to a decisive engagement.
+- **Mobile reserve:** remains uncommitted until a threat or opportunity is confirmed.
+- **Rescue corridor:** protects medical teams and evacuation traffic.
+- **Layered defence:** combines observation, obstacles, controlled engagement areas and a protected reserve.
+
+These are functional patterns. The seven families may use different names, command customs and beast combinations. No formation guarantees success; each can be flanked, deceived, exhausted or rendered unsuitable by terrain.
+
+### 37.10. Siege Warfare and Fortified Territory
+
+Siege warfare is a contest of access, supply, engineering, morale, information and time. Beasts may assist with excavation, lifting, hauling, scouting, structural inspection, fire control, water supply or the defence of walls and gates.
+
+Siege planners must distinguish:
+- A military fortification from a civilian settlement.
+- A defensive barrier from essential public infrastructure.
+- A controlled breach from uncontrolled structural collapse.
+- A supply denial operation from deliberate starvation of civilians.
+- A military objective from a protected medical or evacuation site.
+
+Earth-aligned engineering can reinforce foundations and passes; Fire-aligned industry can provide heat, metalwork and breach tools; Water-aligned networks can sustain or deny access to waterways; Wind-aligned forces can observe routes and carry messages; Lightning-aligned specialists can support precision instruments and communications; Light-aligned institutions may provide medical and restoration services; Dark forces may apply their own established defensive and countermeasure doctrines. These are broad tendencies, not exclusive capabilities.
+
+### 37.11. Counter-Element Warfare
+
+Counter-element operations must follow the ability-system rule that every counter has a mechanism, operating conditions, cost, range and failure conditions.
+
+A commander should ask:
+1. What is the source of the opposing effect?
+2. What part of the effect can actually be interrupted, redirected, resisted or avoided?
+3. Does the counter require contact, line of sight, preparation, a specific material or a particular environment?
+4. What cost or vulnerability does using the counter create?
+5. What happens if the first counter fails?
+
+Examples of counterplay include breaking line of sight against focused attacks, dispersing or sheltering from some area effects, changing terrain, interrupting concentration, using protective barriers, exploiting recovery windows and forcing an opponent to spend resources. These are tactical possibilities, not universal elemental laws.
+
+No family can declare another element nullified by doctrine alone. Resistance is not immunity, disruption is not erasure, and a successful counter in one encounter does not establish an absolute rule for all future encounters.
+
+### 37.12. Seven-Family Military Identities
+
+The following comparison preserves the established military identities while describing their likely operational preferences. It does not make any family incapable of using other methods.
+
+| Family | Established military identity | Likely operational strengths | Strategic risks |
+|---|---|---|---|
+| Eternal Abyss / Dark | Council-supervised military; six branches and specialised elite units | Layered defence, countermeasure planning, disciplined response and adaptation | Isolation, limited reserves, political suspicion and the burden of protecting a vulnerable territory |
+| Mountain Throne / Earth | Stonewall Legions | Fortified positions, engineering, mining routes, mountain passes and sustained defence | Slow redeployment, rigid planning and dependence on prepared terrain |
+| Heavenly Sky / Wind | Skyward Host | Reconnaissance, mobility, courier networks, route control and rescue | Weather exposure, fragile relay chains and difficulty holding fixed ground |
+| Thunder Sovereign / Lightning | Thunder Legions | Precision, instrumentation, coordinated signals, technical disruption and controlled experiments | Dependence on equipment, specialist knowledge and reliable technical conditions |
+| Sacred Dawn / Light | Radiant Order | Protection, medical support, restoration, sanctuary defence and civic liaison | Overextension through relief duties, institutional secrecy and the risk of confusing moral authority with accountability |
+| Crimson Flame / Fire | Crimson Host | Industrial support, pressure, breach operations, rapid concentration and sustained production | High resource consumption, collateral damage and political pressure to favour offensive solutions |
+| Azure Tide / Water | Azure Tide Forces | Supply networks, waterways, adaptation, sustained operations and control of access | Dependence on water systems, vulnerable shipping routes and fragmented command across dispersed coasts |
+
+Each family can field reconnaissance, defence, logistics, medical support and offensive forces. Their identity lies in emphasis, institutional experience and preferred trade-offs, not an elemental restriction.
+
+### 37.13. Dark Family Doctrine — Preserve Existing Canon
+
+The Eternal Abyss Clan's established military system remains Dark-specific. Its military oversight belongs to the Abyssal Council, and its existing branches, rank progression, elite units, academy structure and counter-element doctrine must not be copied as a universal standard for the other six families.
+
+The Dark doctrine already developed around **Understand, Disrupt, Contain, Exploit** remains intact. The six branches remain:
+- Heartland Garrison.
+- Frontier Guard.
+- Mobile Response Corps.
+- Beast Corps.
+- Support and Recovery Corps.
+- Fortification and Mana Works.
+
+The established elite units—including Black Veil Company, Null Chain Cohort, Abyssal Spear, Sevenfold Wardens, Deep Bastion and Dusk Hounds—retain their existing roles and limitations. Their existence does not imply that every Dark unit can defeat every opposing element or that all Dark tamers possess cross-element mastery.
+
+Dark military partnership assessments and the six partnership levels remain Dark-specific. They are not universal military ranks or a standard imposed on the other families.
+
+### 37.14. Reconnaissance, Intelligence and Espionage
+
+Military intelligence includes terrain surveys, route observation, beast movement records, supply estimates, signal analysis, informants, captured documents and reports from civilian networks.
+
+Reconnaissance should distinguish:
+- Direct observation.
+- Corroborated reports.
+- Inference.
+- Rumour or deliberate misinformation.
+- Unknown information.
+
+Beasts with exceptional senses may detect movement, scent, mana traces, vibration or changes in the environment, but each sense has limitations. Weather, terrain, masking techniques, competing signals, fatigue and false trails can produce errors.
+
+Espionage and counter-intelligence are not exclusive to any family. Their use is constrained by territorial law, treaty obligations and protections for civilians. A beast's sensory abilities do not automatically authorise unrestricted surveillance of private homes, medical spaces or protected institutions.
+
+### 37.15. Communications and Command Resilience
+
+A force should never rely on a single communication method. Wind couriers, signal beacons, Lightning instruments, messenger beasts, visual codes, runners and prearranged fallback signals may be combined according to terrain and available resources.
+
+Every unit needs a response for:
+- Lost contact.
+- Conflicting orders.
+- A compromised signal.
+- A commander becoming incapacitated.
+- A false withdrawal or surrender signal.
+- A route becoming inaccessible.
+
+Orders should identify the objective, boundaries, acceptable risk and conditions for withdrawal. Commanders should avoid micromanaging details that cannot be observed in real time. Local teams need enough authority to protect their members and partners when communication fails.
+
+### 37.16. Logistics and Campaign Sustainment
+
+A campaign is limited by what it can move, protect, store and repair. Logistics includes food, clean water, feed, medicine, mana resources, equipment, transport, shelter, tools, replacement parts and trained personnel.
+
+Beast-specific planning must account for:
+- Species diet and feeding frequency.
+- Water and habitat requirements.
+- Rest cycles and temperature tolerance.
+- Mana expenditure and recovery.
+- Injury risks from armour, harnesses or carried loads.
+- Space for movement and safe separation.
+- Stress from noise, crowds, unfamiliar beasts and prolonged deployment.
+
+Mana crystals are not a substitute for food, rest, medical care or species-specific recovery. Their use follows the limits established in the resource system; they do not guarantee a technique, breakthrough or restored core.
+
+A force that cannot sustain its beasts should reduce its operational tempo, rotate teams, withdraw or seek support. Commanders may not conceal unsustainable conditions by treating exhaustion as disobedience.
+
+### 37.17. Medical Care, Recovery and Return to Service
+
+Medical and recovery units provide triage, stabilisation, treatment, rehabilitation and return-to-service assessments for both tamers and beasts.
+
+A beast's return to service depends on its condition, willingness, functional recovery and the judgement of qualified professionals. Military urgency does not override clinical restrictions. Some injuries require permanent role changes or retirement from combat.
+
+A tamer whose bonded beast is injured or dies must be assessed as an individual. There is no automatic replacement. Options may include recovery leave, reassignment, support duties, retirement, a new partnership after appropriate consideration or continued service in a non-combat role. A new bond begins as a new relationship and does not inherit the former partnership's progress.
+
+### 37.18. Beast Welfare in Active Operations
+
+Welfare obligations continue during war. Commanders and handlers must plan for safe transport, rest, hydration, feeding, treatment, humane restraint when necessary and separation from conditions likely to cause avoidable suffering.
+
+The following are prohibited under the proposed shared standard:
+- Forcing a bonded beast to use a technique beyond a known serious injury or physiological limit.
+- Deliberately provoking uncontrolled evolution or core damage as a battlefield shortcut.
+- Using a beast as disposable ammunition or a living explosive device.
+- Punishing a beast for refusing an impossible or clearly unsafe order.
+- Abandoning injured beasts without a reasonable rescue or humane-care attempt.
+- Concealing casualty records to protect a commander's reputation.
+- Treating a captured bonded partner as automatically transferred property.
+
+A commander may face operational and legal review for reckless deployment, neglect or deliberate cruelty. Emergency decisions are judged against the information and realistic alternatives available at the time, not by hindsight alone.
+
+### 37.19. Civilian Protection and Urban Combat
+
+Cities, villages, farms, roads, ports, water systems, schools, archives, hospitals, sanctuaries and mana infrastructure are not interchangeable battlefield terrain.
+
+Before an operation, commanders should identify civilian concentrations, evacuation routes, essential services, protected sites and hazards created by large beasts or uncontrolled techniques. Where feasible, forces should use warning, separation, controlled corridors and limited objectives to reduce civilian exposure.
+
+The presence of a military target does not make every surrounding structure a legitimate target. Indiscriminate attacks, deliberate attacks on protected medical services and deliberate destruction of essential civilian supplies are prohibited under the proposed common standard.
+
+Urban deployment also requires attention to beast size, turning radius, footing, panic triggers, structural load, fire spread, water contamination and the risk of secondary collapse.
+
+### 37.20. Capture, Surrender and Treatment of Enemy Beasts
+
+Capture is a legal and welfare responsibility, not a shortcut to acquiring a powerful asset.
+
+When an enemy beast is captured:
+1. Record its condition, species or best available identification, known bond status and circumstances of capture.
+2. Provide immediate care and protect it from retaliation.
+3. Separate it safely from hostile personnel where necessary without assuming that separation dissolves its bond.
+4. Notify the relevant authority or neutral registry where a recognised channel exists.
+5. Determine custody, return, rehabilitation or other lawful disposition through review.
+6. Do not compel a captured beast to fight for the captor.
+
+A captured bonded beast remains an individual with a prior partnership. The tamer's fate and the beast's legal status must be investigated separately. Surrendering personnel and their partners must be handled under applicable law and treaty rules.
+
+### 37.21. Rules of Engagement and Military Accountability
+
+Rules of engagement should specify lawful objectives, authority to initiate force, escalation limits, civilian safeguards, treatment of surrendering opponents, restrictions on dangerous techniques and procedures for reporting incidents.
+
+A valid order does not remove personal responsibility for manifestly unlawful conduct. Equally, an individual should not be punished merely because a reasonable decision made under uncertainty produced an unfavourable outcome.
+
+After-action review should examine:
+- Whether the objective was lawful and clearly defined.
+- Whether intelligence was reliable enough for the action taken.
+- Whether force was proportionate to the objective.
+- Whether civilian and beast welfare safeguards were followed.
+- Whether commanders provided adequate support and withdrawal options.
+- Whether losses, injuries and environmental damage were reported accurately.
+- What changes are required in training, equipment or doctrine.
+
+The legal framework in Section 36 governs jurisdiction, evidence, investigation, custody and remedies. This section supplies military context rather than replacing that law.
+
+### 37.22. Prisoners, Occupation and Post-Battle Security
+
+After a battle, forces may need to secure weapons, protect civilians, manage unexploded or unstable mana devices, reopen supply routes, treat casualties and prevent retaliatory violence.
+
+Occupation does not create permanent sovereignty. Military administration should be temporary, limited by applicable law and subject to civilian oversight. Local institutions should be restored where safe and lawful.
+
+Captured tamers, separated beasts, displaced families and damaged habitats require distinct records and processes. A beast separated from its tamer during evacuation must not be presumed abandoned or lawfully available for sale.
+
+### 37.23. Historical Wars and the Sixfold Betrayal
+
+The historical betrayal of the Dark Family by the other six families remains a major source of strategic distrust, political memory and military doctrine. Light masterminded the betrayal under the established premise, but the degree to which present-day Light institutions, branches or descendants know the truth remains unresolved.
+
+Historical accounts should be separated into:
+- Events supported by surviving records.
+- Accounts preserved by family institutions.
+- Oral histories and local memory.
+- Political interpretations used to justify present policy.
+- Evidence that remains disputed, concealed or lost.
+
+The six families should not be written as a single unified actor across every generation. Their branches, commanders, citizens and political factions may have disagreed about the betrayal, participated to different degrees, resisted it or inherited distorted accounts.
+
+The betrayal's military consequences may include abandoned treaties, altered borders, restricted trade, missing records, destroyed habitats, displaced populations, inherited fortifications and long-lived security doctrines. Specific battles, dates, commanders and casualty totals remain open historical decisions unless established elsewhere in the project.
+
+### 37.24. Why Powerful Beasts Do Not Make Armies Obsolete
+
+A single exceptional beast may break a gate, defend a bridge, expose a hidden force or prevent a disaster. It cannot independently occupy an entire region, maintain every supply route, authenticate intelligence, administer a population, treat all casualties or defend every vulnerable location at once.
+
+Exceptional beasts are constrained by:
+- Fatigue, injury, recovery and lifespan.
+- Species-specific habitat and environmental needs.
+- Technique costs, range, precision and interruption.
+- The tamer's judgement and partnership quality.
+- Vulnerability to deception, isolation and coordinated counterplay.
+- Political and ecological consequences of deployment.
+
+Armies remain necessary because wars involve many objectives across time and space. The rare beast changes the balance of a particular problem; it does not remove the need for institutions, trained personnel and logistics.
+
+### 37.25. Mercenaries, Independent Tamers and Auxiliary Forces
+
+Independent tamers and mercenary companies may serve as scouts, escorts, guides, engineers, medical specialists, couriers, frontier guards or temporary combat auxiliaries.
+
+Contracts should define:
+- The lawful objective and geographic scope.
+- Command relationship and limits of authority.
+- Payment, supplies, insurance and casualty support.
+- Beast welfare and medical obligations.
+- Rules for intelligence, privacy and captured property.
+- Conditions for withdrawal or termination.
+- Responsibility for civilian harm and unlawful conduct.
+
+A mercenary contract cannot waive a beast's welfare protections or authorise conduct prohibited by territorial law. Independent tamers are not automatically subject to a family's internal military ranks simply because they accept a contract.
+
+### 37.26. Neutral Institutions and Inter-Family Military Contact
+
+Potential neutral or cross-family institutions may include:
+- A Military Medical and Beast Recovery Fellowship.
+- A Cross-Border Missing-Beast and Separated-Partner Registry.
+- A Treaty Monitoring and Incident Review Commission.
+- A Neutral Cartographic and Route Survey Office.
+- A Demobilisation and Rehabilitation Service.
+- A Technical Standards Forum for signals, safety equipment and mana hazards.
+
+These institutions require defined charters, funding, access rules, independent review and protections against capture by a dominant family. Their neutrality must be demonstrated through practice and accountability, not merely claimed in their names.
+
+### 37.27. Inter-Family Conflict Scenarios
+
+Useful conflict patterns include:
+- A border dispute triggered by an inaccurately mapped mana vein.
+- A convoy escort operation in which the cargo is lawful but the route crosses disputed territory.
+- A rescue mission where enemy and civilian beasts are mixed together.
+- A siege in which the defenders' water supply also sustains nearby settlements.
+- A reconnaissance report manipulated to provoke a premature offensive.
+- A captured beast whose bonded tamer is believed dead but may still be alive.
+- A Light relief mission in Dark territory that raises questions of trust, consent and political leverage.
+- A Fire industrial expansion that damages an Earth family's protected mountain habitat.
+- A Wind courier network accused of espionage by a Lightning authority.
+- A Water shipping blockade that harms neutral merchants and civilian food supplies.
+
+Conflict should arise from competing objectives, incomplete information, political incentives and difficult trade-offs rather than from one family being inherently evil or tactically foolish.
+
+### 37.28. Battlefield Design for Storytelling
+
+For each major battle, the author should establish:
+1. The objective each side believes it is pursuing.
+2. What each side knows, suspects and misunderstands.
+3. The terrain and environmental conditions.
+4. The relevant tamer and beast capabilities, including limits.
+5. The command structure and communication constraints.
+6. The supply, medical and recovery situation.
+7. Civilian presence and legal restrictions.
+8. The turning point and the cost of achieving it.
+9. The aftermath for people, beasts, territory and politics.
+
+A dramatic battle should not be decided solely because a character reveals a previously unmentioned technique. Foreshadow the ability, establish its cost and show why the opponent could not simply counter it. Tactical surprise is stronger when it emerges from established rules.
+
+### 37.29. Integration with Existing World Systems
+
+This section must remain consistent with:
+- **Section 21:** seven-family integration, political distinctions and cross-family institutions.
+- **Section 22:** separate human and beast cultivation cores and the proposed universal cultivation realms.
+- **Section 23:** species biology, beast development and evolution.
+- **Section 24:** Beast Rank and threat classification are separate from military role and legal status.
+- **Section 25:** species, lineage, subspecies and individual identity.
+- **Section 26:** natural abilities, learned skills, techniques, costs and counterplay.
+- **Section 27:** bonding, compatibility, consent, partnership progression and no automatic replacement.
+- **Section 28:** human aptitude and potential are multidimensional.
+- **Section 29:** cultivation methods and training disciplines.
+- **Section 30:** breakthroughs, bottlenecks and core damage.
+- **Section 31:** mana crystals, veins and resource economy.
+- **Section 32:** professional institutions and specialist workforce.
+- **Section 33:** markets, custody, contracts and beast rights.
+- **Section 34:** education, examinations and certification.
+- **Section 35:** civilian society, careers and social status.
+- **Section 36:** law, governance, rights and inter-family legal systems.
+
+Where a military proposal conflicts with a shared system, the shared system should be reviewed explicitly rather than silently overridden by battlefield convenience.
+
+### 37.30. Open Decisions for Future Development
+
+The following remain open and should be resolved only when the wider setting needs them:
+
+1. What are the names and approximate dates of the major historical wars?
+2. Which wars preceded and followed the betrayal of Dark?
+3. What evidence survives about Light's role in planning the betrayal?
+4. Which present-day Light institutions know, suspect or deny the truth?
+5. What are the standard unit sizes, if any, used by each family?
+6. Which families maintain standing armies, regional militias or contract forces?
+7. How are joint commands formed when two families cooperate?
+8. What treaty rules govern cross-border pursuit and emergency rescue?
+9. Which neutral military and medical institutions are recognised by all seven families?
+10. What are the legal standards for captured bonded beasts in each territory?
+11. How are war crimes investigated when the accused family refuses cooperation?
+12. What limits apply to battlefield use of high-risk techniques and mana devices?
+13. How are large-scale beast migrations and habitat damage handled after campaigns?
+14. Which historical battles became central to family identity and propaganda?
+15. What are the demobilisation and veteran-support arrangements of each family?
+
+### 37.31. Canon Protection and Development Rules
+
+Until the open decisions are resolved:
+- Treat this section as a proposed shared framework, not a complete history of warfare.
+- Do not create a universal military rank system by copying Dark's ranks.
+- Do not turn family military tendencies into exclusive elemental abilities.
+- Do not make Beast Rank a direct measure of command authority, legal status or strategic value.
+- Do not treat bonded beasts as equipment, disposable ammunition or automatically transferable assets.
+- Do not make elemental counters absolute.
+- Do not make powerful beasts immune to logistics, fatigue, injury, terrain or deception.
+- Do not resolve the present-day knowledge of Light's betrayal without a deliberate author decision.
+- Preserve the distinct military institutions and doctrines already developed for all seven families.
+- Use law, welfare, civilian consequences and post-battle recovery as part of warfare rather than optional decoration.
+
+**Recommended next development:** Section 38 — Beast Taming Medicine, Injuries, Healing, Rehabilitation and Long-Term Care. This would establish how tamers and beasts recover from ordinary injuries, technique strain, core damage, battlefield trauma and age-related decline, while integrating the existing medical, legal and professional systems.
