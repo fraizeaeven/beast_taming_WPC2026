@@ -1,8 +1,8 @@
 # Opening Beast — Species and Natural History Proposal
 
-> **Status:** Working species proposal; awaiting author approval.
-> **Scope:** A possible species identity for the individual beast designed for the opening transfer scene.
-> **Canon authority:** The Story Bible and author-approved beast-taming rules remain controlling. This document does not establish a new species, beast-system rule or historical fact.
+> **Status:** Species concept and Earth-affinity direction approved by the author; detailed species biology and elemental mechanics remain a working design record. The name Tarnback remains provisional.
+> **Scope:** Species identity and natural history for the individual beast designed for the opening transfer scene.
+> **Canon authority:** The author's approval establishes the Tarnback concept as an Earth-affinity-related species. Specific aptitude profiles, ability names, ability mechanics, detailed biology and numerical values remain proposals unless separately approved.
 
 ---
 
@@ -163,20 +163,32 @@ This limitation is central to the opening scene. The animal's hesitation is not 
 
 ## 7. Relationship between species and elemental affinity
 
-The world system establishes that beasts possess elemental affinities and that species abilities are not restricted to one stereotypical expression of an element.
+**Author-approved direction:** Tarnback is an Earth-affinity-related beast species. This elemental direction is part of the approved species concept.
 
-This proposal does **not** assign the Tarnback:
-- a particular elemental affinity;
-- a universal elemental ability;
-- a special mana-sensing faculty;
-- a fixed cultivation path;
-- a rank or core stage.
+The affinity adds a magical layer to an animal whose anatomy and ecology already make sense independently. Its broad feet, low centre of gravity and cautious response to uncertain footing remain ordinary physical and behavioural traits; they are not proof of a magical ground-sensing faculty.
 
-The broad-footed anatomy and the proposed response to unstable ground are ordinary physical and behavioural traits. They are not evidence of Earth affinity, Water affinity or any other element.
+### 7.1 Individual aptitude variation
 
-If the species is approved, its affinity distribution and possible elemental expressions should be designed separately. Two individuals of the same species may still differ in temperament, experience, health and handling response.
+The author selected **individual variation**: Tarnbacks do not all need to express Earth affinity through identical abilities or at the same level of mastery.
 
-Do not turn the opening animal's ability to notice uncertain footing into a universal supernatural sense.
+The author also selected **behavioural observation** as the method for identifying an individual's aptitude. Handlers should look for recurring patterns and distinguish ordinary physical ability from evidence of elemental manifestation.
+
+Three working aptitude profiles have been proposed:
+- **Anchoring:** a tendency toward resisting displacement.
+- **Load-bearing:** a tendency toward distributing physical strain.
+- **Surefooted:** a tendency toward maintaining traction and balance while moving.
+
+These are aptitude concepts, not confirmed abilities or fixed subspecies. The names Ground Anchor, Earth Brace and Rooted Step have been suggested as possible ability names, but remain unapproved.
+
+The universal working model proposes internal and contact-based manifestation as plausible routes for Tarnback, with stability, traction and physical reinforcement as possible functional expressions. This remains a proposal, not a confirmed limitation or complete catalogue of Tarnback abilities.
+
+The exact distribution of Earth affinity within the species, the possibility of exceptions or secondary affinities, and the relationship between aptitude and cultivation remain open.
+
+### 7.2 Continuity boundary
+
+Do not turn the opening animal's ability to notice uncertain footing into a universal supernatural sense. Its behaviour at the disturbed route is explained through ordinary tactile contact and individual temperament. Earth affinity does not automatically grant underground perception, magical ground diagnosis or certainty about terrain safety.
+
+Two individuals of the same species may still differ in temperament, experience, health, aptitude and handling response.
 
 ## 8. How the opening individual fits the species
 
@@ -248,29 +260,39 @@ It can be injured, frightened, exhausted, poorly fed or badly handled. Its usefu
 
 ## 12. Decisions still open
 
-1. Is **Tarnback** an acceptable working name, or should the species have a different naming style?
+1. Is **Tarnback** the final in-world name, or should the species have a different naming style?
 2. Should its habitat remain damp foothill woodland and seasonal wetland margins, or should it belong to another region?
 3. Is short-distance hauling the right primary human use?
 4. Should the species be commonly domesticated, locally bred, or only occasionally kept?
 5. Should its loose-group social pattern be retained?
 6. Should the opening individual remain an ordinary working animal, or later return as a recurring character?
-7. What are its elemental-affinity patterns, if any, once the species concept is approved?
-8. What level of biological detail does the story actually need?
+7. What is the exact distribution of Earth affinity within the species, and are exceptions possible?
+8. Should the proposed Anchoring, Load-bearing and Surefooted aptitude profiles be retained, revised or replaced?
+9. What are the precise mechanics, costs and limits of Tarnback's eventual elemental abilities?
+10. What level of biological detail does the story actually need?
 
-**Editorial recommendation:** Approve or revise the ecological foundation before designing elemental expressions. The species should first make sense as a living animal. Its affinity can then add a layer to an already coherent creature rather than becoming the explanation for every part of its biology.
+The species concept and Earth-affinity direction are approved. Detailed elemental expressions should continue to be designed on top of a coherent living animal, not used to explain every part of its biology.
 
 ---
 
 ## 13. Approval boundary
 
-Everything in this document—including the working name, habitat, diet, social pattern, reproduction, uses and husbandry—is a proposal only.
+The author has approved the Tarnback species concept and its Earth-affinity-related direction. The author has also approved individual aptitude variation and behavioural observation as the direction for identifying aptitude.
 
-It does not establish:
-- a canon species or species-wide rule;
-- a specific affinity or elemental ability;
+The following remain proposals:
+- the final in-world species name;
+- detailed habitat, diet, social pattern, reproduction, uses and husbandry;
+- the three aptitude profiles and their labels;
+- the names and mechanics of Ground Anchor, Earth Brace and Rooted Step;
+- the proposed internal and contact-based manifestation emphasis;
+- exact affinity distribution, possible exceptions and secondary affinities;
+- numerical biology, mana costs, cultivation stages and ability mastery requirements.
+
+This approval does not establish:
+- a particular individual's aptitude or elemental ability;
 - a beast rank, cultivation stage or core;
 - a contract or bond;
 - the opening incident as a canon event;
 - the animal's age, sex, origin, owner or future role.
 
-If the author approves only parts of this proposal, retain only those parts and revise the rest. The Story Bible and established beast-taming rules remain authoritative.
+If the author approves only parts of a proposal, retain only those parts and revise the rest. The Story Bible and established beast-taming rules remain authoritative.
