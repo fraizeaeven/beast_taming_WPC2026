@@ -669,3 +669,419 @@ For each pairing, do not approve it merely because the dialogue is entertaining.
 
 **Editorial recommendation:** Keep these as three separate relationship engines first. Test each in a short scene sequence, then decide whether a shared clan problem naturally brings them together. The relationships will feel more convincing if their intersection is earned by the story's practical needs rather than arranged for the convenience of the cast.
 
+---
+
+## 17. Individual personality beneath the relationship — four character studies
+
+> **Status:** Character-depth proposals for author review. This section develops the existing provisional profiles; it does not approve their names, ages, genders, roles, histories or relationship events. It introduces no fixed past incident, family fact, institution, beast, element, rank or contract. The purpose is to make each person behave like a complete individual when nobody is watching—not merely perform their assigned relationship function.
+
+### 17.1 Mira — the dependable person who is afraid her dependability will not matter
+
+**Existing proposal retained:** Mira is a provisional female older sister, proposed age 19. She is observant, restrained, practical and protective of stability. She wants security and standing for herself and her family branch through useful competence. Her resentment is connected to the fear that the protagonist's ambition will expose others to risks they did not choose. She may also envy the attention his potential could attract. Her exact family position, shared parentage, vocation and history remain unresolved.
+
+#### Inner logic
+
+Mira's private rule is: **If I notice the danger early and prepare for it, fewer people will have to suffer later.**
+
+This rule makes her dependable. It also makes uncertainty difficult for her. When another person takes a risk, she does not see only their courage or ambition; she mentally follows the risk outward to the people who may have to absorb the consequences.
+
+She is not naturally opposed to change. She is opposed to being told that the cost of change will somehow work itself out.
+
+#### When nobody is watching
+
+- She may quietly check whether a promise has been fulfilled, whether a task was left unfinished or whether someone has enough of what they need.
+- She may keep track of small obligations because remembering them makes her feel less helpless.
+- After a tense exchange, she may reconstruct the practical argument in her mind, finding valid reasons for her position while avoiding the more painful emotional reason she reacted so strongly.
+- She may feel relief when a plan works and immediately move to the next task rather than allow herself to enjoy the success.
+- She may privately imagine a future in which her contribution is recognised without having to announce it. She is embarrassed by how much this matters to her.
+
+These are behavioural possibilities, not mandatory repeated gestures. Choose only details that fit the scene.
+
+#### When her pride is wounded
+
+Mira's pride is most vulnerable when someone treats her caution as timidity, her work as ordinary or her concern as interference.
+
+**Automatic reaction:** She becomes more precise. She points to what was overlooked, recalls a previous warning or asks who will take responsibility if the plan fails.
+
+**What she thinks:** "You only call it unnecessary because you are not the one who will have to repair it."
+
+**What she feels:** Anger mixed with humiliation, fear and envy. She may be ashamed that praise given to someone else hurts her.
+
+**Physical expression:** Her attention narrows onto the task or the person speaking. Her movements may become economical and controlled. If she speaks too sharply, she may notice it only after the words are out.
+
+**What she shows:** Practical objection.
+
+**What she conceals:** The wish to be valued without having to prove her usefulness every time.
+
+#### When her decision hurts someone
+
+Mira's danger is not cruelty for its own sake. It is using protection as justification for taking choice away from someone else.
+
+A possible test: she withholds support or information because she believes another person's plan is too risky. The decision prevents one danger but creates another: the person loses the chance to prepare, make an informed choice or trust her.
+
+Her first defence may be factual: the risk was real. That can be true and still fail to answer whether she had the right to decide for someone else.
+
+**Credible aftermath:**
+- She initially explains the danger rather than acknowledging the breach of trust.
+- She notices the practical harm caused by her choice.
+- She has to distinguish "I was right about the risk" from "I handled it rightly."
+- Repair requires giving the other person information or decision-making power next time, even when she remains afraid.
+
+#### When she discovers she is wrong
+
+Mira is unlikely to reverse herself because someone makes an emotional appeal. She changes when evidence shows that her protective assumption has misidentified who is at risk or what the cost actually is.
+
+Her first response may be to go quiet and review the facts. She may correct the practical decision before she can apologise emotionally. A believable apology from her is specific: she names what she withheld, misjudged or decided on another person's behalf.
+
+She should not become instantly warm after admitting fault. The admission itself may be difficult; changed behaviour is the proof.
+
+#### Ambition versus responsibility
+
+Mira wants security and standing, but she may confuse being needed with being valued. This creates a private contradiction: she wants people to become capable of protecting themselves, yet fears becoming unnecessary once they do.
+
+Her growth is not to stop caring about security. It is to let other people choose some risks for themselves, and to build security through shared capability rather than personal control.
+
+**What could surprise readers:** Mira may support a difficult change when she sees a credible plan and fair distribution of risk—even if the change benefits someone she resents. Conversely, she may refuse a seemingly safe arrangement if it quietly makes another vulnerable person dependent on her.
+
+#### Voice and scene signature
+
+- Prefers concrete questions over emotional declarations.
+- Often asks who is responsible, what happens next and who bears the cost.
+- When hurt, she may sound more formal or exact rather than openly angry.
+- Her rare praise is most meaningful when it identifies a specific action, not a person's potential.
+- Avoid making every line a warning or criticism. She can be dryly amused, affectionate, tired, curious or unexpectedly playful when the pressure eases.
+
+**Writing guardrail:** Do not make her the story's permanent voice of caution. Let her take a risk for a reason she believes in, misjudge a person, enjoy something without calculating its cost, and want recognition for herself.
+
+---
+
+### 17.2 Joren — the disciplined person who fears being ordinary and overlooked
+
+**Existing proposal retained:** Joren is a provisional male peer, proposed age 16. He values repeatable results, disciplined practice and demonstrated competence. He wants a reputation independent of family favour or another person's recommendation. His exact training context, background and skill remain unresolved.
+
+#### Inner logic
+
+Joren's private rule is: **If I can demonstrate the result consistently, nobody can dismiss the work I put into it.**
+
+Practice gives him something measurable in a world where recognition may be uneven. He prefers standards he can meet through effort to opportunities that depend on someone noticing his potential.
+
+His discipline is genuine, but it can also protect him from the vulnerability of trying something at which he may initially be bad.
+
+#### When nobody is watching
+
+- He may repeat a task after everyone else has left, not because he expects praise but because an inconsistent result bothers him.
+- He may mentally compare his current performance with his previous attempt.
+- He may remember who noticed his improvement and who did not, while insisting that recognition is irrelevant.
+- He may quietly help someone who admits a mistake, because honesty makes cooperation feel safer than bravado.
+- He may avoid experimenting when there is no clear way to measure whether he is improving.
+
+These are possible habits, not fixed routines. Avoid turning him into a training montage machine.
+
+#### When his pride is wounded
+
+Joren's pride is wounded when his effort is overlooked while someone else receives attention for promise, novelty or status—or when someone implies his success is merely ordinary.
+
+**Automatic reaction:** He asks for a demonstration, repeats the standard or returns to practice. He may become unusually quiet rather than argue.
+
+**What he thinks:** "If the result is real, it should be possible to show it. Why does that rule seem to change for other people?"
+
+**What he feels:** Envy, embarrassment, frustration and a genuine wish to be impressed by the other person. These feelings can coexist.
+
+**Physical expression:** He may tighten his attention on the task, repeat a movement or check a result. The important detail is not a signature gesture but his retreat into measurable work.
+
+**What he shows:** Skepticism or concentration.
+
+**What he conceals:** How badly he wants someone to recognise the effort behind his competence.
+
+#### When his decision hurts someone
+
+Joren's blind spot is that he may judge another person's ability using a standard that ignores unequal access, unfamiliar conditions or a different kind of skill.
+
+A possible test: he publicly questions someone's reliability based on a result that was not obtained under comparable conditions. His criticism may be factually grounded in the result but unfair in the conclusion.
+
+**Credible aftermath:**
+- He initially defends the standard he used.
+- He checks the conditions and discovers that his comparison was incomplete.
+- He has to correct the conclusion in front of the people who heard it.
+- The correction costs him some pride; he cannot quietly amend a private note and pretend nothing happened.
+
+He should not be made to apologise for asking for evidence. He should apologise for claiming the evidence proved more than it did.
+
+#### When he discovers he is wrong
+
+Joren changes his mind when a repeatable observation contradicts his explanation or when he realises his test excluded a relevant variable.
+
+He may initially repeat the test rather than accept the result. That is both his strength and his resistance. Once convinced, he can be direct: "I was wrong about what that result showed." He may struggle more with admitting that he dismissed a person before testing their idea.
+
+His repair behaviour is to update the method, share the corrected result and give proper credit. He should not need to become emotionally expressive to demonstrate sincerity.
+
+#### Ambition versus responsibility
+
+Joren wants earned recognition. Under pressure, he may protect the standard that validates his own effort even when the team needs an unfamiliar approach.
+
+His growth is to defend reliable standards without turning them into a gate that only rewards what he already knows how to measure. He can remain disciplined and competitive while becoming more intellectually generous.
+
+**What could surprise readers:** Joren may be the first to volunteer for repetitive, thankless work when a team needs consistency. He may also be the person who admits a rival's result is better, even when doing so costs him a chance at recognition.
+
+#### Voice and scene signature
+
+- Uses concise, task-focused questions.
+- Requests demonstrations, comparisons and specific observations.
+- Under embarrassment, he may say less and work more.
+- His praise should be concrete: "You repeated it under the same conditions," rather than broad admiration.
+- Let him joke, complain, become excited or show impatience. Do not make every exchange a test of competence.
+
+**Writing guardrail:** Joren is not a cold rationalist, a jealous antagonist or a permanent measuring stick for the protagonist. Give him interests, friendships and moments of unguarded enjoyment unrelated to competition.
+
+---
+
+### 17.3 Master Eryn — the careful expert who fears preventable harm more than being disliked
+
+**Existing proposal retained:** Master Eryn is a provisional female beast specialist, proposed age 34, with a pragmatic stewardship philosophy. She values observation, responsible handling and safety while recognising that people and beasts have needs and limits. Her employer, authority, specialisation and history remain unresolved.
+
+#### Inner logic
+
+Eryn's private rule is: **A mistake is sometimes unavoidable; pretending you understood the risk when you did not is not.**
+
+Her expertise is built around observation and limits. She does not need everyone to agree with her, but she needs them to understand the consequences of acting on an assumption.
+
+Her care for beasts does not mean she always chooses the gentlest action. She may make an unpopular decision to protect a handler, a group or the beast itself.
+
+#### When nobody is watching
+
+- She may revisit an observation after a difficult handling decision, checking whether she confused a familiar pattern with the present situation.
+- She may record uncertainty rather than turn an incomplete impression into a confident conclusion.
+- She may take a quiet moment after a risky incident before returning to other responsibilities.
+- She may remember the people who followed a safety instruction and the people who were placed at risk by an unclear one.
+- She may find it difficult to stop reviewing a case when the outcome was poor, even if the decision was reasonable with the information available.
+
+Do not assume she keeps a formal journal or has a particular workplace. These are possible private behaviours.
+
+#### When her pride is wounded
+
+Eryn's pride is wounded when someone treats her caution as ignorance, assumes her concern is sentimentality or ignores her expertise until a preventable problem occurs.
+
+**Automatic reaction:** She becomes more precise and may narrow the discussion to observable behaviour, immediate risk and the next safe action.
+
+**What she thinks:** "You do not have to agree with me. You do have to understand what you are choosing."
+
+**What she feels:** Frustration, fear, professional insult and sometimes guilt that she failed to make the danger clear.
+
+**Physical expression:** Her attention shifts to the beast and the people closest to it. Her voice may become quieter and more controlled. If she is angry, it may show in how little patience she has for speculative explanations.
+
+**What she shows:** Firm professional focus.
+
+**What she conceals:** The fear that someone will be harmed because she failed to communicate or intervene effectively.
+
+#### When her decision hurts someone
+
+Eryn's blind spot is that she may delay action while seeking a safer interpretation, or control a process so tightly that another person loses the chance to contribute useful information.
+
+A possible test: she stops a task because she believes the risk is not understood. The delay protects one party but creates a separate cost for someone relying on the task. Or she gives a safety instruction without explaining its rationale, and a less experienced handler applies it incorrectly in a different situation.
+
+**Credible aftermath:**
+- She must identify whether the harm came from a reasonable decision with an unfortunate outcome, an avoidable delay or unclear communication.
+- She should not accept blame for everything simply because she is the expert.
+- She should not hide behind expertise if her instruction was genuinely unclear.
+- Repair may mean revising a procedure, explaining the reasoning and listening to the people who carried it out.
+
+#### When she discovers she is wrong
+
+Eryn's credibility depends on her ability to revise a judgement. She may feel a sharp professional embarrassment when an observation contradicts her interpretation, especially if she had stopped others from acting.
+
+Her strongest response is not a dramatic confession. It is to state what she misread, what is now known, what remains uncertain and what should happen next.
+
+She may still be firm about safety after admitting an error. Being wrong about one cause does not mean every precaution was unnecessary.
+
+#### Ambition versus responsibility
+
+Eryn wants safer, more reliable handling practices. Her ambition may tempt her to make her own standards the centre of every decision, even when another practitioner has a legitimate alternative or the situation requires a faster response.
+
+Her growth is to make expertise transferable: explain uncertainty, teach others to observe, delegate when appropriate and accept that responsible decisions sometimes happen before certainty is available.
+
+**What could surprise readers:** Eryn may choose a less comfortable option because it is safer for the people involved, even when that decision makes her look unsympathetic. She may also ask a less experienced person to challenge her interpretation if they noticed something she did not.
+
+#### Voice and scene signature
+
+- Asks what was observed before asking what it means.
+- Distinguishes "I saw", "I suspect" and "I know".
+- Uses fewer words when immediate safety is at stake.
+- Explains more fully when there is time to teach or review.
+- Can show humour, impatience, warmth or fatigue; avoid making her speak only in clinical instructions.
+
+**Writing guardrail:** Eryn is not a saint, an infallible beast-whisperer or a universal moral judge. Her expertise is specific, her knowledge incomplete and her decisions capable of causing real costs.
+
+---
+
+### 17.4 Dalen — the reliable organiser who fears a promise becoming someone else's burden
+
+**Existing proposal retained:** Dalen is a provisional male clan organiser, proposed age 27. He values logistics, resource awareness, maintenance and systems that continue working. He wants a dependable resource process and visible lasting contribution. His formal role and authority remain unresolved.
+
+#### Inner logic
+
+Dalen's private rule is: **Never promise what someone else will be forced to deliver.**
+
+He has seen—or may reasonably expect—that a plan can look generous when announced and become punishing when workers must carry it out. He therefore asks about labour, supplies, maintenance, timing and responsibility before agreeing.
+
+His caution is not simply fear of change. It is fear of hidden obligations being passed downward to people who had no voice in the decision.
+
+#### When nobody is watching
+
+- He may mentally trace the dependencies of a task after a meeting: who needs to act first, what is missing and where a delay will spread.
+- He may revisit an allocation because one small omission could create a larger shortage later.
+- He may notice which workers are repeatedly asked to compensate for a weak process.
+- He may struggle to rest when a system only works because he personally remembers every unfinished detail.
+- He may quietly feel satisfaction when a process works without anyone needing to call him.
+
+That last point matters: Dalen wants systems to function independently, not to make himself indispensable forever.
+
+#### When his pride is wounded
+
+Dalen's pride is wounded when someone calls him unimaginative, accuses him of not caring or treats his practical work as less valuable than visible achievements.
+
+**Automatic reaction:** He lists the constraints again, asks for quantities or returns to the process. He may sound more detached as the criticism becomes more personal.
+
+**What he thinks:** "You want credit for the promise. I will be blamed when the people carrying it out cannot deliver."
+
+**What he feels:** Irritation, anxiety, resentment and a wish for recognition that he may not know how to ask for.
+
+**Physical expression:** He may pause to recalculate, organise papers or focus on a concrete task. Avoid repeating ledger-checking as a signature tic; the key is his retreat into operational detail.
+
+**What he shows:** Practical resistance.
+
+**What he conceals:** The fear that his work is invisible until something fails.
+
+#### When his decision hurts someone
+
+Dalen's blind spot is treating an efficient allocation as fair simply because the same rule was applied consistently.
+
+A possible test: he assigns work or reduces a resource based on a clean calculation, but the burden repeatedly falls on the same people. He may have followed the stated process and still produced an unfair result.
+
+**Credible aftermath:**
+- He initially checks whether the figures and procedure were followed.
+- He discovers the process omitted a real difference in capacity, risk or workload.
+- He has to acknowledge that correct arithmetic did not make the outcome fair.
+- Repair requires changing the process and accepting the cost of transition, not merely expressing regret.
+
+#### When he discovers he is wrong
+
+Dalen is persuaded by evidence that a system is failing in practice, not only by an argument that it is theoretically unfair. He may be slow to admit the system itself is the problem because he has invested effort in keeping it functional.
+
+His first response may be to patch the immediate failure. The deeper change comes when he accepts that repeated patches are evidence that the underlying design needs revision.
+
+A credible admission from him is specific: "The allocation balanced. The workload did not." He then has to help redistribute the work rather than leave the correction to someone else.
+
+#### Ambition versus responsibility
+
+Dalen wants to build a dependable system. His ambition may turn into attachment to the system he has built, even when it no longer serves the clan's needs.
+
+His growth is to distinguish stability from stagnation. Responsible organisation includes making room for improvement, acknowledging human limits and accepting that some short-term disruption is necessary to prevent long-term decline.
+
+**What could surprise readers:** Dalen may be the one who argues for an expensive change when the evidence shows that the cheaper process is repeatedly harming people or beasts. He may also refuse a prestigious expansion if it depends on hidden unpaid labour.
+
+#### Voice and scene signature
+
+- Asks about quantities, timing, responsibility, failure points and maintenance.
+- Often responds to a broad proposal with one practical question.
+- When emotionally cornered, becomes more procedural rather than more eloquent.
+- His praise may take the form of trusting someone with a responsibility or acknowledging that a plan accounted for a previously ignored cost.
+- Let him enjoy food, conversation, a successful repair or a quiet day. He should not sound like an administrator in every scene.
+
+**Writing guardrail:** Dalen is not a walking budget, a miser or the person who always says no. He should be capable of generosity, risk-taking and enthusiasm when the plan has a credible purpose.
+
+---
+
+## 18. Four pressure tests — the same five situations, different people
+
+Use these as behavioural comparisons. They are not shared canon events and should not be staged as one group exercise. The point is to ensure that each character responds according to their own psychology rather than a generic "supporting character" reaction.
+
+| Situation | Mira | Joren | Eryn | Dalen |
+|---|---|---|---|---|
+| **Nobody is watching** | Checks whether an obligation was fulfilled; may privately wish her contribution were noticed | Repeats a task or reviews a result; may remember who recognised his effort | Reviews what she observed and what she may have assumed | Traces unfinished dependencies; feels satisfaction when a process works without him |
+| **Pride is wounded** | Becomes precise and challenges who bears the risk | Demands a demonstration or retreats into practice | Narrows the issue to observation and safety | Repeats constraints and operational facts |
+| **Their decision hurts someone** | Defends the risk she was trying to prevent before seeing the loss of agency | Defends the standard before seeing that the comparison was unfair | Explains the safety concern before examining unclear communication or delay | Checks the figures before seeing that the burden was distributed unfairly |
+| **They discover they are wrong** | Reviews the risk and must acknowledge where protection became control | Repeats or revises the test and corrects the conclusion publicly | States what was misread and what remains uncertain | Patches the immediate failure, then must confront the flawed system |
+| **Ambition conflicts with responsibility** | Must let others choose some risks rather than control every outcome | Must test unfamiliar approaches even if they threaten his earned standing | Must delegate and act with incomplete information when delay is itself risky | Must change a stable process when stability preserves decline |
+
+### Emotional-response sequence for scene writing
+
+For any of the four, build the scene through this sequence rather than naming an emotion and moving on:
+
+1. **Trigger:** What exactly did the other person do or say?
+2. **Automatic interpretation:** What does this character assume it means, based on their established fear or belief?
+3. **Unconscious reaction:** What changes first in attention, posture, voice, movement or task behaviour?
+4. **Emotion beneath the first emotion:** Is anger covering shame, fear, envy, grief, helplessness or disappointment?
+5. **Conscious thought:** What explanation does the character give themselves?
+6. **Outward choice:** What do they say or do?
+7. **Immediate consequence:** How does the other person respond?
+8. **Private residue:** What thought or feeling remains after the scene, especially one the character does not want to admit?
+9. **Later behaviour:** What changes—or fails to change—the next time the pressure returns?
+
+Do not use every step as a paragraph in every scene. Some can be conveyed through a pause, a choice, a missed response or a later action.
+
+## 19. Short scene laboratories — reveal personality through action
+
+These are compact scene premises, not fixed plot events. They can be used later to test voice and behaviour.
+
+### 19.1 Mira — the task completed without her
+
+A task she normally checks has been completed successfully by someone else. Nobody asks her to review it. The result is sound.
+
+- **Surface response:** She points out one remaining detail that genuinely needs attention.
+- **Private reaction:** Relief that the task is done, followed by an uncomfortable sense of being unnecessary.
+- **Temptation:** Find a small flaw so her involvement still matters.
+- **Character test:** Does she allow the successful work to stand, or does she interfere to restore her own sense of control?
+- **Possible growth:** She offers one useful improvement, then lets the other person own the result.
+
+### 19.2 Joren — the result he cannot reproduce
+
+Joren performs a task successfully in front of others, then fails to repeat it when alone.
+
+- **Surface response:** He checks the conditions and tries again.
+- **Private reaction:** Embarrassment, fear that the first success was luck and frustration that others may have overestimated him.
+- **Temptation:** Hide the failed repetition and preserve the impression of competence.
+- **Character test:** Does he report the inconsistency and investigate it, or protect his reputation?
+- **Possible growth:** He records both outcomes and treats uncertainty as information rather than humiliation.
+
+### 19.3 Eryn — the warning nobody follows
+
+Eryn gives a cautious instruction. Someone chooses another course and the outcome is harmful, though not necessarily in the exact way she predicted.
+
+- **Surface response:** She attends to the immediate harm before addressing blame.
+- **Private reaction:** Fear and anger, mixed with the uncomfortable question of whether she explained the risk clearly enough.
+- **Temptation:** Say "I told you so" or use the outcome to demand unquestioned authority.
+- **Character test:** Does she separate the warning she gave from the evidence of what actually happened?
+- **Possible growth:** She reviews the decision with the people involved and improves how the risk is communicated without claiming she foresaw everything.
+
+### 19.4 Dalen — the system succeeds because someone quietly suffers
+
+A process meets its target because one worker repeatedly stays late, skips rest or absorbs extra work. The records show success.
+
+- **Surface response:** Dalen notices that the target was met.
+- **Private reaction:** Satisfaction at first, then unease when he realises the process depends on an invisible sacrifice.
+- **Temptation:** Treat the extra effort as an individual exception and keep the system unchanged.
+- **Character test:** Does he investigate the hidden labour and accept the cost of redesign?
+- **Possible growth:** He changes the measure of success to include whether the work can be sustained without that sacrifice.
+
+## 20. Distinctness audit — prevent four versions of the same personality
+
+| Character | Core fear | Defensive habit | What they notice first | What they struggle to admit | Their corrective lesson |
+|---|---|---|---|---|---|
+| Mira | Being replaceable or seeing her branch exposed to preventable risk | Protection through caution and control | Who is overlooked and who bears the cost | She wants recognition and sometimes envies attention given to others | Security must include other people's agency |
+| Joren | Being overlooked despite genuine effort | Retreat into measurable performance | Whether the result can be repeated | Recognition matters to him more than he admits | Evidence must include context and unfamiliar possibilities |
+| Eryn | Preventable harm caused by misunderstood risk | Control of process and delay until she understands | Behaviour, condition and immediate safety | Her expertise can be incomplete and her communication can fail | Responsible judgement sometimes requires action under uncertainty |
+| Dalen | A promise becoming an impossible burden for workers | Retreat into procedure, calculation and constraints | Dependencies, workload and failure points | He wants recognition and can become attached to his own systems | Stability is not enough if the system preserves decline |
+
+The fears above are working psychological hypotheses. They should be tested against actual scenes and revised if they produce repetitive or unconvincing behaviour.
+
+## 21. Author review — personality proposals
+
+| Character | Developed here | Still awaiting author decision |
+|---|---|---|
+| Mira | Dependability versus fear of being replaceable; wounded pride around dismissed caution; protection can become control | Name, gender, age, exact sibling position, shared parentage, vocation, history and approval of this inner logic |
+| Joren | Discipline as protection against being overlooked; pride in reproducibility; can hide behind standards | Name, gender, age, background, training context, skill and approval of this inner logic |
+| Master Eryn | Careful expertise; fear of preventable harm; can delay or over-control under uncertainty | Name/title, gender, age, employer, authority, specialisation, history and approval of this inner logic |
+| Dalen | Systems responsibility; fear of hidden burdens; can mistake efficiency for fairness | Name, gender, age, formal role, authority, skill and approval of this inner logic |
+
+**Editorial recommendation:** Before drafting full chapters, write one short private scene and one pressure scene for each character. The private scene reveals what they do when nobody needs anything from them; the pressure scene reveals what their strongest virtue becomes when overused. Keep the scenes separate at first so their voices and emotional habits do not blur together.
+
