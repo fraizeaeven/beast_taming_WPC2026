@@ -97,6 +97,22 @@ A beast's element should not dictate a single fixed power. Two beasts of the sam
 
 Beasts may have single or unusual multiple affinities, but their prevalence and inheritance rules are still open. Do not assume that beast affinity is identical in every respect to human affinity.
 
+### 6.1 Universal beast mechanism proposal
+
+The detailed working model is documented in [WORLD_BEAST_ELEMENTAL_AFFINITY_MECHANISM_PROPOSAL.md](WORLD_BEAST_ELEMENTAL_AFFINITY_MECHANISM_PROPOSAL.md).
+
+Its central design distinction is:
+
+- **Species nature:** anatomy, ecology and the elemental expressions the body can plausibly support.
+- **Individual aptitude:** which expressions come more naturally to a particular beast.
+- **Ability:** a recognisable effect the individual can produce.
+- **Mastery:** how reliably, efficiently and flexibly it uses that ability.
+- **Present condition:** what it can manage at a particular moment.
+
+The proposal treats mana as the shared underlying resource, with elemental resonance shaping its expression. It explores internal, contact-based and external manifestation routes, alongside mana expenditure, physical strain, control difficulty, environmental dependency and recovery.
+
+These mechanics remain a working proposal. They do not establish exact beast mana anatomy, core structure, numerical costs, cultivation thresholds, ability ranks or element-specific catalogues.
+
 ## 7. Human–beast affinity compatibility
 
 **Proposal:** Matching elemental affinities generally make mana synchronization easier, but do not guarantee a successful bond. Trust, temperament, species, cultivation level, technique, experience and circumstances also matter.
@@ -161,6 +177,13 @@ These are plot directions, not confirmed historical facts. Preserve the intended
 9. Keep perception, cultivation and mastery of another element as separate achievements.
 10. Do not assign any character an affinity until established in approved character records.
 11. New mechanics introduced during drafting must be flagged as proposed canon changes for author approval.
+12. Keep species nature, individual aptitude, ability, mastery and present condition separate when designing beasts.
+13. Do not infer elemental aptitude from anatomy or one successful physical performance; require repeated evidence of elemental expression.
+14. Distinguish mana depletion, physical exhaustion and control deterioration.
+15. Do not assume every beast can use internal, contact-based and external manifestation routes.
+16. Do not let cultivation level automatically grant every ability associated with an element.
+17. Reinforcement does not erase physical limits unless a specific approved ability establishes that effect.
+18. See [WORLD_BEAST_ELEMENTAL_AFFINITY_MECHANISM_PROPOSAL.md](WORLD_BEAST_ELEMENTAL_AFFINITY_MECHANISM_PROPOSAL.md) for the detailed working model and its open questions.
 
 ## 12. Open design questions
 
