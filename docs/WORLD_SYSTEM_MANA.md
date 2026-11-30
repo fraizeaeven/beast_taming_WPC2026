@@ -209,3 +209,9 @@ The author should decide these before the system is locked:
 ---
 
 **Canon status:** The shared existence of mana, natural human core development, the approximate 70-year benchmark, beast-tamer recitation scripts, beast cores, plant mana products, planetary mana veins and seven major elements come from the author's discussion. The detailed cosmology, terminology, material properties, cultivation stages, cycle and plot hooks above are structured proposals pending approval.
+
+---
+
+## 13. Beast cultivation, maturation and evolution
+
+For the beast-specific development framework built on this mana foundation, see [WORLD_BEAST_CULTIVATION_EVOLUTION_AND_GROWTH_ARCHITECTURE_PROPOSAL.md](WORLD_BEAST_CULTIVATION_EVOLUTION_AND_GROWTH_ARCHITECTURE_PROPOSAL.md). That proposal preserves the Core Seed, Core Formation and completed-layer terminology while separating core cultivation from physical maturation, ability mastery and evolution. It does not establish new core-layer counts, numerical thresholds or universal evolution requirements.
