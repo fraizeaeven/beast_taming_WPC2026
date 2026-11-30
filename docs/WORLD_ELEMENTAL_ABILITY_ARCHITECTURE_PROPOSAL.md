@@ -371,3 +371,9 @@ Do not silently promote a prototype, descriptive label or design recommendation 
 The encounter-level application of this architecture is developed in [WORLD_BEAST_COMBAT_AND_ABILITY_INTERACTION_PROPOSAL.md](WORLD_BEAST_COMBAT_AND_ABILITY_INTERACTION_PROPOSAL.md). It tests how established ability mechanisms interact through physical effects, environmental changes, tactical decisions and (only where separately specified) direct mana-level disruption.
 
 The combat proposal includes five stress tests: same-element opponents with different expressions, cross-element interaction without automatic counters, a weaker beast achieving an objective against a stronger opponent, an unfavourable environment, and cooperation between independent beasts. These are illustrative tests, not approved story events or combat canon.
+
+---
+
+## 16. Cultivation, evolution and ability development
+
+The broader beast-development framework is documented in [WORLD_BEAST_CULTIVATION_EVOLUTION_AND_GROWTH_ARCHITECTURE_PROPOSAL.md](WORLD_BEAST_CULTIVATION_EVOLUTION_AND_GROWTH_ARCHITECTURE_PROPOSAL.md). It distinguishes Mana Core cultivation, physical maturation, ability mastery and evolution. In particular, cultivation advancement must not automatically grant mastery, and an evolved anatomy or affinity expression requires a causal explanation before it changes an ability. Evolution-related mechanics remain provisional.
