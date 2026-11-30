@@ -339,3 +339,16 @@ The cast promotion decision has now been followed by a concrete opening-story pr
 **Current editorial recommendation:** Begin with one ordinary beast-related household responsibility and a small handling setback. The protagonist wants a meaningful chance to demonstrate competence; the proposed sibling wants the task completed without avoidable consequences for their branch. Keep Joren, Master Eryn and Dalen out of the opening unless the eventual plot establishes a separate, credible reason for their presence.
 
 This is a proposal, not an approved opening or canon event. The beast, task, sibling identity, household procedure and consequences remain subject to author review. Do not assign a chapter number or draft a finished scene until the author approves or revises the direction.
+
+
+---
+
+## 10. Opening beast behaviour — supporting-character introduction implications
+
+The opening's beast behaviour now has a dedicated working proposal: **[Opening Beast Behaviour Proposal](OPENING_BEAST_BEHAVIOUR_PROPOSAL.md)**.
+
+The proposed beast repeatedly hesitates at one point during a supervised transfer, apparently responding to a change in the footing. The protagonist notices the repeated behaviour but intervenes before understanding it. The sibling's independent objective remains to complete the task without avoidable consequences; the beast's refusal is not a device for making either sibling look wholly right.
+
+**Introduction gate:** Do not bring Master Eryn into the opening simply to explain the animal. She becomes relevant only if the aftermath genuinely requires specialist judgement and her role/authority are established. Do not bring Joren in merely to comment on the protagonist's reasoning; wait until a credible peer context exists. Dalen remains deferred unless the incident creates a sustained resource or labour decision.
+
+This is still an editorial proposal. The beast, task, route, underlying cause and all character identities remain unapproved.
