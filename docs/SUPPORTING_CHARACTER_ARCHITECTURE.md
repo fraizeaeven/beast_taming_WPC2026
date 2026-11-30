@@ -1058,3 +1058,18 @@ The supporting-character introduction plan has been tested against a proposed op
 **Editorial direction:** Let a problem already belonging to the protagonist's daily world create the first supporting-character encounter. The current proposal uses a small beast-handling setback and one sibling with an independent reason to protect the task and their family branch. Do not introduce all four proposed supporting characters as a group. Joren, Master Eryn and Dalen should enter only when their own practical objectives and responsibilities create a credible intersection.
 
 All scene events, beast behaviour, household procedures and character identities in the opening proposal remain unapproved. The Story Bible is unchanged; no chapter or canon event is created by this planning document.
+
+
+---
+
+## 17. Opening beast behaviour — preserving animal agency
+
+See **[Opening Beast Behaviour Proposal](OPENING_BEAST_BEHAVIOUR_PROPOSAL.md)** for the developed working behaviour behind the opening's small handling setback.
+
+The current proposal gives the beast a repeated, location-specific hesitation during a supervised transfer. It stops at the same patch, lowers its head and shifts its weight backwards. The protagonist notices the pattern but assumes too quickly that the animal needs a clearer cue; his premature attempt to redirect it causes the task to be paused.
+
+The preferred explanation is a subtle change in footing that the beast detects before the handlers. This remains provisional and must be checked against the eventual species, environment and established beast rules. The animal's behaviour is an independent response to its circumstances, not a psychological metaphor and not evidence of a universal sensory ability.
+
+**Continuity safeguard:** Keep observation, interpretation and diagnosis separate. A character may notice correctly and still draw the wrong conclusion. A specialist may offer a better interpretation but must still rely on evidence. Do not punish a beast for communicating caution or discomfort.
+
+No species, element, rank, contract, special ability, handling authority or canon event is established by this proposal.
