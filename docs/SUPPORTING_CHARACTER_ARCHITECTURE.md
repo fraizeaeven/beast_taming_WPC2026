@@ -1033,3 +1033,18 @@ If the answers are weak, develop the character's independent life before increas
 
 **Core principle:** The supporting cast should feel as though each person had a life before the protagonist entered the scene and will continue making choices after he leaves.
 
+
+
+---
+
+## 15. Promotion and first-appearance planning — editorial proposal
+
+The next stage evaluates which proposed supporting characters merit early narrative investment and when their first appearances can be earned by the plot.
+
+See **[Supporting Character Promotion and Introduction Plan](SUPPORTING_CHARACTER_PROMOTION_AND_INTRODUCTION_PLAN.md)** for:
+- A recommended narrative tier and priority for Mira, Joren, Master Eryn and Dalen.
+- An editorial evaluation of their four scene-level pressure tests.
+- A conditional introduction sequence based on family, peer, beast-care and clan-building needs.
+- First-appearance criteria, integration rules, scene-placement gates and continuity tracking.
+
+**Current recommendation:** Retain all four concepts provisionally, but do not promote them equally or introduce them as a group. Prioritise the family and peer relationships; introduce the beast specialist and clan organiser when the story establishes a concrete need for their expertise. All identities, scenes and sequence recommendations remain proposals awaiting author approval.
