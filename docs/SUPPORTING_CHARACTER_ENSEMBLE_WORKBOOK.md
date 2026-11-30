@@ -1396,3 +1396,14 @@ See **[Supporting Character Scene Lab](SUPPORTING_CHARACTER_SCENE_LAB.md)** for 
 The scene lab includes beat-by-beat pressure tests, automatic reactions, thought/emotion/physical response maps, dialogue pressure points, immediate costs, aftermath requirements, a comparative distinctness audit and author-review questions.
 
 **Continuity note:** None of the scene circumstances, decisions or outcomes is approved canon. Do not place these scenes in the manuscript until the relevant opportunity, task, beast, resource, authority, relationships and practical constraints are established. The scenes do not need to occur together or in the order listed.
+
+
+---
+
+## 30. Promotion and first-appearance planning
+
+The four scene tests have been evaluated for narrative readiness. The recommended cast investment, conditional first-appearance order and integration safeguards are documented in **[Supporting Character Promotion and Introduction Plan](SUPPORTING_CHARACTER_PROMOTION_AND_INTRODUCTION_PLAN.md)**.
+
+The current recommendation is to retain all four concepts provisionally without giving them equal page-time or introducing them as a group. Mira and Joren have the clearest early routes through family and peer interaction. Master Eryn and Dalen should enter when a concrete beast-care or clan-capacity problem gives them a credible reason to appear.
+
+This is an editorial proposal, not author approval. Do not assign chapter numbers, formal roles, institutions or unresolved identities from this recommendation.
