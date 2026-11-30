@@ -19412,3 +19412,554 @@ Until the author confirms the open decisions:
 ## 46.34. Recommended next development
 
 The next logical development is **Section 47 — The Protagonist's First-Arc Plot Blueprint, Opening Chapters, Inciting Incident and Early Progression Milestones**. It should convert the established home region, family psychology and cultivation starting framework into a chapter-by-chapter story plan with clear scene goals, conflict escalation, character choices and continuity checkpoints. Before drafting chapters, the author should decide the protagonist's name, the two maternal siblings' identities, the opening cultivation baseline and whether the first arc ends before or after a first beast bond.
+
+
+# Section 47 — The Protagonist's First-Arc Plot Blueprint, Opening Chapters, Inciting Incident and Early Progression Milestones
+
+**Development status:** Proposed first-arc blueprint for author review. This section turns the established local setting, family psychology and cultivation-start framework into a practical narrative plan. It provides a recommended structure, not fixed chapter canon. The protagonist's name, sibling identities, exact cultivation level, first beast species, first bond timing and final home-region names remain author decisions.
+
+## 47.1. Purpose and scope
+
+The first arc must introduce the protagonist's ordinary life, the unequal household structure, the local community, the cultivation system and the ethics of beast partnership without overwhelming readers with encyclopaedic exposition.
+
+Its job is not to explain the entire Seven Families or reveal the ancient Dark betrayal. Its job is to make readers care about one sixteen-year-old whose future is constrained by family position, limited opportunity and his own incomplete understanding of strength.
+
+The first arc should:
+- Establish a concrete personal goal.
+- Make the protagonist's social position visible through ordinary decisions and consequences.
+- Introduce his mother, father and two maternal siblings as distinct people.
+- Show how cultivation works through practice, assessment and limitation.
+- Give the protagonist a meaningful encounter with a beast as an individual.
+- Create a conflict that can be resolved locally while leaving larger tensions open.
+- End with an earned change in the protagonist's options, not an instant transformation into a dominant figure.
+
+## 47.2. Recommended first-arc premise
+
+**Working premise:** A sixteen-year-old son from a concubine's household seeks a fair opportunity to enter a supervised beast-taming training pathway. His request is complicated by unequal access, family expectations and a formal assessment that does not fully capture his practical strengths. A limited beast-care opportunity tests whether he values recognition more than responsibility.
+
+This premise is deliberately flexible. The goal can become an academy qualification, an estate training placement, a local certification, or permission to join a supervised field programme. The chosen institution should fit Section 44's geography and Section 34's education system.
+
+The central dramatic question is:
+
+**Can he earn a place through his own judgement and work without treating a beast, his family or himself as tools for proving his worth?**
+
+## 47.3. Recommended arc length and pacing
+
+A useful first-arc range is **16–20 chapters**, with approximately 18 chapters as the planning default. The range is not a publication requirement; chapter length and pacing depend on the eventual platform and prose style.
+
+Suggested phases:
+1. Chapters 1–3: establish ordinary life, household position and desire.
+2. Chapters 4–6: introduce the assessment and unequal access.
+3. Chapters 7–9: assessment, result and emotional consequences.
+4. Chapters 10–12: supervised beast-care opportunity and first mistake.
+5. Chapters 13–15: consequence, repair and family pressure.
+6. Chapters 16–18: consequential choice, earned progress and next-arc hook.
+
+Avoid giving every chapter a fight or a twist. Quiet chapters can carry tension through changed routines, denied access, a difficult conversation or a decision whose meaning becomes clear later.
+
+## 47.4. Opening image and first-chapter promise
+
+The opening should begin with a specific action that reveals the protagonist's character and the world at the same time.
+
+Possible opening images:
+- He is observing a familiar beast's feeding behaviour while other candidates practise a technique.
+- He records a small change in a beast's gait that a busy handler overlooks.
+- He is waiting for access to a training yard while a higher-status child is admitted first.
+- He repeats a basic cultivation routine in a quiet corner because the formal practice area is unavailable.
+- He helps his mother organise old beast-care notes before an assessment day.
+
+**Recommended direction:** Open with a practical beast-related task and let the household inequality interrupt it. This establishes that the protagonist cares about the work itself, while showing that access and status shape his opportunities.
+
+The first chapter should promise a story about observation, ambition, family pressure and beast partnership. Do not open with a full history lecture, a catalogue of all seven families or a sudden display of overwhelming power.
+
+## 47.5. Inciting incident
+
+The inciting incident should force the protagonist to act on a goal that already matters to him.
+
+Recommended option: a notice announces a limited assessment or supervised training placement. The protagonist is eligible in principle, but access requires a household recommendation, a resource contribution, a prior safety record or a guardian's approval. A decision made by a household official places his eligibility in doubt.
+
+This creates a practical problem:
+- He must find out what the actual requirements are.
+- He must demonstrate readiness rather than rely on family status.
+- He must decide whether to ask his mother, approach his father or seek a neutral professional.
+- His siblings have reasons to react differently.
+- The opportunity has a deadline, but not an arbitrary countdown that forces reckless behaviour.
+
+Alternative inciting incidents include a local beast-care emergency, an academy evaluator visiting the estate or a training candidate being withdrawn. Choose one main incident. Do not stack several unrelated emergencies into the opening.
+
+## 47.6. The protagonist's concrete first-arc goal
+
+The goal should be measurable and attainable within the arc.
+
+Recommended goal: **earn admission to a supervised introductory beast-taming placement or assessment programme**.
+
+Other viable goals:
+- Obtain permission to attend a recognised academy evaluation.
+- Qualify for a practical training rotation.
+- Earn a place as an assistant in a licensed beast-care facility.
+- Complete a safety and observation assessment that makes him eligible for the next stage.
+
+The goal is not yet "become the strongest tamer", "restore his mother's cultivation" or "avenge the Dark Family". Those are too broad or premature for the opening arc.
+
+## 47.7. Stakes at three levels
+
+Build stakes at more than one scale:
+
+**Personal stakes**
+- He may lose an opportunity that is difficult to obtain again.
+- A poor assessment may reinforce his belief that he is inherently inferior.
+- A careless choice may damage his confidence or safety.
+
+**Family stakes**
+- His mother may be blamed if he fails or challenges a household decision.
+- A sibling may see his opportunity as unequal treatment.
+- The father may interpret his actions as either initiative or reckless defiance.
+
+**Community stakes**
+- A beast-care task may affect a real animal and the people responsible for it.
+- A local institution's fairness or professional standards may be tested.
+- The protagonist's conduct may influence whether others trust him with future responsibilities.
+
+Do not inflate the stakes into a threat to the whole territory. Local consequences can be emotionally powerful.
+
+## 47.8. Opening chapter outline — recommended 18-chapter structure
+
+This is a flexible planning skeleton. Chapter titles are working labels and may change.
+
+| Chapter | Working focus | Main scene function | End beat |
+|---|---|---|---|
+| 1 | The Quiet Observation | Show the protagonist's practical attention to a beast and his unequal access to training | A notice or conversation reveals an upcoming opportunity |
+| 2 | A Place in the Household | Introduce mother, siblings and everyday household hierarchy | The protagonist learns the requirements are not automatically available to him |
+| 3 | The Patriarch's Standard | Show the father's public decision-making and indirect protectiveness | Permission or resources remain conditional |
+| 4 | The Rules of Entry | Explain the programme or assessment through an instructor or official | A missing requirement threatens eligibility |
+| 5 | What the Mother Remembers | The mother teaches a practical principle from her former career | The protagonist realises observation alone is not enough |
+| 6 | The Other Candidates | Introduce peers, a rival or a contrasting candidate without making everyone cruel | A public comparison unsettles him |
+| 7 | The First Examination | Begin a fair, limited assessment of health, awareness and basic practice | The result is incomplete or less favourable than hoped |
+| 8 | An Unfinished Report | Explain the assessment's limits and the protagonist's response | Someone interprets the result as a final judgement |
+| 9 | The Price of Another Chance | He seeks a legitimate alternative route or supplementary task | A supervised beast-care opportunity becomes available |
+| 10 | The Individual in the Pen | Introduce the specific beast as an individual with needs and behaviour | The beast does not respond as expected |
+| 11 | A Mistake of Pride | The protagonist acts too quickly or misreads a signal | A preventable problem occurs |
+| 12 | The Handler's Intervention | A qualified professional protects the beast and explains the error | The protagonist must accept responsibility |
+| 13 | Work Without Applause | He performs routine care and observation without public recognition | A small improvement becomes visible |
+| 14 | The Household Divides | Family members react according to their own fears and ambitions | The sibling conflict becomes consequential |
+| 15 | The Choice to Step Back | A tempting opportunity conflicts with safety, consent or readiness | The protagonist chooses or refuses a risky shortcut |
+| 16 | Evidence, Not Praise | A professional evaluates his changed behaviour and practical skill | He earns a limited qualification or next-stage recommendation |
+| 17 | A Place, Not a Promise | The family responds to the result; no one is instantly transformed | He receives a real but bounded next opportunity |
+| 18 | Beyond the Familiar Gate | Close the local emotional arc and open the next stage | A new route, mentor, institution or mystery enters view |
+
+The sequence is a suggested structure, not a rigid requirement. If the first bond is delayed, Chapter 18 should lead to a future encounter rather than force one.
+
+## 47.9. Chapter 1 — The Quiet Observation
+
+**Purpose:** Establish the protagonist's attention, routine and immediate limitation.
+
+Possible beats:
+- He observes a beast during an ordinary care or training task.
+- He notices a behavioural detail and records it.
+- Another person dismisses the observation or has no time to investigate.
+- He demonstrates a small practical action rather than a spectacular technique.
+- A household rule or status difference interrupts his work.
+
+The chapter should let readers infer that he has knowledge but limited authority. End with a concrete opportunity or deadline, not a vague prophecy.
+
+## 47.10. Chapter 2 — A Place in the Household
+
+**Purpose:** Introduce the maternal household as a real family system.
+
+Possible beats:
+- A meal, lesson or household routine reveals each person's priorities.
+- The mother asks what he observed rather than praising him automatically.
+- One sibling supports, challenges or avoids the topic for a personal reason.
+- The resentful sibling's attitude appears through a small action, not a villainous declaration.
+- The protagonist learns that access to the opportunity requires something the household may not easily provide.
+
+Keep sibling identities and exact birth order unresolved until the author chooses them. Use temporary planning labels only in notes, not necessarily in finished prose.
+
+## 47.11. Chapter 3 — The Patriarch's Standard
+
+**Purpose:** Introduce the father without resolving his contradiction.
+
+Possible beats:
+- The patriarch reviews a request or household allocation.
+- He applies a formal standard that may appear impersonal.
+- A quiet order reveals that he has considered a safety risk.
+- The protagonist experiences the decision's visible effect rather than knowing the father's private reasoning.
+- The chapter ends with a condition, refusal or limited approval.
+
+Do not let the father explain all his feelings. His actions should be interpretable in more than one way at this stage.
+
+## 47.12. Chapters 4–6 — Requirements, Preparation and Comparison
+
+These chapters establish the practical route into training:
+- Clarify age eligibility, guardian permission and safety rules.
+- Introduce one competent instructor or evaluator.
+- Show the protagonist's actual preparation and what he lacks.
+- Let the mother contribute relevant experience without acting as an all-knowing expert.
+- Introduce one peer or candidate whose advantages and weaknesses differ from his.
+- Make prejudice visible through a concrete decision or remark.
+
+The rival should have a life and goal beyond humiliating the protagonist. A fair competitor can create stronger tension than a caricatured bully.
+
+## 47.13. Chapters 7–8 — The First Assessment
+
+The assessment should test more than raw mana output.
+
+Possible components:
+- Basic health and recovery screening.
+- Mana Awareness or early gathering practice, depending on the chosen starting point.
+- Safe execution of a simple cultivation routine.
+- Response to unfamiliar instructions.
+- Basic understanding of beast behaviour and safety.
+- A short written or oral explanation of a practical scenario.
+
+The report should distinguish observed performance from uncertain potential. A modest or incomplete result can be disappointing without being fraudulent.
+
+The protagonist's emotional response is important. He may focus on the least favourable line, overlook useful feedback or suspect bias before he has enough evidence. Let the story test his interpretation.
+
+## 47.14. Chapter 9 — A Second Route
+
+The supplementary opportunity should be legitimate and bounded.
+
+A licensed handler, academy or estate programme may offer a supervised task that demonstrates practical readiness. The protagonist must understand that this is not a loophole that guarantees admission. It is another form of evidence.
+
+The task could involve:
+- Observing a recovering beast.
+- Recording feeding and behaviour.
+- Preparing a safe enclosure under supervision.
+- Assisting with routine care.
+- Comparing individual behaviour among familiar family-bred beasts.
+
+The task should be appropriate for a sixteen-year-old and must not require unsupervised exposure to a dangerous animal.
+
+## 47.15. Chapters 10–12 — The First Beast-Care Test
+
+Introduce the beast through its needs, environment and individual behaviour rather than a dramatic species reveal.
+
+Establish:
+- Why the beast is under care or observation.
+- Who is legally and professionally responsible for it.
+- What the protagonist is permitted to do.
+- What behaviour indicates stress, discomfort or refusal.
+- What safety procedures are required.
+
+The protagonist's mistake should be understandable. He might mistake stillness for calm, interpret a familiar response as trust, approach too quickly or prioritise demonstrating competence over following a handler's instruction.
+
+A qualified handler intervenes. The beast is protected. The protagonist is held accountable without being publicly humiliated for spectacle. The incident should have consequences proportionate to the mistake.
+
+## 47.16. Chapters 13–15 — Repetition, Pressure and Choice
+
+These chapters turn the incident into development.
+
+- The protagonist returns to routine care and repeats the correct process.
+- Progress is slow and not always visible.
+- The mother recognises the difference between his earlier assumption and his new observation.
+- The father receives a report or makes a decision based on conduct.
+- The resentful sibling's grievance becomes clearer through a choice with consequences.
+- The other sibling responds according to an independent goal.
+- A shortcut appears: a prestigious candidate, an unsupervised encounter or a chance to impress an influential person.
+
+The protagonist must decide whether the shortcut is worth the risk. The choice should reveal whether he has learned that a beast's welfare is not secondary to his desire for recognition.
+
+## 47.17. Chapters 16–18 — Earned Progress and the Next Door
+
+The resolution should be limited but meaningful.
+
+Possible outcomes:
+- He passes a practical safety and observation component.
+- He receives a conditional place in a supervised programme.
+- An evaluator recommends further training without promising a bond.
+- A beast becomes more comfortable with his presence but has not chosen a partnership.
+- A new training route opens, but requires time, resources and continued assessment.
+
+The family should not suddenly become harmonious. The father may acknowledge one specific decision; the mother may allow a little more independence; the resentful sibling may remain guarded; the other sibling may make an independent choice. These are possible outcomes, not mandatory beats.
+
+End with a forward-facing hook that grows naturally from the local story: a new instructor, an academy notice, a field assignment, a regional event or a previously unknown requirement.
+
+## 47.18. The central antagonist pressure
+
+The first arc does not require a single evil antagonist. Its main opposition can be a system of pressures:
+- Unequal access to opportunity.
+- Household hierarchy and concubine prejudice.
+- Limited resources and formal eligibility.
+- The protagonist's own need for recognition.
+- A sibling's resentment.
+- The real safety requirements of beast handling.
+
+If a human antagonist is needed, give that person a specific interest: preserving a training allocation, protecting a reputation, advancing a favoured candidate or avoiding institutional liability. Avoid making them malicious in every interaction.
+
+## 47.19. Supporting cast for the opening arc
+
+Limit the major new cast to a manageable number.
+
+Recommended functions:
+- **One instructor:** competent, firm and focused on safe practice.
+- **One evaluator:** independent enough to distinguish evidence from household pressure.
+- **One beast handler or physician:** responsible for the animal's care and clear about boundaries.
+- **One peer candidate:** a contrast to the protagonist, not merely a bully.
+- **One household official:** controls a practical resource or permission and reveals how the hierarchy works.
+- **One local contact:** connects the estate to Hollowbridge Village or the wider region.
+
+Names and detailed biographies should be created only when the author decides which roles are necessary. Do not populate the opening with dozens of named officials.
+
+## 47.20. Worldbuilding reveal schedule
+
+Introduce world rules when the protagonist needs them.
+
+| Story element | First useful reveal | Avoid |
+|---|---|---|
+| Mana Awareness and cultivation script | Early practice scene | A lecture on all nine realms |
+| Aptitude dimensions | Assessment | One absolute talent score |
+| Beast Rank and species | Beast-care task or report | Treating rank as age or rarity |
+| Beast welfare and consent | First handling mistake | Treating a beast as a prize |
+| Family hierarchy | Resource or permission decision | A long genealogy |
+| Neutral institutions | Assessment or care placement | A catalogue of every guild |
+| Seven Families | One relevant visitor, trade item or reference | Introducing all seven at once |
+| Dark historical betrayal | A restrained local rumour, if useful | Revealing the full conspiracy |
+| Mana veins and crystals | A practical local context | Explaining the entire global economy |
+
+This schedule should be adapted to the final chapter order. Every explanation should answer a question raised by the scene.
+
+## 47.21. Emotional progression by phase
+
+Track the protagonist's internal movement:
+
+- **Opening:** He believes that recognition will prove his worth.
+- **Obstacle:** He interprets unequal access as evidence that effort may never matter.
+- **Assessment:** He is forced to confront the limits of his current ability.
+- **First mistake:** He realises that wanting to be trusted is not the same as being ready.
+- **Routine work:** He discovers that competence often grows without an audience.
+- **Choice:** He must decide whether to protect a beast's welfare even if it costs him recognition.
+- **Resolution:** He begins to value earned trust and specific progress over public approval.
+
+Do not make him abandon ambition. He can still want recognition while learning not to let it govern every decision.
+
+## 47.22. Family progression across the first arc
+
+**Mother:** Moves from cautious instruction toward allowing a bounded independent choice. Her own goals remain active.
+
+**Father:** Moves, at most, from indirect observation to one specific act of accountability or clearer communication. Do not resolve his entire emotional history.
+
+**Resentful sibling:** Moves from hidden comparison to a consequential action or partial admission. Trust remains damaged until behaviour changes.
+
+**Other sibling:** Makes one independent decision that demonstrates a goal or boundary. They are not required to mediate the family.
+
+**Protagonist:** Learns that family approval, professional qualification and beast partnership are separate forms of recognition.
+
+These are recommended trajectories. The author may choose a darker or slower progression, provided continuity and motivation remain coherent.
+
+## 47.23. Progression milestone ledger
+
+Track the protagonist's development through observable evidence.
+
+| Milestone | Evidence | What it does not prove |
+|---|---|---|
+| Consistent basic practice | Repeated safe cultivation routine | High core capacity |
+| Accurate observation | Correctly records a beast's behaviour | Universal beast empathy |
+| Assessment completion | Demonstrates tested skills | Guaranteed future success |
+| Safe handling conduct | Follows limits and instructions | Readiness for every species |
+| Error recognition | Identifies and corrects a mistake | Perfect judgement |
+| Practical recommendation | Qualified evaluator supports next training | Automatic academy admission |
+| Increased trust | Beast or handler accepts a limited task | Consent to bond |
+| Conditional placement | Receives supervised next-stage access | High rank or immediate combat ability |
+
+A milestone should change what the protagonist is allowed to do, what he understands or how others reasonably assess him.
+
+## 47.24. The first arc's climax
+
+The climax should combine an external decision with an internal test.
+
+Recommended climax: during a supervised practical task, the protagonist notices that the beast is showing signs that make the planned demonstration unsafe. Continuing might improve his chance of admission or public recognition. Stopping may be interpreted as failure. He chooses to halt the task, communicates the evidence and accepts the consequences.
+
+This climax:
+- Tests his observational strength.
+- Shows whether he has learned from his earlier mistake.
+- Protects the beast's welfare.
+- Gives the evaluator evidence of judgement.
+- Creates a disagreement with a family member or peer.
+- Makes the protagonist's progress visible without requiring a combat victory.
+
+The beast should not reward him instantly with a bond. Its response may be calm, neutral or simply less fearful. The human characters must not interpret this as ownership or guaranteed compatibility.
+
+## 47.25. Resolution and first-arc reward
+
+The reward should be proportional to the work completed.
+
+Possible rewards:
+- A conditional training placement.
+- Permission to attend a recognised academy assessment.
+- Access to a supervised care rotation.
+- A qualified mentor's recommendation.
+- A formal record of practical competence.
+- A modest resource allocation with clear conditions.
+
+The protagonist may also gain something less visible: the ability to describe his own limits honestly, to ask for help or to accept that a beast's refusal is not a judgement of his worth.
+
+Do not grant an advanced beast, high military rank, estate authority, immediate family reconciliation or a complete revelation of his hidden heritage as the first-arc reward.
+
+## 47.26. Next-arc hooks
+
+Choose one main hook and perhaps one secondary thread:
+- A formal invitation to a local or neutral academy.
+- A supervised trip to a nearby habitat or branch facility.
+- A new instructor who recognises a specific skill but sets demanding conditions.
+- A family decision that changes the protagonist's access to training.
+- A beast-care case that introduces a wider ecological or trade issue.
+- A sibling's unresolved action creates a future family confrontation.
+- A record or testimony connected to the mother's former career becomes relevant.
+- A regional event exposes the protagonist to candidates from other households.
+
+Do not introduce the ancient Dark secret as the only meaningful hook. The protagonist's local life should remain compelling even before global history enters the foreground.
+
+## 47.27. Chapter ending and hook design
+
+Use varied chapter endings:
+- A new requirement is revealed.
+- A character makes a consequential choice.
+- A result contradicts an assumption.
+- A routine changes.
+- A small detail becomes suspicious.
+- A promise is made or refused.
+- The protagonist realises he has misunderstood a situation.
+- A practical task begins with uncertain consequences.
+
+Avoid ending every chapter with an attack, a mysterious voice, a sudden power awakening or an announcement of a stronger enemy. Emotional and procedural consequences can sustain serial momentum.
+
+## 47.28. Narrative point of view and information control
+
+If the novel uses close third-person or first-person narration, keep information aligned with what the protagonist can observe or reasonably infer.
+
+- He cannot know the father's private protective motive unless he receives evidence.
+- He cannot know the sibling's full resentment before it is expressed or discovered.
+- He cannot diagnose the mother's cultivation damage.
+- He cannot identify a beast's internal thoughts with certainty.
+- He cannot infer the full truth of the ancient betrayal from a local rumour.
+- He may form hypotheses, but the narration should distinguish them from facts.
+
+If the author chooses an omniscient narrator, control revelations deliberately and do not erase the dramatic value of the protagonist's uncertainty.
+
+## 47.29. Tone and balance
+
+The first arc should balance:
+- Family tension without constant cruelty.
+- Cultivation detail without repetitive status reporting.
+- Beast interaction without treating every encounter as a battle.
+- Local worldbuilding without exposition dumps.
+- Humour or ordinary warmth without dissolving the central conflict.
+- Hope without pretending that prejudice disappears after one achievement.
+
+Allow readers to see why the protagonist wants strength and why strength alone cannot solve the emotional problems around him.
+
+## 47.30. Failure conditions for the first arc
+
+Rework the outline if:
+- The protagonist receives an exceptional beast before the reader understands his ordinary abilities.
+- The assessment is rigged solely to make every institution look corrupt.
+- The father resolves the conflict through hidden power without the protagonist making meaningful choices.
+- The mother only provides exposition or emotional comfort.
+- The siblings have no independent goals.
+- The resentful sibling becomes a villain without a believable grievance.
+- The beast behaves like a reward rather than an individual.
+- The protagonist's first mistake has no consequence.
+- Every setback is caused by the same bully.
+- The arc ends with a power jump that ignores Sections 22–30.
+- The ancient betrayal overwhelms the local family story before the protagonist has a personal foundation.
+
+## 47.31. Continuity and drafting checklist
+
+Before drafting each chapter, record:
+- The protagonist's immediate objective.
+- The obstacle and who or what creates it.
+- What the protagonist knows at the beginning.
+- What new information he gains.
+- Which established character relationship changes.
+- Which cultivation or beast-taming rule appears.
+- What the beast's needs and choices are, if present.
+- What resource, permission or risk is involved.
+- What action causes the chapter's outcome.
+- What changes by the end.
+- Which unresolved question carries forward.
+
+After drafting, check:
+- No character acts on knowledge they do not possess.
+- No cultivation advancement occurs without preparation and cost.
+- No beast is bonded by capture or proximity alone.
+- No family relationship resets without an event.
+- No local travel or institutional process ignores the geography and rules.
+- No provisional name or proposal is accidentally presented as confirmed canon.
+
+## 47.32. Integration with existing worldbuilding
+
+This arc should draw from, but not repeat, the wider reference sections:
+- Section 22: universal cultivation realms and mana-core progression.
+- Section 23: beast cultivation and evolution.
+- Section 24: Beast Rank and classification.
+- Section 25: species taxonomy and family lineages.
+- Section 26: abilities, skills and techniques.
+- Section 27: bonding, compatibility and partnership progression.
+- Section 28: aptitude and human potential.
+- Section 29: cultivation methods and training.
+- Section 30: breakthroughs, bottlenecks and core damage.
+- Section 33: beast markets, contracts and legal rights.
+- Section 34: academies, education and certification.
+- Section 35: society, careers and status.
+- Section 36: law, governance and rights.
+- Section 38: medicine, injury and rehabilitation.
+- Section 39: transport, communications and public services.
+- Section 42: geography and political map.
+- Section 43: history, myths and children's aspirations.
+- Section 44: local home region and first-arc geography.
+- Section 45: family relationships and psychology.
+- Section 46: cultivation starting point and first beast opportunity.
+
+Use the relevant rule at the moment it affects a decision. Do not restate whole systems in the narrative.
+
+## 47.33. Open author decisions
+
+1. What is the protagonist's final name and preferred form of address?
+2. What are the names, ages, genders and exact birth order of the two maternal siblings?
+3. Which sibling carries the secret resentment?
+4. What is the protagonist's chosen concrete first-arc goal?
+5. Does the arc focus on an academy assessment, estate placement, local certification or supervised care programme?
+6. Does he begin at Mana Awareness or early Mana Gathering?
+7. What has his prior training routine actually been?
+8. Which aptitude dimension is most promising, if any?
+9. Who conducts the assessment, and what credentials do they hold?
+10. What makes the assessment incomplete or difficult to interpret?
+11. Which first-beast opportunity model is selected?
+12. What species and individual beast are involved, if already decided?
+13. Does the first arc end before a bond, during an attempt or after an early bond?
+14. What is the specific mistake in the first beast-care test?
+15. What is the climax decision that tests his values?
+16. What practical reward does he earn?
+17. Which family relationship changes most, and which remains strained?
+18. Who is the first genuine ally outside the maternal household?
+19. Which supporting cast roles are necessary, and which can be combined?
+20. What is the main next-arc hook?
+21. What point of view and tense will the novel use?
+22. What is the target chapter length and platform pacing?
+23. How much local history or Dark-family foreshadowing should appear?
+24. Which proposed local names from Section 44 are retained?
+
+## 47.34. Canon protection and integration rules
+
+Until the author confirms the open decisions:
+- Treat the 18-chapter outline and all chapter labels as planning proposals.
+- Preserve the protagonist's age and family position.
+- Preserve the mother's and father's established character foundations.
+- Preserve the existence of two other maternal siblings and the secret resentment of one.
+- Do not invent sibling names, genders, ages or birth order.
+- Do not assign an exact cultivation realm, aptitude score or first beast without approval.
+- Do not make the assessment a prophecy or a single absolute measure of talent.
+- Do not guarantee a bond through rescue, compatibility testing or repeated contact.
+- Keep beasts as individual beings with welfare, needs and agency.
+- Keep the first-arc conflict local and character-driven.
+- Keep the father's protection distinct from public justice or emotional repair.
+- Do not resolve sibling resentment instantly.
+- Do not reveal the full Dark cross-element secret or the full betrayal history merely to create an opening hook.
+- Respect the separate human and beast cultivation systems and the limits of healing and recovery.
+- Treat Blackstone Vale, Hollowbridge Village and other Section 44 proposals as provisional until confirmed.
+- Record every new canon decision in the appropriate worldbuilding section before relying on it in later chapters.
+
+## 47.35. Recommended next development
+
+The next useful step is **Section 48 — The Protagonist's First-Arc Supporting Cast, Local Rivals, Mentors, Allies and Institutional Relationships**. This should create only the recurring characters needed by the chosen first-arc structure, with independent goals, credible expertise, social positions and relationship trajectories. Before fixing the cast, the author should choose the protagonist's name, the two maternal siblings' identities, the opening cultivation baseline, the assessment route and whether the first arc includes a beast bond.
