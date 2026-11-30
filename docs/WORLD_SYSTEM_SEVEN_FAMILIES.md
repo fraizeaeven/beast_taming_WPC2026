@@ -14218,3 +14218,505 @@ Until the open decisions are resolved:
 - Use law, welfare, civilian consequences and post-battle recovery as part of warfare rather than optional decoration.
 
 **Recommended next development:** Section 38 — Beast Taming Medicine, Injuries, Healing, Rehabilitation and Long-Term Care. This would establish how tamers and beasts recover from ordinary injuries, technique strain, core damage, battlefield trauma and age-related decline, while integrating the existing medical, legal and professional systems.
+
+
+## 38. Beast Taming Medicine, Injuries, Healing, Rehabilitation and Long-Term Care
+
+**Status:** Proposed shared medical and rehabilitation framework. It is a development proposal, not silently established canon. It integrates the cultivation, beast biology, ability, bonding, resource, professional, legal, civilian and warfare systems. Human and beast medicine share ethical principles but must not be treated as identical disciplines.
+
+### 38.1. Purpose and Core Medical Principles
+
+This section establishes how people and beasts are assessed, treated, rehabilitated and supported across ordinary life, professional work, cultivation and warfare. Its purpose is not to make healing effortless. It is to make injury, recovery and long-term care consistent, understandable and narratively meaningful.
+
+The shared principles are:
+
+1. **Preserve life and function where possible.** Immediate stabilisation takes priority over advancement, performance or property concerns.
+2. **Treat the individual, not merely the rank.** Species, age, body structure, core condition, prior injuries, temperament and personal history affect treatment.
+3. **Separate healing from cultivation.** Medical recovery does not automatically advance a Core Realm, Beast Rank, technique mastery or partnership stage.
+4. **Respect agency and consent.** A bonded beast is a patient with its own interests, not an extension of the tamer.
+5. **Do not promise perfect restoration.** Some injuries heal fully, some leave limitations and some permanently change a person's or beast's life.
+6. **Recovery takes time and resources.** Skilled practitioners, safe facilities, medicine, rest, food and follow-up care matter.
+7. **Prevent avoidable harm.** Training and military urgency do not justify reckless technique use or the concealment of injury.
+8. **Record uncertainty honestly.** A diagnosis may be provisional; prognosis can change as symptoms emerge or treatment progresses.
+
+### 38.2. Medical Disciplines and Their Boundaries
+
+The setting uses several connected but distinct disciplines:
+
+- **General medicine:** assessment and treatment of common illness, wounds, infection, nutrition and physical health.
+- **Tamer medicine:** human physiology under mana exposure, cultivation strain, technique injury and core-related conditions.
+- **Beast medicine:** species-specific anatomy, behaviour, nutrition, disease, injury, reproduction and environmental needs.
+- **Core medicine:** diagnosis and management of human or beast mana-core instability, damage and recovery.
+- **Partnership care:** the health and function of a tamer–beast relationship, including communication, stress and coordinated recovery. It does not replace either patient's medical care.
+- **Rehabilitation medicine:** restoration of function, adaptation to lasting impairment and safe return to daily life or work.
+- **Field and emergency medicine:** triage and stabilisation where full facilities are unavailable.
+- **Preventive and public health:** sanitation, vaccination or equivalent preventive measures where established, disease surveillance, safe water, nutrition and community education.
+
+A practitioner may specialise in more than one field, but credentials must reflect actual training. A powerful cultivator is not automatically a physician, and a high Beast Rank does not confer medical knowledge.
+
+### 38.3. Human and Beast Medicine: Shared Ethics, Different Biology
+
+Humans and beasts both have bodies, health needs, mana systems and individual responses to treatment. However, beast species may differ greatly in anatomy, metabolism, senses, circulation, core location, habitat and recovery patterns.
+
+A human treatment cannot be assumed safe for a beast. Nor can a treatment designed for one beast species be transferred to another without evidence. Practitioners must identify the patient as accurately as possible before using species-specific procedures.
+
+Where a beast's species is unknown, treatment should begin with low-risk stabilisation and careful observation. Uncertainty is not permission to experiment recklessly.
+
+### 38.4. Patient Status and Consent
+
+Medical care should recognise the patient's status without reducing the patient to that status.
+
+For humans, consent is ordinarily provided by the patient. Emergency intervention may proceed when the patient cannot communicate and delay presents a serious threat, subject to later review and applicable law.
+
+For beasts:
+- A bonded beast should be approached and treated as an individual patient.
+- A tamer may communicate relevant history and assist with safe handling, but does not automatically override the beast's interests.
+- Unbonded, wild, rescued, institutional and service beasts also deserve appropriate care.
+- A guardian or custodian may make necessary decisions for a beast unable to communicate, but should follow the beast's welfare and known preferences.
+- Emergency treatment may be provided to prevent serious harm when consent cannot reasonably be obtained.
+- Restraint should be proportionate, time-limited and chosen to minimise fear and injury.
+
+A beast's resistance to painful treatment does not prove that it is disobedient or malicious. Practitioners should distinguish fear, pain, confusion, defensive behaviour and genuine danger.
+
+### 38.5. Triage and Medical Priority
+
+Triage sorts patients by urgency and likely benefit from immediate intervention, not by wealth, family rank, Beast Rank, military title or market value.
+
+A proposed common priority structure is:
+
+1. **Immediate:** life-threatening bleeding, respiratory failure, severe shock, uncontrolled core crisis or rapidly worsening condition.
+2. **Urgent:** serious injury or illness that may become life-threatening without prompt care.
+3. **Prompt:** significant but currently stable conditions requiring timely treatment.
+4. **Routine:** non-emergency illness, chronic management, follow-up and planned procedures.
+5. **Rehabilitation and review:** patients whose immediate crisis has passed but require continued monitoring or functional recovery.
+
+Triage categories are operational tools, not judgements about whose life is worth more. In mass-casualty situations, staff should document decisions and reassess patients as conditions and resources change.
+
+### 38.6. Emergency Stabilisation
+
+Emergency care aims to prevent deterioration until definitive treatment is available.
+
+Common priorities include:
+- Securing a safe environment for patient and care team.
+- Assessing consciousness, breathing, circulation and severe bleeding.
+- Controlling bleeding and protecting damaged tissue.
+- Preventing shock, dehydration, overheating or dangerous cooling.
+- Immobilising suspected fractures or unstable structures where appropriate.
+- Reducing immediate mana exposure or technique activity when it worsens the condition.
+- Monitoring the core without forcing cultivation or resonance.
+- Arranging safe transport to a facility capable of definitive treatment.
+
+Emergency stabilisation is not a complete cure. A patient who appears improved may still have internal injury, core instability or delayed complications.
+
+### 38.7. Common Physical Injuries
+
+The shared injury catalogue includes:
+
+- Cuts, punctures, lacerations and severe bleeding.
+- Bruising, crushing and internal injury.
+- Fractures, dislocations and joint damage.
+- Burns, frost injury and elemental exposure.
+- Muscle, tendon and ligament strain.
+- Eye, ear and sensory-organ injury.
+- Respiratory injury from smoke, dust, water or harmful vapour.
+- Poisoning, venom exposure and contaminated wounds.
+- Dehydration, heat stress, cold stress and exhaustion.
+- Infection and delayed wound complications.
+
+These are broad categories. Their diagnosis and treatment vary by species and individual. A beast with a shell, scales, feathers, fur, external plates or unusual internal anatomy may require a different examination and procedure from a human patient.
+
+### 38.8. Elemental and Mana-Related Injuries
+
+Elemental injuries are not interchangeable with ordinary wounds. They may involve heat, cold, electrical disruption, pressure, vibration, light exposure, mana contamination or damage caused by unusual environmental conditions.
+
+A practitioner should identify the mechanism rather than relying only on the apparent element. For example, a Lightning technique may cause burns, muscle disruption, sensory impairment or equipment-related secondary injury. A Water technique may cause drowning, pressure injury, contamination or dangerous cooling. A Light-associated technique is not automatically harmless, and a Dark-associated technique is not automatically incurable.
+
+Mana-related assessment should consider:
+- Exposure source and duration.
+- Whether the effect is ongoing or has ended.
+- Whether the patient's core was directly affected.
+- Whether the injury is physical, mana-related or both.
+- Whether a technique left residual environmental effects.
+- Whether treatment itself risks aggravating the condition.
+
+No elemental family has an exclusive monopoly on healing all injuries caused by its own element.
+
+### 38.9. Human Mana-Core Conditions
+
+Human core conditions are assessed separately from ordinary physical injuries. Proposed categories include:
+
+- **Core fatigue:** temporary reduction in stable output after sustained use.
+- **Core strain:** excessive loading with pain, instability or impaired control.
+- **Core turbulence:** irregular mana circulation or output.
+- **Core disruption:** interruption of normal core function after an external or internal event.
+- **Core injury:** structural or functional damage requiring medical management.
+- **Core scarring:** lasting impairment or altered function after severe damage.
+- **Core collapse:** an emergency condition in which the core can no longer maintain safe operation.
+- **Core degradation:** progressive loss of function associated with illness, repeated damage, ageing or other causes.
+
+These labels are proposed clinical categories, not new cultivation realms. A diagnosis must be based on assessment, not guessed from a patient's realm or social status.
+
+### 38.10. Beast Core Conditions
+
+Beasts also have mana cores, but their core anatomy and relationship to physiology vary by species. A practitioner must not assume that every beast's core occupies the same location or behaves identically.
+
+Possible clinical categories include fatigue, strain, turbulence, disruption, injury, scarring, collapse and degradation. Their signs may be species-specific: altered movement, changes in sensory response, unusual resting patterns, loss of technique stability, abnormal mana discharge or behavioural changes.
+
+A beast may hide pain or distress. Handlers and physicians should use observation, species knowledge and appropriate examination rather than relying on the absence of vocalisation or obvious resistance.
+
+A beast's Core Realm and Beast Rank remain separate classification dimensions. Neither substitutes for an individual clinical assessment.
+
+### 38.11. Technique Strain and Overuse
+
+Repeated technique use may create physical, cognitive or mana-related strain. Symptoms can include tremors, loss of precision, abnormal breathing, delayed reaction, pain, disorientation, core turbulence or technique failure.
+
+Risk depends on:
+- Technique intensity and duration.
+- Frequency and recovery intervals.
+- Patient conditioning and current health.
+- Technique complexity and control requirements.
+- Environmental conditions.
+- Whether the technique is natural, learned, mana-based or partnership-based.
+- Previous injuries and individual susceptibility.
+
+A technique's maximum demonstrated output is not a safe training target. Training records should include symptoms, recovery time and any medical restrictions. A patient should not be encouraged to conceal early warning signs to preserve status or qualify for an examination.
+
+### 38.12. Partnership-Related Medical Conditions
+
+A tamer and beast may experience related stress without sharing one body or one core. Partnership strain can arise from prolonged synchronised activity, conflicting signals, fear, injury, grief, overdependence or repeated use of demanding cooperative techniques.
+
+Assessment should consider each partner separately:
+- The tamer's physical and core condition.
+- The beast's physical and core condition.
+- Communication and trust.
+- Whether one partner is masking distress to protect the other.
+- Whether the partnership technique is appropriate for their current condition.
+- Whether temporary separation, reduced activity or supervised joint rehabilitation would help.
+
+There is no assumption that a bonded pair experiences identical symptoms or heals at the same rate. A partnership cannot medically transfer injury away from one member or automatically repair the other.
+
+### 38.13. Psychological Trauma and Behavioural Recovery
+
+War, capture, abuse, accidents, failed techniques, loss of a partner and prolonged illness can produce psychological distress in humans and behavioural or stress-related changes in beasts.
+
+Human care may include counselling, peer support, sleep support, gradual exposure to difficult environments, trauma-informed treatment and long-term follow-up. Beast care may include predictable routines, safe environments, gradual reconditioning, positive handling, species-appropriate enrichment and careful rebuilding of trust.
+
+A beast that becomes fearful, withdrawn, defensive or reluctant to perform after trauma should not automatically be labelled defective or disobedient. Behavioural change may indicate pain, illness or distress and should prompt assessment.
+
+Recovery is not measured only by a return to combat. A patient may recover successfully by returning to family life, civilian work, safe travel or a peaceful environment.
+
+### 38.14. Diagnosis and Medical Records
+
+A useful medical record includes:
+- Patient identity and known species or lineage.
+- Relevant age, maturity and prior health history.
+- Current symptoms and their onset.
+- Examination findings and diagnostic confidence.
+- Known injury mechanism or exposure.
+- Human or beast Core Realm where reliably assessed.
+- Current medication, treatment and restrictions.
+- Response to treatment and adverse effects.
+- Rehabilitation plan and follow-up date.
+- Consent, guardian or emergency decision record where relevant.
+
+Records should distinguish observed facts, patient reports, professional interpretation and unresolved questions. Medical privacy rules in Section 36 apply. Military, family or market authorities should not receive unrestricted access merely because a patient belongs to their organisation.
+
+### 38.15. Treatment Methods and Medical Limits
+
+Treatment may include wound care, surgery, splinting, physical rehabilitation, medicines, nutrition, environmental management, mana stabilisation and supervised recovery techniques.
+
+Any mana-assisted treatment must specify:
+- The intended physiological or mana effect.
+- The conditions in which it is safe.
+- The patient's suitability.
+- The practitioner qualifications required.
+- The risks and possible adverse effects.
+- The limits of evidence and expected outcome.
+
+Healing techniques do not automatically replace surgery, sanitation, medicine, rest or skilled nursing. A technique that accelerates tissue repair may still leave weakness, scarring, loss of function or complications if used without appropriate care.
+
+### 38.16. Healing, Regeneration and Restoration Limits
+
+Healing is not resurrection. It does not guarantee restoration of every lost function, erase trauma or reverse all consequences of injury.
+
+The following limits apply across the proposed framework:
+- A dead person or beast cannot simply be returned to life by ordinary healing.
+- Severe structural damage may remain permanent.
+- Regeneration, where a species naturally possesses it, has biological costs and limits.
+- Replacing damaged tissue does not necessarily restore sensation, coordination or technique control.
+- Healing may require long periods of rehabilitation.
+- Core scarring or severe core damage may remain even after physical wounds close.
+- Restoring one function may not restore the patient's previous capacity in every other area.
+- Age-related decline is not automatically reversed.
+- Healing cannot guarantee a return to the same military role or cultivation path.
+
+The Light family's medical and restoration traditions may be particularly advanced, but they remain subject to these shared limits. No family has an effortless cure for every injury.
+
+### 38.17. Medicines, Materials and Therapeutic Resources
+
+Medical resources may include ordinary medicines, bandages, antiseptics, surgical tools, splints, specialist equipment, mana-sensitive instruments, medicinal plants, prepared compounds and species-specific treatments.
+
+Resources should be classified by:
+- Intended use.
+- Evidence and known effectiveness.
+- Patient species or suitability.
+- Safe dosage or application range.
+- Contraindications and interactions.
+- Storage and shelf life.
+- Provenance and quality.
+- Practitioner supervision requirements.
+
+Mana crystals may power diagnostic instruments, controlled equipment or specialised treatment systems where established. They do not automatically heal a core, replace lost blood, close every wound or guarantee a breakthrough. Direct crystal use in patients remains subject to the unresolved rules in Section 31 and must not be assumed safe.
+
+### 38.18. Rehabilitation and Functional Recovery
+
+Rehabilitation begins when the patient is medically stable enough for an appropriate programme. Its goal is safe function, not merely the disappearance of visible symptoms.
+
+A plan may include:
+1. **Protection:** prevent further injury and allow initial healing.
+2. **Basic function:** restore safe movement, feeding, sleep, balance or ordinary activity.
+3. **Controlled conditioning:** rebuild strength, endurance, coordination and tolerance.
+4. **Task-specific practice:** prepare for work, travel, cultivation or other chosen activities.
+5. **Return assessment:** evaluate whether the patient can safely resume the intended role.
+6. **Long-term review:** monitor recurrence, adaptation and delayed complications.
+
+Progress should be individualised. A patient may plateau, require a changed goal or discover that a different role provides a better quality of life.
+
+### 38.19. Core Rehabilitation and Cultivation Restrictions
+
+Core rehabilitation is not ordinary cultivation training. It aims to restore stable function and prevent further damage.
+
+During rehabilitation:
+- High-intensity techniques may be restricted.
+- Breakthrough attempts should be postponed when instability creates unacceptable risk.
+- Cultivation load should increase only under qualified supervision.
+- Symptoms must be monitored during and after sessions.
+- The patient's previous realm does not justify skipping recovery stages.
+- A stable core does not automatically mean full technique capacity has returned.
+
+A patient may resume cultivation without returning to their former output. Some may need a permanent adaptation of method, path, workload or professional role.
+
+### 38.20. Long-Term Disability and Adaptation
+
+Permanent impairment does not mean a person's or beast's life has no value. The setting should support adaptive equipment, accessible buildings, modified training, alternative work, assistance and social participation.
+
+Examples include:
+- A tamer with reduced mana capacity becoming an instructor, appraiser or strategist.
+- A former combat beast becoming a sanctuary companion, breeder under welfare safeguards, search specialist or retired partner.
+- A flying beast with lasting wing damage receiving an adapted ground role if suitable and desired.
+- A cultivator with core scarring developing a lower-intensity method and a different professional path.
+- A beast with sensory loss learning safe alternative cues and routines.
+
+Adaptation must be based on the individual's needs and preferences, not institutional convenience.
+
+### 38.21. Chronic Illness, Ageing and End-of-Life Care
+
+Chronic conditions may require continuing medicine, diet changes, periodic assessment, activity limits and supportive care. Ageing differs across human populations and beast species; no single lifespan or decline pattern should be imposed on all.
+
+End-of-life care should prioritise comfort, dignity and the patient's interests. For beasts, handlers and guardians should consider known preferences, pain, mobility, appetite, social bonds and quality of life. A bonded tamer's grief is important, but should not override a suffering beast's welfare.
+
+Death is not a failure of medicine. Nor should a character be pressured into an impossible cure simply because the patient is important to the plot.
+
+### 38.22. Preventive Medicine and Public Health
+
+Prevention reduces avoidable injury and illness across homes, academies, markets, military camps, farms, transport routes and cities.
+
+Shared priorities include:
+- Clean water and sanitation.
+- Safe food and species-appropriate nutrition.
+- Routine health checks.
+- Parasite and infectious disease management.
+- Safe housing and habitat conditions.
+- Responsible breeding and quarantine.
+- Safe handling and transport.
+- Cultivation and technique safety education.
+- Environmental monitoring around mana veins and industrial sites.
+- Early reporting of unusual disease clusters.
+
+Preventive systems must avoid treating unfamiliar wild beasts as diseased by default. Quarantine should be evidence-based, proportionate and humane.
+
+### 38.23. Infectious Disease, Zoonotic Risk and Mana-Linked Illness
+
+Some illnesses may spread within a species, between related species or across species boundaries. The existence and mechanisms of cross-species disease must be established deliberately rather than assumed.
+
+A proposed outbreak response includes detection, case recording, risk assessment, proportionate isolation, protective equipment, safe treatment, contact tracing where justified and transparent public communication.
+
+Mana-linked illness may be associated with contaminated environments, unusual mana exposure, damaged veins, unsafe equipment or unknown biological mechanisms. Such conditions require investigation; they should not become a catch-all explanation for every unexplained symptom.
+
+No family should be able to declare an entire species dangerous without reliable evidence and review.
+
+### 38.24. Beast Hospitals, Sanctuaries and Medical Facilities
+
+Facilities should be designed around patient needs and professional capability. A large flying beast, a burrowing species, an aquatic beast and a small domestic companion cannot necessarily share the same wards or equipment.
+
+Possible facility types include:
+- Community clinics for routine care and first aid.
+- Specialist beast hospitals for complex species-specific treatment.
+- Core medicine centres for advanced mana assessment.
+- Rehabilitation grounds with safe exercise and habitat space.
+- Emergency field hospitals near frontier and military zones.
+- Sanctuaries for rescued, retired, displaced or non-releasable beasts.
+- Research and teaching hospitals with independent ethical oversight.
+
+Facilities must have safe handling areas, isolation capacity, appropriate habitat conditions, emergency plans and access to qualified staff. A sanctuary is not simply a storage site for unwanted or retired beasts.
+
+### 38.25. Medical Professionals, Training and Certification
+
+The medical workforce may include physicians, surgeons, nurses, field medics, beast physicians, veterinary handlers, core specialists, rehabilitation practitioners, counsellors, pharmacists, laboratory researchers and public-health officers.
+
+Training pathways should combine:
+- Foundational anatomy and physiology.
+- Species identification and comparative biology.
+- Clinical observation and diagnostic reasoning.
+- Safe handling and consent.
+- Treatment practice under supervision.
+- Mana and core safety where relevant.
+- Emergency response and referral.
+- Professional ethics, recordkeeping and patient privacy.
+- Continuing education and competency review.
+
+Credentials should state the practitioner’s scope. A human physician is not automatically qualified to treat every beast; a beast physician is not automatically qualified to perform advanced human core procedures.
+
+### 38.26. The Seven Families' Medical Traditions
+
+The families may develop distinctive strengths without owning exclusive healing powers.
+
+| Family | Proposed medical emphasis | Limitation and institutional tension |
+|---|---|---|
+| Eternal Abyss / Dark | Core assessment, controlled recovery, defensive medicine, rehabilitation after unusual mana exposure | Restricted knowledge, resource constraints and distrust of outside practitioners |
+| Mountain Throne / Earth | Trauma care, bone and structural rehabilitation, mining and pressure-related injuries | Distance between remote settlements and specialist facilities |
+| Heavenly Sky / Wind | Emergency transport, field triage, altitude and flight-related care, mobile clinics | Weather, remote access and fragile supply routes |
+| Thunder Sovereign / Lightning | Diagnostic instruments, precision monitoring, nerve and mana-signal research | Overreliance on instruments and the temptation to experiment before evidence is adequate |
+| Sacred Dawn / Light | Hospitals, restoration, public health, sanctuary care and medical education | Institutional secrecy, unequal access and the risk of presenting healing as moral authority |
+| Crimson Flame / Fire | Burn treatment, industrial trauma, heat exposure, surgery and emergency response | High industrial injury burden and pressure to return workers to production too early |
+| Azure Tide / Water | Infection control, hydration, aquatic medicine, coastal hospitals and long-term care networks | Dispersed settlements, waterborne risks and unequal access across remote islands or waterways |
+
+These are institutional tendencies, not biological monopolies. Practitioners and patients may cross family borders, and local capacity will vary between branches.
+
+### 38.27. Medical Care in Military Campaigns
+
+Military medicine links directly to Section 37 but retains professional independence from commanders who may face pressure to return injured personnel to service.
+
+Campaign medical systems should provide:
+- Field triage and stabilisation.
+- Evacuation routes for human and beast patients.
+- Species-appropriate transport.
+- Protected treatment and recovery areas.
+- Medical supply chains and safe storage.
+- Injury and exposure records.
+- Rehabilitation after deployment.
+- Independent return-to-duty assessments.
+- Support for separated partners and bereaved personnel.
+
+A commander may request an assessment but should not dictate a medical conclusion. A patient who is not fit for combat may still contribute in a different role if they choose and the role is safe.
+
+### 38.28. Medical Ethics, Research and Experimental Treatment
+
+Research is necessary to improve medicine, especially where species biology and mana-related conditions are poorly understood. It must not turn vulnerable patients into involuntary experimental subjects.
+
+Proposed safeguards include:
+- Informed consent where possible.
+- Independent review for high-risk research.
+- Separate clinical treatment from experimental procedures.
+- Clear disclosure of uncertainty and foreseeable risk.
+- Special protections for children, incapacitated patients and beasts unable to communicate.
+- Records of adverse events and failed interventions.
+- Humane limits on animal and beast research.
+- The right to withdraw from non-emergency research.
+- Publication or independent review of serious safety findings.
+
+Military necessity, family prestige, commercial value or a rare lineage does not justify unlimited experimentation.
+
+### 38.29. Medical Markets, Access and Inequality
+
+Medical access may vary according to wealth, geography, family affiliation, professional status and the availability of specialists. These inequalities can create powerful social and political conflicts.
+
+Possible systems include public clinics, family-funded hospitals, guild mutual-aid funds, private specialists, military hospitals, travelling physicians and neutral relief organisations.
+
+A patient's ability to pay should not determine emergency triage. Medical debt, counterfeit medicine, unlicensed procedures, monopolies on rare treatments and denial of care to political rivals are potential legal and story issues.
+
+Medical resources and mana crystals should be traceable where misuse or contamination could harm patients. Independent appraisers and inspectors can help prevent fraudulent claims about cures.
+
+### 38.30. Death, Missing Patients and Partnership Bereavement
+
+When a tamer or beast dies, the surviving partner may experience grief, disorientation, changed routines and difficulty adapting to life without the partnership. The response should not be treated as a simple cultivation setback.
+
+Support may include counselling, community care, memorial practices, gradual adjustment of responsibilities and time away from demanding duties. A surviving tamer is not required to seek another beast. A surviving beast is not automatically available for sale, reassignment or another bond.
+
+If a patient is missing or presumed dead, records should distinguish confirmed death from uncertainty. A separated beast should receive care while its identity and bond status are investigated.
+
+### 38.31. Integration with Existing World Systems
+
+This section must remain consistent with:
+- **Section 21:** seven-family integration and distinct institutions.
+- **Section 22:** human and beast cores remain separate; cultivation realms are not medical diagnoses.
+- **Section 23:** species biology and beast development determine species-specific care.
+- **Section 24:** Beast Rank and threat rating do not determine medical priority or patient worth.
+- **Section 25:** taxonomy and lineage inform diagnosis but do not replace individual examination.
+- **Section 26:** technique costs, conditions and failure modes inform injury assessment.
+- **Section 27:** partnership agency, compatibility, separate cores and no automatic replacement.
+- **Section 28:** human aptitude is multidimensional and does not determine medical entitlement.
+- **Section 29:** cultivation methods must be adapted during illness and recovery.
+- **Section 30:** core damage and breakthrough failure require careful rehabilitation.
+- **Section 31:** crystals and mana veins are resources, not universal cures.
+- **Section 32:** professional credentials and scope of practice matter.
+- **Section 33:** custody and market rights do not erase a beast's medical needs or agency.
+- **Section 34:** academies must teach safety, referral and injury reporting.
+- **Section 35:** civilian careers and daily life include long-term care and disability.
+- **Section 36:** consent, privacy, professional liability and legal protections apply.
+- **Section 37:** warfare must include triage, evacuation, recovery and post-conflict care.
+
+### 38.32. Story and Character Applications
+
+Medical systems can create conflict without relying on miraculous cures or arbitrary suffering:
+- A promising tamer must accept a lower-intensity path after core scarring.
+- A rare beast lineage survives only because a remote clinic protects its habitat and treats disease.
+- A military commander pressures a physician to certify an injured partner for deployment.
+- A Light hospital offers treatment in Dark territory, but patients fear political surveillance.
+- A beast refuses a technique that previously caused severe pain, forcing its tamer to reconsider their training.
+- A market sells a supposed core-restoration medicine with hidden risks.
+- A Wind rescue team must evacuate an aquatic beast through a route designed for flying patients.
+- An Earth mining town discovers that contaminated water is causing illness in both workers and local beasts.
+- A Lightning research instrument detects unusual core turbulence, but the diagnosis remains uncertain.
+- A retired combat beast struggles to adapt to civilian life and needs a new purpose chosen around its welfare.
+
+Medical scenes should show uncertainty, skilled work, communication, time and consequences. They should not function as an automatic reset button after every battle.
+
+### 38.33. Open Decisions for Future Development
+
+1. What are the formal names and training levels for medical credentials?
+2. Which medical institutions are recognised across all seven families?
+3. What are the common clinical signs of human core fatigue, strain, injury and collapse?
+4. How do beast core structures differ between major species and lineages?
+5. Which conditions can be fully treated, partially treated or only managed?
+6. What are the limits and costs of Light family's restoration techniques?
+7. Which medicinal plants and compounds are established in each territory?
+8. Are there known infectious diseases shared between humans and particular beast species?
+9. What are the recognised procedures for treating unknown or newly discovered species?
+10. How are medical disputes and malpractice investigated across borders?
+11. What is the typical availability of public clinics in rural and frontier settlements?
+12. How do long-lived or short-lived beast species experience ageing and chronic illness?
+13. What legal process governs end-of-life decisions for a bonded beast?
+14. What are the standards for military medical independence and return-to-duty certification?
+15. Which neutral medical organisations have authority to inspect facilities or investigate outbreaks?
+16. What treatments, if any, can repair core scarring, and what permanent limits remain?
+17. How are rare medicines distributed during epidemics or resource shortages?
+18. What safeguards govern experimental mana medicine and species-specific research?
+
+### 38.34. Canon Protection and Development Rules
+
+Until these decisions are resolved:
+- Treat this section as a proposed shared framework.
+- Do not make healing equivalent to resurrection, immortality or guaranteed restoration.
+- Do not let healing automatically grant cultivation advancement, Beast Rank or technique mastery.
+- Do not assume human and beast anatomy or treatment are interchangeable.
+- Do not merge the tamer's core with the beast's core.
+- Do not treat partnership as a mechanism that transfers or erases injury.
+- Do not assume Light can cure every condition or that any element has an exclusive healing monopoly.
+- Do not let military urgency override patient welfare or independent medical judgement.
+- Do not equate disability, retirement or chronic illness with loss of worth.
+- Do not turn every unexplained condition into a mana disease.
+- Preserve consent, privacy, professional standards, evidence and the right to long-term care.
+- Keep unresolved medicine, disease, lifespan and core-repair mechanics open for deliberate author decisions.
+
+**Recommended next development:** Section 39 — Beast Taming Transportation, Communication, Infrastructure and Public Services. This would establish how people, beasts, goods and information move through the world, and how roads, waterways, aerial routes, mana infrastructure and public facilities support a civilisation where beasts are part of everyday life.
