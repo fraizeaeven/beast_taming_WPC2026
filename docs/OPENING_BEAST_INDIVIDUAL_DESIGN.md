@@ -8,7 +8,7 @@
 
 ## 1. Editorial direction
 
-Design the opening animal as a recognisable individual before deciding its species, element, rank, contract status or long-term role.
+Design the opening animal as a recognisable individual before deciding its final species name, individual aptitude, abilities, rank, contract status or long-term role.
 
 The recommended concept is a **broad-footed, low-centred working beast** whose cautious, deliberate temperament makes the repeated hesitation at one patch of ground physically credible. It is not a rare legendary creature, a disguised powerhouse or a secret test for the protagonist.
 
@@ -39,7 +39,7 @@ The feet are the one deliberately distinctive anatomical feature. They give the 
 
 ### Visual restraint
 
-Do not add glowing eyes, elemental markings, unusual horns, armour plates, magical vapour or a dramatic aura merely to make it look fantastical. Its silhouette, weight and foot structure should make it memorable. Any elemental expression can be designed later if the author chooses its affinity.
+Do not add glowing eyes, elemental markings, unusual horns, armour plates, magical vapour or a dramatic aura merely to make it look fantastical. Its silhouette, weight and foot structure should make it memorable. Tarnback's Earth-affinity direction is approved at species level, but this individual has no confirmed ability or visual elemental effect.
 
 ## 3. Temperament — this individual, not its whole species
 
@@ -171,7 +171,7 @@ See **[Universal Beast Elemental-Affinity Mechanism](WORLD_BEAST_ELEMENTAL_AFFIN
 
 The broad-footed anatomy and temperament remain an individual design proposal. The species concept and Earth-affinity direction are approved, but detailed species biology and this individual's magical capabilities should not be silently promoted from proposal to canon.
 
-## 11. Author approval checklist
+## 12. Author approval checklist
 
 1. Does the author like the broad-footed, low-centred physical design?
 2. Is deliberate caution a compelling temperament for the opening animal?
