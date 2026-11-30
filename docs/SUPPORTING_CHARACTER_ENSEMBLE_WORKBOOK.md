@@ -1085,3 +1085,296 @@ The fears above are working psychological hypotheses. They should be tested agai
 
 **Editorial recommendation:** Before drafting full chapters, write one short private scene and one pressure scene for each character. The private scene reveals what they do when nobody needs anything from them; the pressure scene reveals what their strongest virtue becomes when overused. Keep the scenes separate at first so their voices and emotional habits do not blur together.
 
+---
+
+## 22. Private truths, secrets and withheld information
+
+> **Status:** Optional character and plot proposals. None of the secrets below is established backstory or canon. A "secret" does not have to be a shocking revelation, a crime or a hidden identity. It can be a truth a character avoids saying because it threatens their self-image, position, relationship or sense of safety. Keep the secret only if the eventual reveal changes how the reader understands a choice.
+
+### 22.1 Mira — she does not only fear his failure; she fears what his success might make her
+
+**Recommended private truth:** Mira is frightened that the protagonist may become the person the family branch looks to, while her own years of dependable work become less visible. She is not secretly hoping he fails. She is ashamed that part of her wants his rise to remain limited enough that she will still be needed.
+
+This is stronger than giving her a hidden betrayal or an invented past incident. It grows directly from her existing contradiction: she wants the branch to become secure, but she also wants her own contribution to matter.
+
+**What she tells herself:** "I am worried about what his choices will cost everyone."
+
+**What she avoids admitting:** "If he succeeds, will anyone still need what I do?"
+
+**How the secret leaks before it is revealed:**
+- She is quicker to notice the risks of his plans than the risks of other people's plans.
+- She offers practical help, but sometimes frames it in a way that makes her indispensable.
+- She feels genuine relief when he succeeds safely, followed by a small, unwanted pang when others praise him.
+- When someone credits her work, she dismisses the praise too quickly or changes the subject.
+
+**Private dilemma:** A chance arises for the protagonist to take a meaningful step forward. Mira sees a real risk, but she also recognises that preventing him from taking it would preserve her own importance.
+
+**Consequential choice:** She must choose whether to give him the full information and let him decide, or withhold part of it and steer him toward the safer option she prefers.
+
+**Recommended direction:** She tells him what she knows, including the part that weakens her argument, and allows him to make the decision. This does not require her to approve of his choice or become supportive overnight.
+
+**Cost:** She loses some control over the outcome and may have to watch him take a risk she would not choose. If he succeeds, she must face the envy without turning it into punishment. If he fails, she must resist using the failure as proof that she should have controlled him.
+
+**Reveal principle:** Let the reader recognise the pattern before Mira names it. A quiet admission after a consequential choice is more powerful than a sudden confession that explains every past disagreement.
+
+**Alternative secret, if a more external plot hook is needed:** Mira has been quietly keeping track of an obligation or resource shortfall affecting her branch that she has not raised because she fears it will be used to judge the branch as burdensome. Use only if the clan's resource structure later supports it.
+
+### 22.2 Joren — he has hidden a result that made his competence look less reliable
+
+**Recommended private truth:** Joren has experienced an inconsistency in a task he is expected to perform reliably. Rather than report it immediately, he has been repeating the task privately, hoping to identify the cause before anyone sees the weakness.
+
+This is not necessarily cheating or deliberate deception. The moral pressure comes from the point at which private practice becomes withholding information that other people need to assess risk.
+
+**What he tells himself:** "I am checking it before I report it. There is no reason to raise an incomplete result."
+
+**What he avoids admitting:** "I am afraid they will remember the failure more clearly than all the times I did it correctly."
+
+**How the secret leaks before it is revealed:**
+- He is unusually reluctant to demonstrate the task under changed conditions.
+- He asks for a very specific test setup.
+- He becomes irritated when someone changes a variable without warning.
+- He may know more about the failure conditions than he initially admits.
+
+**Private dilemma:** A team is about to rely on the method or result he has been privately investigating. He still does not know why the inconsistency occurs.
+
+**Consequential choice:** He must either disclose the uncertainty and risk losing trust or remain silent and let others act on a level of confidence he no longer possesses.
+
+**Recommended direction:** He discloses the inconsistency, separates what he can reproduce from what he cannot explain and helps design a fair test.
+
+**Cost:** His reputation for reliability may take a short-term hit. Someone may be angry that he did not speak sooner. He cannot demand that the team immediately trust his corrected account.
+
+**Reveal principle:** The secret should expose his fear of being ordinary or unreliable, not turn him into a dishonest rival. The audience should understand why he delayed while still seeing the harm that delay could cause.
+
+**Alternative secret:** Joren has received help, access or an opportunity that he believes others would consider unfair. This option should be used only if the story later establishes a credible source of unequal access; do not invent family privilege or institutional favour now.
+
+### 22.3 Master Eryn — she carries uncertainty from a decision she could not make perfectly
+
+**Recommended private truth:** Eryn has a past professional decision whose outcome remains unresolved in her mind. She made the best judgement she could with the information available, but she cannot prove that a different choice would not have prevented harm.
+
+No specific beast, injury, death, employer, incident or culpability is established. The point is not to give her a tragic backstory by default. It is to explore the emotional burden of expertise: sometimes a careful practitioner must act without certainty and live with what follows.
+
+**What she tells herself:** "The decision was justified by what we knew at the time."
+
+**What she avoids admitting:** "I still wonder whether I missed something—and I am afraid that if I stop reviewing it, I will become careless."
+
+**How the secret leaks before it is revealed:**
+- She asks unusually careful questions when a similar risk appears.
+- She is reluctant to call an outcome "safe" when she means only "no harm was observed."
+- She may over-explain a precaution that seems excessive to others.
+- She can become defensive when someone treats uncertainty as proof of incompetence.
+
+**Private dilemma:** A current situation resembles the unresolved decision, but the available evidence points in a different direction. Her old caution may no longer be the safest response.
+
+**Consequential choice:** She must decide whether to repeat the familiar precaution or explain her uncertainty and allow a different, carefully bounded response.
+
+**Recommended direction:** She shares the relevant limits of her judgement, invites another observation and chooses a course with explicit safeguards. She does not pretend the old uncertainty has disappeared.
+
+**Cost:** She risks professional authority by admitting that experience has not given her certainty. Another practitioner may disagree. If the new decision fails, she must answer for it rather than hide behind the precedent.
+
+**Reveal principle:** Do not reveal this as a dramatic confession in which Eryn explains that she is secretly broken. Let the reader first see the way an old uncertainty shapes her present decisions. If she later discusses it, keep the account factual and proportionate.
+
+**Alternative secret:** Eryn has been quietly questioning a widely accepted handling practice because her observations do not support it. This can create an external professional conflict, but only after the practice, its authority and the relevant beast-care system are established.
+
+### 22.4 Dalen — the system he presents as stable depends on an invisible personal intervention
+
+**Recommended private truth:** Dalen has been quietly compensating for a weakness in a process he is responsible for keeping functional. He may be using his own time, personal stores, favours or informal workarounds to prevent visible failure.
+
+The exact resource and mechanism remain open. Do not assign him money, authority, access to stores or a formal office before those are established.
+
+This secret makes his fear concrete: he says a plan must be sustainable because he knows the current arrangement is not sustainable—even though he has helped conceal that fact.
+
+**What he tells himself:** "It is only temporary. I can keep it running until there is a proper solution."
+
+**What he avoids admitting:** "If I reveal how fragile this process is, people may decide I have failed. If I keep hiding it, the people relying on it will never see the real cost."
+
+**How the secret leaks before it is revealed:**
+- He knows exactly which small delay or shortage can be absorbed and which cannot.
+- He is reluctant to let another person take over a task that appears routine.
+- He may be unusually tired or protective of a process that looks simple on paper.
+- His records show a successful outcome, but the labour required to produce it is not visible.
+
+**Private dilemma:** A new request would add another obligation to a process that is already being held together by his hidden workaround.
+
+**Consequential choice:** He must either disclose the real capacity and risk being blamed for the weakness, or accept the new obligation and transfer the hidden burden to someone else.
+
+**Recommended direction:** He reveals the actual capacity before agreeing to the new commitment. He brings a workable alternative, even if it means admitting that the existing process has been less reliable than he claimed.
+
+**Cost:** His reputation may suffer, and the correction may expose people who have unknowingly relied on the workaround. He must help repair the process rather than treating confession as the end of his responsibility.
+
+**Reveal principle:** The secret should be visible in the gap between the official result and the real human effort. The reveal is strongest when a person discovers the burden, not merely when Dalen explains it.
+
+**Alternative secret:** Dalen has repeatedly prioritised one part of the clan's operations because he believes its failure would create wider damage, while quietly allowing another area to deteriorate. Use only if later worldbuilding establishes the relevant departments and his legitimate influence.
+
+---
+
+## 23. Private dilemmas — choices that expose the character's real priority
+
+A dilemma is not simply a difficult situation. It is a choice between two values the character genuinely holds, where neither option is clean and the character cannot preserve every good thing.
+
+| Character | Value A | Value B | The uncomfortable question |
+|---|---|---|---|
+| Mira | Protect the family branch from preventable risk | Respect the protagonist's right to choose his own future | Can she let him choose a risk she would not choose for him? |
+| Joren | Preserve a standard that makes competence meaningful | Disclose uncertainty that may make him look unreliable | Is being dependable more important than appearing dependable? |
+| Eryn | Prevent harm through careful assessment | Act before delay creates a different harm | When does caution stop being responsible? |
+| Dalen | Keep existing obligations functioning | Admit limits and disrupt the system to make it sustainable | Is a system successful if it only works through hidden sacrifice? |
+
+### Dilemma design rules
+
+1. Both sides must represent something the character honestly values. Do not make one side obviously selfish and the other obviously moral.
+2. The character must have agency. They should not be forced into a decision solely by coincidence or another character's command.
+3. The choice must reveal a priority under pressure, not merely repeat the character's stated philosophy.
+4. The cost should be specific. "People may be disappointed" is weaker than losing a chance, damaging trust, exposing a weakness or transferring a real burden.
+5. The decision should create a changed situation. It must affect what can happen next.
+6. The character should not receive instant praise for choosing the more responsible option.
+7. A good decision can still produce a painful outcome. A bad decision can have a short-term benefit.
+8. Do not give all four characters the same moral test with different dialogue.
+
+---
+
+## 24. Consequential decisions — four proposed turning points
+
+These are possible story beats, not a shared event and not a required sequence. They are designed to give each supporting character a decision that belongs to their own arc.
+
+### 24.1 Mira — give the protagonist information that may lead him away from her protection
+
+**Setup:** Mira learns something relevant to a choice the protagonist is considering. The information contains both a genuine risk and a possible opportunity. She knows that if she presents it honestly, he may choose the opportunity.
+
+**Pressure:** Her protective instinct says to emphasise the danger. Her envy and fear of becoming less important make withholding or selectively presenting the information tempting.
+
+**Decision:** She gives him the complete information, including the part that supports his ambition.
+
+**Immediate consequence:** He may still make a choice she dislikes. She has preserved his agency but surrendered control over the outcome.
+
+**Long-term consequence:** Their relationship can become more honest without becoming affectionate or reconciled. The next disagreement is harder because she can no longer rely on the excuse that he does not understand the risk.
+
+**What this proves:** Mira can care for someone without owning their decisions.
+
+### 24.2 Joren — report an inconsistency before he has an explanation
+
+**Setup:** Joren notices that a result he has presented as reliable does not hold under a changed condition. He cannot yet explain why.
+
+**Pressure:** If he reports it, others may question his competence. If he stays silent, the group may rely on a claim that is no longer adequately supported.
+
+**Decision:** He reports the inconsistency, states the limits of what he knows and helps test it.
+
+**Immediate consequence:** A task may be delayed or reassigned. Someone may question why he did not disclose the problem sooner.
+
+**Long-term consequence:** His reputation shifts from "always produces the expected result" toward "does not conceal uncertainty." That trust is more durable but takes time to earn.
+
+**What this proves:** Joren values reliable work more than the appearance of never failing.
+
+### 24.3 Master Eryn — act without the certainty she normally demands
+
+**Setup:** A beast-handling situation is deteriorating. Waiting for more information may reduce the chance of one kind of harm but increase another.
+
+**Pressure:** Her professional instinct is to observe further. The present conditions make delay a decision in itself.
+
+**Decision:** She chooses a bounded action, explains the uncertainty and sets conditions for stopping or changing course.
+
+**Immediate consequence:** The action may prevent immediate harm but create disagreement about whether she acted too soon. The outcome must not be guaranteed.
+
+**Long-term consequence:** She becomes more willing to share judgement and responsibility instead of holding every decision until she feels certain.
+
+**What this proves:** Eryn can act responsibly without pretending to be certain.
+
+### 24.4 Dalen — expose the real cost before accepting a new obligation
+
+**Setup:** The clan is considering a new commitment that looks manageable under the current records. Dalen knows that the process already depends on an invisible workaround.
+
+**Pressure:** Revealing the truth may make him look ineffective and may disrupt an arrangement people currently depend on. Concealing it will transfer the cost to others.
+
+**Decision:** He discloses the actual capacity and refuses to promise delivery under false assumptions. He proposes a smaller, staged or delayed alternative if one is feasible.
+
+**Immediate consequence:** The proposal may be criticised as obstruction. The clan may lose an opportunity or have to renegotiate an expectation.
+
+**Long-term consequence:** The real weakness can finally be addressed. Dalen must share responsibility for rebuilding the process rather than protecting his reputation by maintaining the illusion.
+
+**What this proves:** Dalen's responsibility is to the people and purpose the system serves, not to the appearance that the system never fails.
+
+---
+
+## 25. Consequence architecture — make the choices change the story
+
+The four turning points should not be isolated moral exercises. Each must leave a practical trace that can affect later scenes. The exact plot mechanism remains open until the relevant world systems and chapter events are established.
+
+| Character decision | Immediate cost | Relationship consequence | Plot consequence that could follow |
+|---|---|---|---|
+| Mira gives full information | Loses control over the protagonist's choice | Creates a more honest but still tense relationship | The protagonist acts with better information; Mira must respond to the actual outcome rather than the outcome she feared |
+| Joren reports uncertainty | Risks reputation and delays a task | Others may trust his honesty but question his earlier silence | A method is tested or revised before the group relies on it |
+| Eryn acts under uncertainty | Risks criticism and an imperfect outcome | Another practitioner may challenge her judgement; trust must be negotiated | A beast-care or handling procedure changes, with limits that matter in a later scene |
+| Dalen reveals hidden capacity limits | Risks blame and disrupts an existing commitment | People who relied on the old arrangement may feel betrayed or relieved | A resource plan must be renegotiated; the cost of clan-building becomes visible |
+
+### Optional intersection — four decisions around one clan commitment
+
+If the story later needs a shared supporting-character sequence, these individual dilemmas could intersect around a single proposed clan commitment. This is a structural option, not a fixed plot event.
+
+- Mira asks who will bear the risk if the commitment fails and provides information she would once have withheld.
+- Joren identifies that the evidence used to justify the commitment is incomplete or not repeatable.
+- Eryn explains what the beast-care or handling requirement actually involves, distinguishing observed need from assumption.
+- Dalen reveals what the commitment will consume in labour, supplies and maintenance.
+
+They should not all reach agreement. A credible result may be a limited trial, a delayed commitment, a divided plan or a decision to proceed while openly recording who carries which risk.
+
+**Important:** Do not use this intersection until the story has established a specific beast-related need, resource structure, relevant authority and a plausible reason all four characters would be involved. Otherwise it will feel like an author-arranged meeting.
+
+---
+
+## 26. Reveal strategy — when and how the reader learns each truth
+
+A secret should be revealed when the character's choices make it dramatically relevant, not because the outline says every character needs a reveal chapter.
+
+| Character | What the reader should notice first | What remains concealed | Best reveal pressure |
+|---|---|---|---|
+| Mira | Her concern is real, but her response to the protagonist's opportunities is unusually personal | She fears losing her place and importance if he rises | A choice where she must give him information that may take him beyond her influence |
+| Joren | His insistence on repeatability becomes unusually rigid around one task | He has already encountered an inconsistency and delayed reporting it | Others are about to rely on the result |
+| Eryn | Her caution is shaped by more than general professional discipline | A past uncertain decision still affects her judgement | A present case demands a different response from the one she usually favours |
+| Dalen | The process succeeds, but he is unusually protective of its details | The system depends on hidden labour or an informal workaround | A new commitment would make the hidden cost impossible to absorb |
+
+### Reveal principles
+
+- **Foreshadow through behaviour:** Let the reader see the pressure before hearing the explanation.
+- **Avoid confession as exposition:** The character should reveal only what the other person needs to know, and may still avoid the deepest emotional truth.
+- **Preserve consequences:** The reveal does not automatically repair trust.
+- **Allow partial understanding:** Another character may understand the practical fact but misread the motive.
+- **Do not force symmetry:** The four reveals need not happen at the same narrative distance or carry equal dramatic weight.
+- **Keep secrets proportionate:** A character can be compelling without a hidden atrocity, betrayal or extraordinary past.
+
+---
+
+## 27. Supporting-character decision quality check
+
+Before promoting any proposed secret or turning point into canon, test it against these questions:
+
+- [ ] Does the secret grow from the character's established psychology rather than being attached for shock?
+- [ ] Would the character plausibly keep it private, and can the reader understand why?
+- [ ] Does the secret affect a present choice rather than merely decorate the backstory?
+- [ ] Is the character's dilemma a genuine conflict between two values?
+- [ ] Does the character make the consequential decision through their own agency?
+- [ ] Is the immediate cost visible and specific?
+- [ ] Does the decision alter a relationship, responsibility, opportunity or later plot condition?
+- [ ] Does the character have to live with the consequence instead of receiving instant absolution?
+- [ ] Does the decision preserve the character's distinct voice and blind spot?
+- [ ] Could the story still use this character meaningfully when the protagonist is absent?
+- [ ] Have all unestablished world details been left open rather than invented to make the scene work?
+- [ ] Is the proposal still labelled as a proposal until the author approves it?
+
+## 28. Author review — secrets, dilemmas and consequential decisions
+
+| Character | Recommended private truth | Recommended consequential decision | Approval status |
+|---|---|---|---|
+| Mira | She fears that the protagonist's success may make her own contribution less visible | Give him complete information even when it may lead him away from her preferred protection | Proposal; not canon |
+| Joren | He has concealed an inconsistent result while trying to understand it privately | Report the uncertainty before others rely on his claim | Proposal; not canon |
+| Master Eryn | An unresolved professional decision still shapes her response to uncertainty | Take a bounded action when waiting for certainty creates another danger | Proposal; no past incident established |
+| Dalen | A process he presents as stable depends on a hidden workaround or personal intervention | Reveal the real capacity before accepting another obligation | Proposal; mechanism and authority unresolved |
+
+### Decisions deliberately left open
+
+- Whether any of these private truths should become an actual secret in the published story.
+- Whether the reader discovers each truth before, during or after the consequential choice.
+- Whether the proposed turning points happen in one arc or at widely separated points.
+- The exact beast, resource, task, institution, family obligation or external pressure that makes each choice possible.
+- Whether any character's choice succeeds in its immediate goal.
+- Whether the four characters' dilemmas intersect at all.
+
+**Editorial recommendation:** Keep one primary private truth and one consequential decision for each character as the current working direction. Do not add a second secret just to make a character seem mysterious. The strongest next drafting test is to write each decision as a scene in which the character could choose either way, then make the cost of the chosen path visible in the next scene.
+
