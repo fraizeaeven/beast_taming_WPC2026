@@ -11167,3 +11167,461 @@ Before a mana resource appears in a major plot or technical explanation, establi
 20. What are the exact consequences of over-extraction, contamination and failed site recovery?
 
 **Integration principle:** Mana resources shape opportunity, industry, geography and political power, but they do not replace cultivation. Crystals are materials with measurable properties, not automatic advancement tokens. Mana veins are ecological and strategic features whose use carries costs, responsibilities and competing claims. The resource economy should create believable interdependence between the seven families while preserving each family's political identity and the established limits of the cultivation and beast systems.
+
+
+# 32. Cultivation Professions, Institutions and the Mana Resource Workforce
+
+**Development status:** Proposed shared framework. This section develops the occupations, professional standards and institutions that support cultivation and the mana-resource economy. It connects Sections 22–31 to everyday work, education, trade, public services and political influence. These professions are not automatically combat roles, and professional competence must not be confused with Core Realm, Beast Rank or family status.
+
+## 32.1 Core principle: a cultivation civilisation needs specialists
+
+A world where mana, beasts, crystals and cultivation shape daily life cannot function through powerful tamers alone. It requires people who discover resources, maintain facilities, assess materials, treat injuries, breed and care for beasts, teach safe methods, transport goods, record evidence and resolve disputes.
+
+Some specialists are cultivators; others may have limited mana ability or none at all. A high Core Realm does not make someone a qualified physician, engineer, appraiser or instructor. Likewise, a person with modest cultivation may become an exceptional professional through study, practical experience and reliable judgement.
+
+**Shared rule:** Cultivation ability, professional knowledge, practical competence and legal authority are separate qualifications.
+
+## 32.2 Four dimensions of professional standing
+
+Professional standing should be recorded across four independent dimensions:
+
+1. **Knowledge:** Understanding of relevant theory, terminology, risks and established methods.
+2. **Practical competence:** Demonstrated ability to perform work to an accepted standard.
+3. **Authorisation:** Legal permission to perform regulated tasks, sign reports or operate restricted facilities.
+4. **Experience and record:** Documented work history, reliability, safety record and specialist exposure.
+
+A certificate may confirm one or more dimensions, but it should not imply universal expertise. A surveyor authorised for surface mapping may not be qualified to inspect an unstable deep vein. A beast physician qualified for one broad biological group may need additional training before treating an unfamiliar species.
+
+## 32.3 Professional categories
+
+The workforce can be organised into broad occupational families:
+
+- **Discovery and survey:** Prospectors, geologists, mana surveyors, cartographers and ecological observers.
+- **Extraction and processing:** Miners, extraction technicians, sorters, refiners and material handlers.
+- **Measurement and certification:** Mana appraisers, instrument technicians, auditors and registry examiners.
+- **Engineering and infrastructure:** Mana engineers, builders, maintenance specialists and facility operators.
+- **Cultivation education:** Instructors, method researchers, examiners and academy administrators.
+- **Medical and recovery:** Physicians, healers, rehabilitation specialists and core-injury assessors.
+- **Beast professions:** Handlers, husbandry specialists, breeders, beast physicians, behaviour observers and habitat stewards.
+- **Trade and logistics:** Brokers, merchants, warehouse managers, transporters, convoy guards and insurers.
+- **Law and governance:** Inspectors, licensing officers, arbitrators, safety investigators and public administrators.
+- **Research and records:** Natural philosophers, archivists, statisticians, historians and experimental specialists.
+
+These categories overlap in practice, but a person should only sign for work within their demonstrated scope.
+
+## 32.4 Surveyors and prospectors
+
+Prospectors search for possible resource locations; surveyors establish what is actually present and how it behaves.
+
+A prospector may identify unusual ground, crystal traces, changes in local mana readings or beast migration patterns. This is a lead, not proof of a commercially viable vein.
+
+A qualified surveyor should be able to:
+
+- Record location and terrain conditions.
+- Use and calibrate approved instruments.
+- Distinguish ambient concentration from evidence of a vein.
+- Repeat measurements and document uncertainty.
+- Identify obvious geological and ecological hazards.
+- Map access routes and nearby settlements.
+- Recommend further investigation or restricted access.
+- Preserve samples and records with traceable provenance.
+
+Survey reports should distinguish observation, interpretation and speculation. A wealthy sponsor must not be able to turn an unverified prospect into a certified discovery by paying for a favourable report.
+
+## 32.5 Miners and extraction technicians
+
+Mana-resource extraction requires technical training beyond ordinary physical labour. Miners perform the work; extraction technicians plan or supervise specialised procedures according to the formation and the approved site plan.
+
+Responsibilities may include:
+
+- Reading site maps and hazard markings.
+- Using safe excavation and support methods.
+- Identifying unstable crystal-bearing formations.
+- Separating material without contaminating or damaging samples.
+- Monitoring local conditions during extraction.
+- Maintaining equipment and protective systems.
+- Recording output, losses and incidents.
+- Following stop-work and evacuation orders.
+
+Workers must have the authority to stop an operation when an immediate hazard appears. Production targets do not override safety requirements. Supervisors who retaliate against good-faith safety reporting should face investigation.
+
+## 32.6 Mana appraisers and material certifiers
+
+Appraisers assess the properties of crystals, ore and other mana-bearing materials under recognised measurement standards.
+
+A professional appraisal should identify the sample, its provenance, the tests performed, instrument calibration, results, uncertainty and handling warnings. Appraisers must disclose conflicts of interest, especially when paid by a seller whose material they are certifying.
+
+Specialisations may include:
+
+- Raw crystal appraisal.
+- Refined material certification.
+- Elemental-pattern analysis.
+- Contamination and stability testing.
+- Instrument calibration.
+- Batch inspection and fraud detection.
+- High-value specimen custody.
+
+An appraiser's signature is evidence of a documented assessment, not a guarantee that a sample will work for every buyer or application.
+
+## 32.7 Mana engineers and infrastructure technicians
+
+Mana engineers design, inspect and maintain systems that interact with mana-bearing materials or mana-rich environments. Their work may support public lighting, signalling, measuring instruments, controlled facilities, transport systems, industrial tools and defensive infrastructure, where the relevant mechanics have been established.
+
+The profession should distinguish:
+
+- **Design engineers:** Create and calculate systems.
+- **Installation technicians:** Build and connect approved systems.
+- **Maintenance technicians:** Inspect, repair and replace components.
+- **Safety engineers:** Assess failure modes and operating limits.
+- **Systems inspectors:** Independently verify compliance.
+- **Research engineers:** Test new mechanisms under controlled conditions.
+
+A mana engineer is not automatically a cultivator of high realm. Technical skill, mathematical ability, material knowledge and careful testing are central to the profession.
+
+## 32.8 Cultivation instructors and method specialists
+
+Cultivation instructors teach safe, repeatable practice. Their responsibility is not to promise rapid advancement or impose one method on every student.
+
+Instructor duties include:
+
+- Assessing a learner's current ability and limitations.
+- Explaining the purpose and risks of exercises.
+- Adapting intensity to health and development.
+- Recognising signs of instability or overtraining.
+- Recording progress without exaggeration.
+- Referring suspected core injuries to qualified medical professionals.
+- Respecting the difference between universal cultivation and family elemental paths.
+- Avoiding coercive or humiliating teaching practices.
+
+Method researchers may compare training approaches, but claims of improved outcomes should be supported by documented observations and repeatable testing.
+
+## 32.9 Physicians, healers and core-recovery specialists
+
+Medical professions require strict boundaries because the cultivation system includes serious injury, long-term impairment and uncertain recovery.
+
+Possible specialisations:
+
+- General physician.
+- Mana exposure assessor.
+- Core-health examiner.
+- Breakthrough injury specialist.
+- Rehabilitation practitioner.
+- Beast physician.
+- Emergency field healer.
+- Medicinal material specialist.
+- Mental and trauma-care practitioner.
+
+A healer may use mana-related techniques where established, but healing is not unlimited. Medical records should distinguish symptom relief, stabilisation, partial functional recovery and full repair. A professional must not promise that every core injury can be reversed.
+
+The Light family's healing expertise may make its institutions influential, but no family's professional reputation should substitute for informed consent, evidence or independent review.
+
+## 32.10 Beast handlers, behaviour specialists and husbandry workers
+
+Beast professions must respect that beasts are living individuals with species-specific needs, behaviour and agency.
+
+Professional roles may include:
+
+- Daily husbandry and habitat care.
+- Behaviour observation and welfare assessment.
+- Safe handling and transport.
+- Feeding and nutrition.
+- Breeding and lineage records.
+- Training support.
+- Bonding guidance.
+- Rehabilitation and post-injury care.
+- Habitat and migration management.
+
+A handler's ability to control a beast is not proof that the animal is healthy or willing. Coercion may suppress visible resistance without creating trust or a stable partnership. Welfare assessment must consider behaviour, health, stress and the suitability of the environment.
+
+## 32.11 Beast breeders and lineage registrars
+
+Breeders manage planned reproduction and the preservation or improvement of established lineages. Their work should be separated from the commercial practice of producing as many saleable beasts as possible.
+
+Professional duties may include:
+
+- Recording parentage and uncertainty.
+- Monitoring inherited health risks.
+- Maintaining genetic and behavioural diversity.
+- Avoiding harmful breeding pressure.
+- Recording developmental outcomes.
+- Disclosing known defects and unusual traits.
+- Preventing false lineage claims.
+- Coordinating with physicians and habitat specialists.
+
+A lineage registrar verifies records; the registrar does not guarantee that an offspring will inherit a particular ability, temperament or rank. Family-bred beasts may have strong average compatibility with family methods, but individual variation remains important.
+
+## 32.12 Beast physicians and specialist care
+
+Beast medicine requires knowledge of species biology, anatomy, behaviour, development and mana interaction. Human medical assumptions cannot simply be applied to beasts.
+
+A beast physician should record the species or best-supported classification, individual history, symptoms, examination limits, treatment, response and follow-up requirements. Unknown or newly discovered species may require collaborative assessment.
+
+Specialist credentials should identify their scope. A physician experienced with terrestrial mammals may not be qualified to treat an aquatic serpent or a flying species without additional training. Emergency treatment may be necessary before a specialist is available, but the limits of that treatment should be recorded.
+
+## 32.13 Merchants, brokers and logistics professionals
+
+Resource and beast markets depend on more than buyers and sellers. Professional logistics keeps materials and living creatures safe while moving between regions.
+
+Roles include:
+
+- Licensed merchant and broker.
+- Warehouse and storage manager.
+- Secure convoy coordinator.
+- Beast transport handler.
+- Route planner and carrier.
+- Customs and documentation officer.
+- Cargo assessor and insurer.
+- Market mediator.
+
+Transport contracts should define custody, delay, loss, contamination, animal welfare and emergency procedures. A shipment of crystals and a shipment of live beasts require different handling standards. A beast is not ordinary cargo and should not be treated as a disposable unit.
+
+## 32.14 Inspectors, auditors and public regulators
+
+Inspectors verify that regulated work complies with law and technical standards. Auditors examine records, finances and institutional conduct. These roles should be independent from the operators they oversee.
+
+Possible inspection authorities include:
+
+- Mine and vein safety.
+- Crystal appraisal and market integrity.
+- Cultivation facility safety.
+- Academy standards.
+- Beast welfare and breeding.
+- Medical and rehabilitation practice.
+- Environmental protection.
+- Transport and storage.
+- Public resource concessions.
+
+Inspectors need access to relevant records and sites, subject to lawful security limits. Their reports should be reviewable, and allegations of corruption should be investigated by a separate authority.
+
+## 32.15 Professional education and apprenticeship
+
+Not every profession requires the same education route. Some require formal academy study; others depend on supervised apprenticeship, field practice and practical examinations.
+
+A proposed pathway:
+
+1. **Introduction:** Basic literacy, safety, terminology and professional ethics.
+2. **Foundation study:** Core principles and introductory technical knowledge.
+3. **Supervised practice:** Work under a qualified professional.
+4. **Practical assessment:** Demonstration of required tasks.
+5. **Provisional authorisation:** Limited work under defined supervision.
+6. **Independent qualification:** Permission to perform a specified scope of work.
+7. **Specialist development:** Advanced training and additional examinations.
+8. **Continuing practice review:** Refresher training, incident review and updated standards.
+
+The number of years required should vary by profession and risk. A short course must not qualify someone to certify dangerous sites or perform complex medical procedures.
+
+## 32.16 Credentials and levels of responsibility
+
+A shared professional credential framework may use descriptive levels, while each profession defines its own technical requirements.
+
+- **Trainee:** Learning foundational knowledge; no independent regulated work.
+- **Apprentice:** Performing supervised tasks.
+- **Licensed Practitioner:** Qualified for a defined scope of independent work.
+- **Senior Practitioner:** Demonstrated experience and reliable professional record.
+- **Specialist:** Additional qualification in a narrower technical field.
+- **Examiner or Master Practitioner:** Authorised to assess competence or supervise specialist work, where the profession permits.
+
+These labels do not indicate cultivation rank. A Senior Practitioner may have a low Core Realm; a powerful cultivator may still be a trainee appraiser. Titles should not be used to imply authority outside the holder's licence.
+
+## 32.17 Professional guilds, associations and registries
+
+Professional organisations can preserve standards, organise training, represent workers and maintain records. They can also become monopolies or political pressure groups.
+
+Possible institutions:
+
+- Surveyors' and Cartographers' Association.
+- Miners' and Extraction Workers' Guild.
+- Mana Appraisers' Registry.
+- Mana Engineers' Fellowship.
+- Cultivation Instructors' Association.
+- Physicians' and Core-Recovery College.
+- Beast Physicians' Fellowship.
+- Beast Breeders' and Lineage Registrars' Council.
+- Independent Carriers' and Merchant League.
+- Resource Safety Inspectors' Office.
+
+Membership should not be confused with legal licensing. An association may offer education and professional support, while a public authority grants the legal right to perform restricted work. Independent practitioners should have a fair route to qualification rather than being excluded by inherited privilege.
+
+## 32.18 Neutral and cross-family institutions
+
+Section 21 established the possibility of neutral institutions and cross-family networks. This section proposes a professional layer that can operate across political borders.
+
+Possible shared bodies:
+
+- **Continental Mana Survey Consortium:** Publishes compatible survey methods and maintains selected shared maps.
+- **Independent Mana Materials Registry:** Maintains appraisal standards, sample identifiers and dispute procedures.
+- **Sevenfold Engineering Exchange:** Shares technical standards and incident findings, without requiring families to reveal every strategic design.
+- **Beast Physicians' Fellowship:** Coordinates specialist referrals, welfare standards and unusual case records.
+- **Cultivation Methods Forum:** Compares research and teaching practices while recognising that no single method suits everyone.
+- **Professional Arbitration House:** Resolves credential, contract and cross-border liability disputes.
+
+These institutions should not become a world government. Their authority comes from treaties, voluntary membership, recognised standards and the practical value of shared services. A family may reject a particular rule, but doing so can affect trade access, recognition and trust.
+
+## 32.19 Seven-family professional strengths
+
+The following specialisations are proposed tendencies, not exclusive rights or universal traits of every citizen.
+
+- **Dark — Eternal Abyss Clan:** Defensive engineering, secure logistics, specialist appraisal, recovery services and disciplined field operations. Its professional institutions should preserve established oversight between the Patriarch and Abyssal Council. Public credentials must not expose the secret of cross-element beast cultivation.
+- **Earth — Mountain Throne Clan:** Geology, mining, structural engineering, underground construction, fortification, material transport and mine safety. Its challenge is ensuring that industrial and landholding interests do not dominate professional oversight.
+- **Wind — Heavenly Sky Clan:** Surveying, mapping, aerial transport, weather observation, route planning, communications and rapid rescue. Its challenge is preventing route and information networks from becoming instruments of exclusion.
+- **Lightning — Thunder Sovereign Clan:** Instrument design, precision measurement, calibration, technical research, systems testing and controlled experimentation. Its challenge is balancing innovation with public accountability and independent verification.
+- **Light — Sacred Dawn Clan:** Medicine, education, rehabilitation, public welfare, archives, mediation and professional ethics. Its challenge is ensuring that moral authority does not shield institutions from scrutiny, especially given the unresolved history of the betrayal of Dark.
+- **Fire — Crimson Flame Clan:** Extraction machinery, foundry work, refining, industrial engineering, construction, equipment repair and emergency response. Its challenge is labour safety, environmental responsibility and the pressure to privilege production.
+- **Water — Azure Tide Clan:** Shipping, port operations, water engineering, fisheries, aquatic beast care, medicine supply and watershed management. Its challenge is balancing commercial access with public water rights and ecological protection.
+
+Professionals can study, work and qualify outside their family's territory where local law and credential recognition permit it.
+
+## 32.20 Labour rights and professional responsibilities
+
+A stable civilisation needs workers who can refuse unsafe orders, receive fair compensation and report misconduct without retaliation.
+
+Proposed minimum principles:
+
+- Clear contracts and payment terms.
+- Safe working conditions and appropriate equipment.
+- Defined working hours and rest requirements for hazardous work.
+- Medical care and compensation after occupational injury.
+- Protection for good-faith safety reporting.
+- Transparent apprenticeship terms.
+- Prohibition of forced labour and coercive experimentation.
+- Right to report fraud, falsified records and animal abuse.
+- Fair procedures for suspension or loss of licence.
+- Access to appeal and independent review.
+
+Professional responsibility also includes honest reporting, confidentiality where justified, disclosure of conflicts, care for living subjects and refusal to falsify evidence. A prestigious employer does not excuse misconduct.
+
+## 32.21 Professional misconduct and discipline
+
+Misconduct should be classified by the harm and breach involved rather than by the offender's social status.
+
+Examples include:
+
+- Falsifying survey readings or appraisal certificates.
+- Concealing a known site hazard.
+- Selling contaminated material without disclosure.
+- Performing medical procedures outside competence.
+- Neglecting or abusing beasts.
+- Coercing apprentices or workers.
+- Misusing confidential records.
+- Taking bribes to approve unsafe operations.
+- Suppressing incident reports.
+- Using a professional title without qualification.
+
+Possible sanctions include retraining, supervised practice, restitution, suspension, licence revocation, civil liability or criminal prosecution. Serious cases require independent investigation. An honest error should be distinguished from reckless conduct and deliberate fraud.
+
+## 32.22 Professional records and portability
+
+A professional record should document identity within the relevant legal system, qualifications, scope of practice, supervised experience, continuing education, disciplinary findings and current authorisation.
+
+Cross-border recognition may be based on:
+
+- Equivalent training requirements.
+- Practical examination.
+- Verified experience.
+- Recognition of the issuing institution.
+- Additional local safety modules.
+- Temporary permits for emergency or specialist work.
+
+A family credential should not automatically override another territory's law. Conversely, political hostility should not be used to reject a demonstrably competent professional without a fair assessment process.
+
+## 32.23 Research ethics and experimental practice
+
+Research into mana, crystals, cultivation, beasts and new techniques can produce valuable discoveries but also serious harm.
+
+Proposed safeguards:
+
+- Clear research questions and documented methods.
+- Risk assessment before experiments.
+- Informed consent from human participants.
+- Welfare review for animal and beast subjects.
+- Limits on exposure and intervention.
+- Independent monitoring for high-risk research.
+- Accurate reporting of failed and adverse results.
+- Secure handling of dangerous materials.
+- Disclosure of funding and conflicts of interest.
+- Review before transferring experimental methods into public use.
+
+A researcher's cultivation rank or family prestige must not exempt an experiment from ethical review. The use of unwilling people or beasts as experimental material should be treated as serious abuse.
+
+## 32.24 Professional networks and the ordinary economy
+
+Professional networks connect settlements to major families. A mining town may depend on surveyors, engineers, physicians, carriers, appraisers and teachers. A port may rely on navigators, aquatic beast handlers, customs officers and warehouse specialists. A frontier settlement may need general practitioners who can perform several limited roles while waiting for specialists.
+
+These networks create economic mobility. A person may gain status through rare technical competence, reliable service or a reputation for honesty rather than inherited cultivation power.
+
+They also create vulnerabilities. If a region loses its only qualified physician, instrument calibrator or bridge engineer, the consequences may be more serious than losing a single strong fighter. Training replacements and maintaining records are therefore matters of public resilience.
+
+## 32.25 Professional roles in conflict and emergencies
+
+During war, disasters or resource incidents, specialists may be mobilised to support civilian and military authorities. Their expertise remains distinct from command authority.
+
+Examples:
+
+- Surveyors identify safe routes and unstable ground.
+- Engineers inspect bridges, fortifications and mana systems.
+- Physicians triage casualties and advise on safe treatment.
+- Beast specialists assess injured or displaced animals.
+- Appraisers identify hazardous or misrepresented materials.
+- Carriers and logistics coordinators move essential supplies.
+- Inspectors preserve evidence and investigate failures.
+
+A military commander may request professional support, but cannot automatically compel a specialist to falsify findings or perform work outside safe competence. Emergency authority must remain consistent with each family's established political and military safeguards.
+
+## 32.26 Character and story opportunities
+
+Professional life offers stories beyond tournaments and battles:
+
+- An apprentice surveyor discovers that a respected master falsified a vein map.
+- A beast physician refuses to certify an elite family's breeding programme.
+- A low-realm engineer designs a safer system that challenges a prestigious cultivator's authority.
+- A travelling appraiser is accused of fraud after exposing a powerful merchant.
+- A young instructor must choose between academy loyalty and reporting dangerous training.
+- A cross-family medical team treats a rare beast whose biology is poorly understood.
+- A guild excludes a talented outsider, forcing a dispute over inherited privilege.
+- A mining settlement loses its only qualified safety inspector before a major extraction.
+- A neutral registry is pressured to alter records during a diplomatic crisis.
+- A professional with a damaged core rebuilds a meaningful career through expertise rather than combat.
+- A researcher uncovers a serious error in a widely accepted cultivation method.
+- A worker's report reveals that a supposedly stable facility has been operating beyond its safe limits.
+
+These stories reinforce the principle that influence in the world can come from knowledge, service, trust and responsibility—not only destructive power.
+
+## 32.27 Integration rules with existing systems
+
+This professional framework must remain consistent with established sections:
+
+- **Section 22:** Professionals may measure Core Realms but cannot redefine them through occupational titles.
+- **Section 23:** Beast care and development must follow species biology.
+- **Section 24:** Beast Rank remains separate from professional classification and threat assessment.
+- **Section 25:** Species, lineage and individual identity must be recorded distinctly.
+- **Section 26:** Natural abilities, learned skills, mana techniques and partnership techniques remain separate categories.
+- **Section 27:** Bonding remains a relationship with agency and consent; a professional cannot certify genuine trust by paperwork alone.
+- **Section 28:** Human aptitude remains multidimensional and is not a professional grade.
+- **Section 29:** Cultivation methods require safe instruction and individual adaptation.
+- **Section 30:** Breakthroughs, core injury and rehabilitation require evidence-based assessment; no credential guarantees recovery.
+- **Section 31:** Resource appraisal, extraction and site governance require qualified specialists and independent oversight.
+
+## 32.28 Decisions still required before the professional system becomes canon
+
+1. Which professions require a universal minimum licence, and which may be regulated locally?
+2. What body recognises cross-family qualifications?
+3. Should neutral professional registries be treaty-based, independently funded or jointly governed?
+4. What exact credential levels and titles should be used?
+5. Which professions require formal academy study, apprenticeship or both?
+6. How are professional examinations standardised across different family institutions?
+7. What rights do independent practitioners have when guilds control access to work?
+8. Which professional records are public, private, confidential or strategically restricted?
+9. How are medical and beast-care credentials recognised across species and territories?
+10. Who investigates professional misconduct involving a powerful family member?
+11. What minimum labour protections are shared across the seven families?
+12. How are injured workers compensated when an employer, contractor and landholder dispute responsibility?
+13. Which research activities require independent ethics review?
+14. How should emergency mobilisation of specialists be authorised and reviewed?
+15. What are the exact limits of a mana engineer's authority over cultivation facilities?
+16. How are technical specialisations and continuing education recorded?
+17. Can a professional lose a licence permanently, and what appeal rights apply?
+18. Which neutral institutions from Section 21 should be developed first?
+19. How common are non-cultivator specialists in each family, and how are they treated socially?
+20. How should the world distinguish respected master practitioners from powerful political patrons?
+
+**Integration principle:** The civilisation is sustained by a skilled workforce whose knowledge, practical competence and ethical responsibilities are distinct from cultivation power. Professional institutions create trust, mobility and public safety, but can also become monopolies or political instruments. Their legitimacy depends on evidence, fair access, independent oversight and accountability across all seven families.
