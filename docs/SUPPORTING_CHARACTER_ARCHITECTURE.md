@@ -1048,3 +1048,13 @@ See **[Supporting Character Promotion and Introduction Plan](SUPPORTING_CHARACTE
 - First-appearance criteria, integration rules, scene-placement gates and continuity tracking.
 
 **Current recommendation:** Retain all four concepts provisionally, but do not promote them equally or introduce them as a group. Prioritise the family and peer relationships; introduce the beast specialist and clan organiser when the story establishes a concrete need for their expertise. All identities, scenes and sequence recommendations remain proposals awaiting author approval.
+
+---
+
+## 16. Actual opening-story integration — editorial proposal
+
+The supporting-character introduction plan has been tested against a proposed opening situation. See **[Opening Story Integration Proposal](OPENING_STORY_INTEGRATION_PROPOSAL.md)** for the recommended ordinary beast-yard responsibility, the protagonist's immediate objective, the conditional sibling intersection, the scene's psychological beats and the consequences that may carry into later chapters.
+
+**Editorial direction:** Let a problem already belonging to the protagonist's daily world create the first supporting-character encounter. The current proposal uses a small beast-handling setback and one sibling with an independent reason to protect the task and their family branch. Do not introduce all four proposed supporting characters as a group. Joren, Master Eryn and Dalen should enter only when their own practical objectives and responsibilities create a credible intersection.
+
+All scene events, beast behaviour, household procedures and character identities in the opening proposal remain unapproved. The Story Bible is unchanged; no chapter or canon event is created by this planning document.
