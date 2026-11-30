@@ -221,3 +221,9 @@ Do not use the proposed profiles to silently settle those open questions or to a
 ## 14. Elemental boundaries and cross-element interaction
 
 See [WORLD_ELEMENTAL_BOUNDARIES_AND_CROSS_ELEMENT_INTERACTION_PROPOSAL.md](WORLD_ELEMENTAL_BOUNDARIES_AND_CROSS_ELEMENT_INTERACTION_PROPOSAL.md) for the working proposal addressing Dark–Light relationship, elemental effect versus matter creation, and physical interaction versus direct mana-level disruption. These recommendations remain proposals pending author approval. The Dark Family's ancestral ability to cultivate beasts of all seven elements remains a separate unresolved mechanism; do not assume it is a universal Dark-affinity power.
+
+## 15. Elemental ability architecture
+
+The reusable ability-design framework and seven narrow mechanism prototypes are documented in [WORLD_ELEMENTAL_ABILITY_ARCHITECTURE_PROPOSAL.md](WORLD_ELEMENTAL_ABILITY_ARCHITECTURE_PROPOSAL.md). It separates elemental resonance, species expression, individual aptitude, ability, mastery and present condition; defines activation, preconditions, reach, area, duration, cost, control, failure, counterplay and development; and provides one prototype per element for overlap testing.
+
+The framework and prototypes remain proposals pending author approval. They do not establish numerical costs, formal ranks, named-species abilities, or the mechanics of contracts and evolution.
