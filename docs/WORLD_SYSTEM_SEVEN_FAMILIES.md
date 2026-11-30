@@ -12171,3 +12171,522 @@ The Dark Family's military partnership assessments and ranks remain Dark-specifi
 22. How can the law distinguish legitimate custody from exploitation disguised as ownership?
 
 **Integration principle:** Beast markets may facilitate lawful transfer, breeding, service and care, but they cannot sell consent or guarantee a bond. Custody creates duties; breeding rights require separate safeguards; professional services do not confer ownership; and a bonded partnership cannot be reduced to a purchase contract. The market is a necessary part of the civilisation, but its legitimacy depends on welfare, honest records, lawful authority and respect for the individual beast.
+
+
+# 34. Beast Taming Academies, Education, Examinations and Certification
+
+**Development status:** Proposed shared framework. This section establishes how people learn beast-related knowledge, develop safe practical competence, qualify for professional or independent practice, and gain recognition across family territories. It connects the universal cultivation system, beast biology, bonding, abilities, human aptitude, professional standards and beast-market law. It does not make every academy a military institution or assume that every student must become a combat tamer.
+
+## 34.1 Core principle: education develops judgement, not merely power
+
+A beast-taming academy exists to prepare learners to understand beasts, cultivate responsibly, form healthy partnerships where appropriate and contribute safely to society. Its purpose is broader than producing powerful combatants.
+
+A graduate may become a bonded tamer, beast physician, breeder, researcher, handler, appraiser, instructor, ranger, transport specialist, mana engineer or civilian professional. Some students may never form a bond. Others may enter an academy already bonded and need to learn how to care for and train their partner responsibly.
+
+**Shared rule:** Cultivation realm, Beast Rank, academic achievement, professional qualification and military rank are separate measures. No one measure automatically grants the others.
+
+## 34.2 A diverse education system
+
+The world should contain several kinds of educational institution rather than one universal academy model:
+
+- **Family academies:** Teach a family's cultivation traditions, history, beasts and civic institutions.
+- **Regional academies:** Serve local communities and may teach several elemental traditions where permitted.
+- **Independent academies:** Operate outside direct family control and may specialise in research or professional training.
+- **Neutral academies:** Provide cross-family study under agreed charters.
+- **Professional colleges:** Train physicians, appraisers, breeders, engineers, instructors and other specialists.
+- **Field schools:** Teach surveying, ecology, expedition safety, rescue and practical beast handling.
+- **Military academies:** Prepare candidates for military service under each family's own doctrine.
+- **Apprenticeship houses:** Provide supervised vocational training and practical examinations.
+- **Community schools:** Teach basic mana awareness, beast welfare, safety and civic knowledge without requiring elite resources.
+
+Institutions may cooperate, exchange instructors or recognise selected credits, but their authority and curricula remain distinct.
+
+## 34.3 Who may enter beast-taming education?
+
+Admission should not be restricted to people with exceptional mana talent. Different programmes have different prerequisites.
+
+A foundation programme may admit learners who demonstrate basic readiness, literacy or an equivalent learning pathway, safe conduct and willingness to follow welfare rules. Advanced cultivation tracks may require an assessment of mana awareness, core development and health. Medical, engineering and research programmes may prioritise academic preparation and practical aptitude.
+
+Admission should consider:
+
+- Age and developmental readiness.
+- Educational foundation.
+- Health and support requirements.
+- Mana awareness where relevant to the course.
+- Interest and demonstrated aptitude.
+- Prior experience with animals or beasts.
+- Ability to comply with safety procedures.
+- The availability of suitable supervision and facilities.
+
+A low mana aptitude should not bar a learner from every beast-related profession. Nor should high aptitude excuse poor judgement, cruelty or inability to work safely.
+
+## 34.4 Age, consent and developmental safeguards
+
+The world has not yet fixed a universal age of majority or a single age at which a person may form a permanent bond. Academies should therefore distinguish introductory education from legally consequential partnership decisions.
+
+Younger learners may study observation, welfare, ecology, basic cultivation theory and supervised handling of suitable low-risk beasts. They should not be pressured into permanent bonds, dangerous field expeditions or high-risk cultivation.
+
+A permanent bond involving a minor requires further legal and ethical rules. At minimum, the learner's understanding, the beast's welfare, guardian responsibilities and independent review must be considered. Family pressure, inheritance expectations or academy prestige must not substitute for informed willingness.
+
+## 34.5 Foundation curriculum
+
+A shared foundation curriculum may include:
+
+1. **World and mana literacy:** Basic mana awareness, environmental mana, crystals, veins and safe exposure.
+2. **Beast biology:** Species identification, life stages, health, behaviour and ecological roles.
+3. **Welfare and handling:** Safe contact, stress signals, habitat needs and humane restraint.
+4. **Cultivation foundations:** Core development, safe practice, recovery and limits of accelerated methods.
+5. **Bonding principles:** Compatibility, consent, communication and the difference between a bond and ownership.
+6. **Ability literacy:** Natural abilities, learned skills, mana techniques and partnership techniques.
+7. **Field safety:** Terrain, weather, hazards, emergency response and team discipline.
+8. **Law and responsibility:** Custody, market contracts, protected species and professional conduct.
+9. **Records and observation:** Accurate notes, uncertainty, evidence and reporting.
+10. **Communication and cooperation:** Working with peers, instructors, specialists and local communities.
+
+The foundation curriculum should not require every learner to master all subjects to the same depth. It establishes safe understanding before specialisation.
+
+## 34.6 Specialisation pathways
+
+After foundational study, learners may select a pathway based on aptitude, interest and available training.
+
+Proposed pathways:
+
+- **Bonded Tamer Studies:** Compatibility, bonding, partnership development and responsible training.
+- **Combat and Defence:** Tactical coordination, controlled techniques and protection duties.
+- **Beast Medicine:** Anatomy, diagnosis, treatment, rehabilitation and welfare.
+- **Beast Husbandry and Breeding:** Nutrition, habitat, lineage, reproductive health and responsible placement.
+- **Beast Behaviour and Communication:** Observation, behavioural assessment, social structure and stress.
+- **Ecology and Field Survey:** Wild populations, habitats, migration, conservation and expedition methods.
+- **Mana and Cultivation Research:** Core theory, methods, measurement and controlled experimentation.
+- **Appraisal and Market Practice:** Identification, records, valuation, disclosure and transfer law.
+- **Engineering and Support:** Equipment, facilities, transport systems and mana infrastructure.
+- **Education and Public Service:** Teaching, community safety, rescue, administration and professional standards.
+
+Pathways may overlap. A field researcher may also be a bonded tamer; a physician may specialise in a particular family lineage; a combat graduate may later retrain in rescue or instruction.
+
+## 34.7 Academic stages and progression
+
+A common descriptive progression may be used for education, without forcing all academies to adopt identical titles.
+
+1. **Foundation Learner:** Studies introductory knowledge and supervised safety.
+2. **Junior Student:** Completes core subjects and basic practical exercises.
+3. **Pathway Student:** Enters a selected specialisation.
+4. **Senior Student:** Performs more complex work under supervision.
+5. **Practical Candidate:** Demonstrates readiness for formal assessment.
+6. **Graduating Candidate:** Completes final academic, practical and ethical requirements.
+7. **Graduate or Apprentice:** Enters professional practice, further study or supervised employment.
+
+These are educational stages, not cultivation realms or beast ranks. An academy may use its own titles, including established family-specific student hierarchies, provided records explain their meaning.
+
+## 34.8 The role of the instructor
+
+An instructor is responsible for teaching, supervision and the safety of the learning environment. High cultivation power alone does not qualify a person to teach.
+
+Instructor competence should include:
+
+- Subject knowledge.
+- Practical ability within the teaching scope.
+- Communication and assessment skills.
+- Understanding of learner development.
+- Knowledge of beast welfare.
+- Risk recognition and emergency response.
+- Fair treatment and professional ethics.
+- Accurate recordkeeping and referral judgement.
+
+Instructors should not promise breakthroughs, force bonding, humiliate students or use dangerous exercises to demonstrate authority. Complaints should be reviewable outside the instructor's immediate chain of command.
+
+## 34.9 Practical facilities and learning environments
+
+A complete academy needs more than lecture halls and combat grounds. Facilities should match the risks and needs of the programmes offered.
+
+Possible facilities include:
+
+- General classrooms and libraries.
+- Controlled cultivation rooms.
+- Mana measurement and instrument laboratories.
+- Species-appropriate habitats and observation areas.
+- Veterinary and recovery clinics.
+- Safe handling yards.
+- Training grounds with adjustable hazards.
+- Ecology gardens and field study sites.
+- Crystal storage and material testing rooms.
+- Engineering workshops.
+- Emergency shelters and isolation areas.
+- Quiet spaces for recovery and behavioural observation.
+- Secure records and specimen archives.
+
+Facilities must be inspected and maintained by qualified professionals. A school should not accept more students or beasts than it can safely supervise and care for.
+
+## 34.10 Beast access for students
+
+Students may encounter beasts through several routes:
+
+- Observation of academy-managed populations.
+- Supervised care placements.
+- Short-term handling under a qualified handler.
+- Family breeding programmes.
+- Approved independent breeders.
+- Rescue and rehabilitation placements.
+- Field observation of wild populations.
+- A student's existing lawful partnership.
+
+Access is not ownership. A student may be permitted to observe, feed, exercise or train a beast within a defined scope without acquiring custody, breeding rights or a bond.
+
+The academy must maintain clear records of who is responsible for the beast at every stage. Students should never be allowed to treat academy animals as disposable training equipment.
+
+## 34.11 Bonding education and supervised introductions
+
+Bonding education should teach learners what a genuine partnership requires, including compatibility, trust, communication, mutual adaptation and the possibility of refusal.
+
+A supervised introduction may help a learner understand a beast's behaviour and their own responses. It must not become a forced matching process or a public competition in which a beast is pressured to accept a prestigious student.
+
+The academy should:
+
+- Explain the distinction between market acquisition and partnership.
+- Review the student's readiness and expectations.
+- Confirm that the beast's care and handling are suitable.
+- Provide a calm environment and qualified supervision.
+- Permit either participant to withdraw.
+- Avoid repeated introductions that cause distress.
+- Record only necessary observations.
+- Offer alternatives if no suitable partnership forms.
+
+A student who does not bond should not be labelled a failure. Beast-related education and meaningful careers remain open through many other pathways.
+
+## 34.12 Training after a bond forms
+
+Once a partnership forms, education shifts from introductory contact to the development of two individuals who must learn to work together.
+
+Training may include:
+
+- Communication and behavioural understanding.
+- Separate assessment of tamer and beast health.
+- Compatible cultivation schedules.
+- Safe development of individual skills.
+- Controlled partnership techniques.
+- Recovery and rest.
+- Recognition of strain or disagreement.
+- Environmental and situational adaptation.
+- Emergency separation and medical response.
+- Long-term planning for changes in age, health and capability.
+
+The academy must not treat the bond as a tool that removes individual agency. A bonded beast still has species-specific needs and limits. A tamer remains responsible for their own cultivation and decisions.
+
+## 34.13 Academic examinations
+
+Written examinations assess knowledge and reasoning. They should not be treated as a substitute for practical competence.
+
+Possible written assessments include:
+
+- Species and lineage identification.
+- Mana and cultivation principles.
+- Ability classification.
+- Welfare and medical case analysis.
+- Legal and professional responsibilities.
+- Field planning and hazard assessment.
+- Resource and market documentation.
+- Ethical decision-making.
+- Research methods and interpretation of evidence.
+
+Questions should reward accurate reasoning and appropriate recognition of uncertainty. A student should receive credit for identifying when a situation requires a specialist rather than pretending to know everything.
+
+## 34.14 Practical examinations
+
+Practical examinations should test whether a learner can perform tasks safely and reliably under realistic but controlled conditions.
+
+Examples:
+
+- Identify a beast from reliable observable characteristics.
+- Conduct a basic welfare observation.
+- Prepare a safe habitat or transport plan.
+- Demonstrate appropriate handling under supervision.
+- Interpret a cultivation measurement.
+- Recognise a dangerous technique or unstable condition.
+- Respond to a simulated injury or escape.
+- Produce a clear field report.
+- Explain a lawful transfer record.
+- Coordinate a team without exceeding authority.
+
+Practical assessments must not require deliberate injury, uncontrolled combat or forced bonding. Dangerous tasks should use simulations, supervised low-risk exercises or controlled demonstrations appropriate to the learner's level.
+
+## 34.15 Bonded-pair examinations
+
+A bonded-pair examination assesses the partnership as a working relationship, not just the strongest technique the pair can perform.
+
+Possible assessment dimensions:
+
+- Communication and response.
+- Mutual awareness and coordination.
+- Appropriate task selection.
+- Control and precision.
+- Recognition of limits.
+- Safe interruption and disengagement.
+- Recovery after exertion.
+- Adaptation when conditions change.
+- Welfare and willingness.
+- Responsible decision-making under pressure.
+
+A pair should not pass merely because it can produce a powerful attack. The examiner must consider whether the performance was safe, repeatable and appropriate to the task.
+
+The Dark Family's established partnership levels and military assessment rules remain specific to Dark institutions. Other families may use different frameworks.
+
+## 34.16 Specialisation-specific certification
+
+Graduation from a general academy does not automatically qualify someone for every regulated profession.
+
+Professional certification should follow Section 32 and identify a defined scope of practice. Examples include:
+
+- Licensed Beast Handler.
+- Junior or Licensed Breeder.
+- Beast Physician.
+- Field Surveyor.
+- Mana Materials Appraiser.
+- Cultivation Instructor.
+- Mana Engineering Technician.
+- Expedition Safety Officer.
+- Beast Welfare Inspector.
+- Research Practitioner.
+
+Some titles may require additional apprenticeship, examinations and continuing practice review. Academies provide education; the relevant professional authority grants legal authorisation where required.
+
+## 34.17 Field training and expeditions
+
+Field education teaches students to apply knowledge beyond controlled academy facilities. It should be progressive and risk-assessed.
+
+Possible stages:
+
+1. Local supervised observation.
+2. Short field exercises in familiar environments.
+3. Multi-day expeditions with qualified leaders.
+4. Specialist surveys or conservation placements.
+5. Advanced expeditions after independent readiness review.
+
+Every expedition should define its purpose, route, leadership, participants, communications, medical support, emergency plan, legal permissions and beast welfare procedures.
+
+Students must not be sent into dangerous wild-beast territory simply to prove courage. A field leader must be able to cancel or withdraw from an expedition when conditions exceed the team's competence.
+
+## 34.18 Failure, remediation and alternative progression
+
+Failure in an examination should identify what remains to be learned. It should not permanently define a student's worth or potential.
+
+Possible outcomes:
+
+- Pass.
+- Conditional pass with limited scope.
+- Remedial study.
+- Additional supervised practice.
+- Deferred examination.
+- Referral for health or learning support.
+- Change of specialisation.
+- Temporary suspension for safety or conduct review.
+- Withdrawal from a programme with a route to future re-entry.
+
+A student who suffers core injury should receive medical care and an appropriate academic adjustment. A student whose beast partner dies or becomes unable to continue should receive support and a review of practical requirements. No student should be pressured to acquire a replacement beast immediately.
+
+## 34.19 Scholarships, access and social inequality
+
+Academy access may reflect family wealth, political status, geography, lineage and the cost of maintaining a beast. These inequalities should be visible in the setting rather than hidden behind claims that talent alone determines success.
+
+Possible access mechanisms:
+
+- Publicly funded foundation places.
+- Need-based scholarships.
+- Regional training centres.
+- Apprenticeship stipends.
+- Shared beast-care facilities.
+- Travel and accommodation support.
+- Recognition of prior learning.
+- Independent examination routes.
+- Scholarships for non-combat and support professions.
+
+Family academies may reserve some places for members or allied branches, but public and neutral institutions can create alternative paths. Wealth should not automatically buy a passing grade or a professional licence.
+
+## 34.20 Student conduct, rights and safeguarding
+
+Students are learners, not disposable resources for institutional prestige.
+
+Proposed safeguards include:
+
+- Clear disciplinary rules and fair hearings.
+- Protection against coercive bonding.
+- Protection against bullying and exploitation.
+- Safe reporting channels outside the immediate teaching chain.
+- Medical confidentiality.
+- Reasonable accommodation for injury or disability.
+- Transparent examination criteria.
+- Limits on hazardous training.
+- Protection from forced research participation.
+- Beast welfare and supervision standards.
+- Appeal rights for suspension, expulsion or failed assessment.
+
+Serious misconduct may justify removal from a programme, but discipline should be proportionate and reviewable. A powerful family or wealthy sponsor must not be able to erase credible complaints.
+
+## 34.21 Academic records and credential portability
+
+A learner's record should distinguish completed study, practical experience, cultivation measurements, bond assessments and professional licences.
+
+A proposed academic record includes:
+
+- Identity and issuing institution.
+- Programme and curriculum version.
+- Subjects completed.
+- Examination results.
+- Practical competencies demonstrated.
+- Supervised placements.
+- Relevant safety and conduct findings, subject to privacy rules.
+- Professional credentials separately issued.
+- Scope limitations and renewal requirements.
+- Verification details for cross-institution recognition.
+
+A transcript does not prove a person's current Core Realm or a beast's current Beast Rank unless a separate, dated assessment is recorded. Credentials should be verifiable without exposing private medical or bond information unnecessarily.
+
+## 34.22 Neutral and cross-family education
+
+Neutral academies can provide shared foundations, specialist courses and independent examinations. Their role is particularly important where professionals work across borders or where family institutions do not recognise each other's credentials.
+
+A neutral academy charter may define:
+
+- Governance and funding disclosure.
+- Admission and examination standards.
+- Academic freedom and research ethics.
+- Beast welfare and facility inspection.
+- Instructor qualification.
+- Conflict-of-interest rules.
+- Credential verification.
+- Student appeals.
+- Limits on military recruitment and political interference.
+
+Neutral does not mean politically powerless or perfectly impartial. Funding, access and research priorities may still create pressure. Independent oversight and transparent governance are therefore necessary.
+
+## 34.23 The seven families' academy identities
+
+The following are proposed educational tendencies. They do not replace the family-specific academy structures already developed, and they do not mean that every student follows the same path.
+
+- **Dark — Eternal Abyss Clan:** Abyssal Defence Academy retains its established six divisions, seven-stage education progression and student hierarchy. Its education combines military readiness with beast care, mana engineering, reconnaissance, recovery and command studies. Its partnership assessments remain Dark-specific.
+- **Earth — Mountain Throne Clan:** Stonecrown Academy may emphasise geology, construction, mining safety, defensive formations, underground ecology, working beasts and infrastructure. Its challenge is preventing inherited status or industrial interests from dominating practical education.
+- **Wind — Heavenly Sky Clan:** Skyspire Academy may emphasise route knowledge, aerial safety, mapping, communication, weather observation, rescue and mobile coordination. Its challenge is balancing freedom of movement with reliable standards and information security.
+- **Lightning — Thunder Sovereign Clan:** Its academy system may emphasise measurement, instrument calibration, controlled experimentation, mana systems, precision techniques and research ethics. Its challenge is ensuring that test results remain independently reviewable.
+- **Light — Sacred Dawn Clan:** Dawnspire Academy may emphasise medicine, public welfare, archives, education, mediation, beast care and restoration. Its challenge is ensuring that institutional moral authority remains accountable, particularly where historical records and the betrayal of Dark are concerned.
+- **Fire — Crimson Flame Clan:** Crown Caldera Academy may emphasise foundry work, industrial safety, endurance, equipment, emergency response, working beasts and controlled combat. Its challenge is preventing competitive ambition from encouraging unsafe training.
+- **Water — Azure Tide Clan:** Tidecrown's academy institutions may emphasise aquatic biology, navigation, water engineering, medicine, port logistics, fisheries and watershed stewardship. Its challenge is ensuring that commercial and harbour interests do not restrict public learning or ecological responsibility.
+
+Each family may maintain specialist military academies and civilian colleges separately. Shared foundations do not erase cultural or institutional identity.
+
+## 34.24 Academy competitions and public demonstrations
+
+Competitions can motivate learners, build reputation and create public events, but they should reward more than destructive output.
+
+Possible events:
+
+- Species identification and field observation.
+- Rescue and recovery simulations.
+- Cultivation control and precision.
+- Engineering and problem-solving challenges.
+- Beast welfare case assessments.
+- Navigation and expedition planning.
+- Team coordination.
+- Safe technique demonstrations.
+- Research presentations.
+- Bonded-pair cooperation trials.
+
+Combat competitions may exist, but they require strict safety rules, appropriate matching, medical supervision and clear limits. A beast should not be forced to compete because its owner wants prestige. Public demonstrations should never imply that one spectacular result proves long-term partnership quality.
+
+## 34.25 Graduate pathways and lifelong learning
+
+Graduation is the beginning of professional responsibility, not the end of education.
+
+Graduates may enter:
+
+- Independent practice.
+- Professional apprenticeship.
+- Family or regional service.
+- Research institutions.
+- Breeding and husbandry establishments.
+- Medical and rehabilitation facilities.
+- Expedition and survey companies.
+- Market inspection and appraisal.
+- Civil administration.
+- Military service.
+- Further academic study.
+- Community education and rescue work.
+
+Professionals should maintain competence through continuing education, supervised updates and review after major incidents. A licence may be limited, suspended or renewed according to the profession's standards.
+
+## 34.26 Institutional accountability and academy politics
+
+Academies are political institutions as well as places of learning. They control access to credentials, specialist facilities, research records and influential networks.
+
+Potential conflicts include:
+
+- Family leaders pressuring an academy to favour their descendants.
+- Sponsors demanding favourable examination outcomes.
+- Military institutions seeking early access to talented students.
+- Professional guilds restricting independent qualification routes.
+- Researchers hiding failed experiments to protect reputation.
+- Wealthy students receiving better access to rare beasts.
+- An academy concealing injury rates to preserve prestige.
+- Neutral institutions facing pressure from the families that fund them.
+
+Safeguards should include independent examination boards, published standards, external inspections, student appeals, transparent funding and protected reporting. No institution should be immune from scrutiny because of its history or prestige.
+
+## 34.27 Story opportunities
+
+Academy life can support stories about ambition, friendship, institutional power, failure, discovery and ethical choices:
+
+- A low-mana student excels in beast medicine despite being rejected from the combat track.
+- A powerful student's bonded beast repeatedly refuses unsafe instructions, exposing a culture of coercion.
+- An independent academy discovers that a prestigious family certificate relies on outdated lineage records.
+- A student fails a practical examination but becomes an exceptional field surveyor.
+- A neutral examiner refuses to pass a politically favoured candidate.
+- A beast physician challenges an academy's use of an injured animal in demonstrations.
+- A student whose bonded partner dies must rebuild a future without being pressured into a replacement bond.
+- A cross-family research team finds that two supposedly incompatible species share an ecological relationship.
+- A family academy suppresses an archive that contradicts its official history.
+- A non-cultivator engineer designs a safer training facility and challenges the authority of high-realm instructors.
+- A field expedition must choose between completing its mission and rescuing a displaced beast.
+- A graduating candidate exposes a market sponsor's attempt to manipulate practical assessments.
+
+These conflicts allow education to reveal the world's social structure without turning every problem into a duel.
+
+## 34.28 Integration rules with existing systems
+
+- **Section 21:** Neutral and cross-family institutions operate through charters and recognition, not a central world government.
+- **Section 22:** Academic stages do not replace the proposed universal Core Realm progression.
+- **Section 23:** Beast education follows species biology, individual development and welfare.
+- **Section 24:** Beast Rank remains separate from academic grades and professional qualifications.
+- **Section 25:** Taxonomic identification and lineage claims require evidence and uncertainty records.
+- **Section 26:** Natural abilities, learned skills, mana techniques and partnership techniques are assessed separately.
+- **Section 27:** Bonding requires compatibility and mutual acceptance; academies cannot certify consent by examination alone.
+- **Section 28:** Human aptitude remains multidimensional and does not predetermine academic or professional worth.
+- **Section 29:** Cultivation methods require safe instruction and individual adaptation.
+- **Section 30:** Breakthroughs and core injuries require appropriate medical judgement and cannot be guaranteed by an academy.
+- **Section 31:** Resource access and facilities require transparent allocation and qualified oversight.
+- **Section 32:** Professional credentials are issued by the relevant authorised bodies, not automatically by graduation.
+- **Section 33:** Market acquisition, custody and breeding rights remain distinct from partnership formation.
+
+## 34.29 Decisions still required before the academy system becomes canon
+
+1. What is the universal age of majority, and what age limits apply to permanent bonding?
+2. Which foundation subjects are mandatory across all seven families?
+3. Which family academies accept students from outside their own family?
+4. What common academic stages should be recognised across institutions?
+5. Which examinations require independent external examiners?
+6. What minimum safeguards apply to student–beast introductions?
+7. Which programmes require a bonded beast, and which must remain accessible without one?
+8. What is the legal status of academy-managed beasts?
+9. How should students' medical, cultivation and bond records be protected?
+10. Which professional licences may be issued by academies, and which require separate authorities?
+11. How should neutral academies be funded and governed?
+12. What rights do students have when reporting misconduct by a powerful instructor?
+13. Which military recruitment practices are permitted within civilian academies?
+14. How are scholarships and access programmes funded?
+15. What practical standards should be common across the seven families?
+16. How are failed examinations, injury and changes of specialisation handled?
+17. What continuing education is mandatory for instructors and examiners?
+18. How should academies recognise prior learning and independent apprenticeships?
+19. What limits apply to dangerous research and public competitions?
+20. Which academy events are regional, family-wide or cross-family?
+21. What neutral body verifies academic credentials across borders?
+22. How do the established family academy hierarchies map to the shared descriptive stages without erasing their identity?
+
+**Integration principle:** Academies develop knowledge, judgement and practical competence; they do not manufacture talent, guarantee bonds or confer universal authority. A strong education system offers multiple routes into beast-related life, protects learners and beasts, recognises professional standards and allows achievement beyond inherited status or combat power.
