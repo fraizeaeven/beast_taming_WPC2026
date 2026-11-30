@@ -16421,3 +16421,720 @@ Until the author resolves the open decisions:
 - Keep proposed festival names and customs provisional until selected by the author.
 
 **Recommended next development:** Section 42 — Kingdoms, Nations, Geography and the Global Political Map. The world now has extensive family, cultivation, beast, legal, social and economic systems; the next major structural need is to establish the wider political geography in which kingdoms, empires, independent territories, trade corridors and the seven transnational families operate.
+
+
+---
+
+# Section 42 — Kingdoms, Nations, Geography and the Global Political Map
+
+**Development status:** Proposed geopolitical and geographical framework. This section establishes how the wider world is organised and how kingdoms, empires, city-states, independent territories and the Seven Families coexist. It does not yet lock exact continent names, borders, capital names, population figures or a definitive map. Those require deliberate author decisions and should not be invented as settled canon.
+
+## 42.1. Purpose and Scope
+
+The world now has developed systems for the Seven Families, cultivation, beasts, law, warfare, medicine, infrastructure, trade and culture. Those systems need a geographical and political setting.
+
+This section defines:
+- The difference between a family, a kingdom, a nation, an empire and a territory.
+- The levels of geography needed for a coherent world map.
+- How the Seven Families operate across political borders.
+- How ordinary kingdoms govern their own populations and resources.
+- How borders, routes, rivers, mountain passes, mana veins and coastlines shape power.
+- How diplomacy, conflict, migration and trade connect distant regions.
+- How to build a usable map without prematurely fixing every location.
+
+The goal is not to make every kingdom a subordinate of one of the Seven Families. The families are transnational powers, but they are not the only political actors.
+
+## 42.2. Core Geopolitical Principle: No Single Institution Rules the World
+
+There is no assumed world government with authority over every kingdom and family. Political authority is distributed among:
+- Independent kingdoms and monarchies.
+- Empires containing multiple peoples and territories.
+- Republics, city-states and merchant-governed ports.
+- Tribal confederations and regional leagues.
+- Autonomous territories and frontier administrations.
+- The ancestral territories and transnational branches of the Seven Families.
+- Neutral institutions operating under negotiated charters.
+- Local communities with customary rights recognised by territorial law.
+
+A powerful family may influence a kingdom without governing it. A kingdom may host a family branch without surrendering sovereignty. A city may trade with several families while refusing to become politically aligned with any of them.
+
+## 42.3. Distinguishing Political and Geographic Terms
+
+Use these terms consistently:
+
+- **Continent:** a major continuous landmass or recognised large geographic region.
+- **Subcontinent:** a distinct large region within a continent, often separated by terrain, history or political identity.
+- **Region:** a broad geographic or cultural area; it need not have one government.
+- **Kingdom:** a sovereign political state governed by a monarch or recognised royal institution.
+- **Empire:** a state or political system governing multiple territories or peoples under an imperial centre.
+- **Republic:** a state whose highest public authority is not inherited through monarchy.
+- **City-state:** a sovereign or highly autonomous political unit centred on a city and its surrounding territory.
+- **Confederation:** an alliance of self-governing members that delegate limited powers to a shared institution.
+- **League:** a cooperative arrangement among states, cities, guilds or institutions; its members may remain sovereign.
+- **Territory:** a defined area under a recognised authority; the term alone does not establish sovereign status.
+- **Ancestral territory:** the historic homeland and institutional centre of a family. It may be sovereign, autonomous or governed through a negotiated legal arrangement.
+- **Family branch:** a lineage or institutional community operating outside the ancestral territory. It does not automatically possess sovereignty.
+- **Frontier:** a zone where political authority, settlement, ecology or territorial boundaries are unsettled or contested.
+- **Neutral zone:** an area governed by a specific treaty or charter that limits the military or political privileges of participating powers.
+
+A kingdom can contain several cultures, and a culture can span several kingdoms. Do not use these categories interchangeably.
+
+## 42.4. Proposed Global Geographic Architecture
+
+For planning purposes, organise the world map into several nested scales:
+
+1. **World scale:** oceans, major landmasses, climate belts, global mana-vein patterns and the broad distribution of major powers.
+2. **Continental scale:** large political blocs, mountain systems, river basins, deserts, forests, inland seas and major trade corridors.
+3. **Regional scale:** clusters of kingdoms, frontier zones, cultural regions and family influence.
+4. **State scale:** borders, capitals, provincial divisions, major settlements, military routes and resource regions.
+5. **Local scale:** towns, villages, farms, beast habitats, mines, academies, ports and individual story locations.
+
+Every named place should be placed at a known scale. This prevents a small city, a kingdom and a continent from being treated as comparable map objects.
+
+## 42.5. Continents, Oceans and the Limits of Current Canon
+
+The exact number and names of continents and oceans remain undecided. The world map should not be forced into a familiar real-world arrangement without a narrative reason.
+
+Before finalising the global map, establish:
+- Whether the world has one dominant supercontinent or several major continents.
+- Whether the main story takes place on one continent or across several.
+- The size and navigability of the major oceans and inland seas.
+- Whether large landmasses are separated by open ocean, island chains, narrow straits or impassable regions.
+- The placement of polar, tropical, temperate, arid and high-altitude climates.
+- The relationship between geographic barriers and the distribution of mana veins and beasts.
+
+A world map can begin as a rough topology diagram. Exact distances, scale and coordinates can be fixed after the major political and narrative locations are selected.
+
+## 42.6. Physical Geography as a Political Force
+
+Geography should create opportunities and constraints rather than merely decorate the map.
+
+Important features include:
+- Mountain ranges that divide states, shelter settlements and control passes.
+- River basins that support agriculture, trade and dense settlement.
+- Deserts that create route dependencies and water politics.
+- Forests and wetlands that contain valuable resources and protected beast habitats.
+- Coastlines that enable maritime trade while exposing settlements to storms and invasion.
+- Islands and archipelagos that support independent ports, naval powers and isolated communities.
+- Plains and grasslands that favour agriculture, migration and mobile forces.
+- Volcanic zones that offer geothermal resources while imposing environmental risks.
+- High plateaus and aerial corridors that affect flight, weather and communication.
+
+A border drawn across a mountain ridge may be easier to defend than a border running through an open plain. A river can unite a trade region while dividing two governments.
+
+## 42.7. Climate Belts and Regional Environments
+
+Climate should be consistent with latitude, elevation, ocean currents, prevailing winds and geographic barriers. Elemental family identity does not determine a territory's weather.
+
+A Fire-aligned settlement can exist in a temperate agricultural region; a Water-aligned branch can operate far inland; a Wind family outpost can be located in a difficult mountain environment.
+
+For each major region, record:
+- Typical temperature and seasonal variation.
+- Rainfall, snowfall and storm patterns.
+- Growing seasons and agricultural limits.
+- Water availability and seasonal shortages.
+- Natural hazards.
+- Native beast habitats and migration routes.
+- Mana-vein conditions and environmental effects, if established.
+- Transport constraints across the year.
+
+Do not make all of one family's territory share a single climate unless its geography supports that result.
+
+## 42.8. Mana Geography and Strategic Locations
+
+Mana veins are part of the physical and economic world, but they should not replace ordinary geography. Their distribution may influence settlement, industry and conflict without making every powerful city sit directly on the richest vein.
+
+Different mana formations may include:
+- Deep continental veins.
+- Branching regional veins.
+- Local deposits and isolated nodes.
+- Surface springs or exposed formations.
+- Unstable, damaged or depleted veins.
+- Veins crossing political borders.
+- Veins beneath settlements, protected habitats or hazardous terrain.
+
+Mana geography should be mapped separately from political borders. A resource crossing a border can create treaties, joint extraction, disputes, environmental protections or military tension.
+
+## 42.9. The Seven Families on the Global Map
+
+The Seven Families are transnational powers with ancestral territories and branches in multiple political jurisdictions. Their geographic distribution should be broad enough to create meaningful interaction but not so uniform that every kingdom contains all seven in equal strength.
+
+Their ancestral territories are established as distinct civilisation centres:
+- **Dark — Eternal Abyss Clan:** independent ancestral territory with internal governance shared between the Patriarch and Abyssal Council.
+- **Earth — Mountain Throne Clan:** Stonecrown Range and its established mountain regions.
+- **Wind — Heavenly Sky Clan:** Highwind Expanse and its route-linked regions.
+- **Lightning — Thunder Sovereign Clan:** Stormglass Dominion.
+- **Light — Sacred Dawn Clan:** Dawnspire Sanctumlands.
+- **Fire — Crimson Flame Clan:** Cinder Crownlands.
+- **Water — Azure Tide Clan:** Azure Littoral.
+
+These territories must be positioned relative to each other only after the global map is designed. Their names and internal identities do not by themselves establish neighbouring borders or exact distances.
+
+## 42.10. Ancestral Territory, Sovereignty and Local Citizenship
+
+An ancestral territory is the historic centre of a family, but its legal status must be specified independently.
+
+For each territory, determine:
+- Whether it is a sovereign state, autonomous homeland, protected territory or another legal arrangement.
+- Which authority controls its borders and external diplomacy.
+- Who grants citizenship or residency.
+- Whether non-family residents have equal civil protections.
+- Which local laws apply to family members and visitors.
+- Whether foreign kingdoms recognise its jurisdiction.
+- Which military forces may enter and under what conditions.
+- How treaties and trade agreements are negotiated.
+
+Dark's independent ancestral territory and Abyssal Council arrangements remain established. Do not automatically transfer Dark's constitutional model to the other six families.
+
+## 42.11. Family Branches Within Foreign States
+
+Family branches may operate as households, estates, guilds, academies, trade offices, military advisers, temples, research facilities or regional associations.
+
+A branch's rights depend on:
+- The host state's law.
+- Its charter, licence or treaty.
+- Its land ownership or lease.
+- Its recognised family authority.
+- The rights of local residents and workers.
+- The limits placed on armed personnel and private security.
+
+A branch cannot automatically claim extraterritorial sovereignty because its members share ancestry with a powerful family. Nor should local governments be able to confiscate lawful branch property without due process.
+
+## 42.12. Kingdoms and Ordinary States Beyond the Seven Families
+
+The wider world must contain states with identities and interests independent of the Seven Families.
+
+Some kingdoms may:
+- Depend on agriculture, trade, mining or maritime services.
+- Host several family branches.
+- Maintain their own cultivation academies and beast traditions.
+- Use mixed-element forces and local military doctrines.
+- Restrict family political activity.
+- Form alliances with neighbouring states.
+- Remain neutral in disputes among the families.
+- Challenge a family monopoly or negotiate access to strategic resources.
+
+A kingdom should not exist solely to provide a battlefield, market or subordinate population for a family. Give it its own leadership, institutions, economic base, history, internal disputes and goals.
+
+## 42.13. Proposed Types of Political States
+
+The following are design categories, not named canon states:
+
+**Hereditary kingdoms:** Governed by royal houses, with varying degrees of noble, council or parliamentary authority.
+
+**Imperial systems:** Govern several provinces, kingdoms or peoples through an imperial centre, negotiated autonomy or appointed administrations.
+
+**Merchant republics:** Derive political power from ports, finance, trade guilds and civic institutions.
+
+**Frontier principalities:** Govern strategically important borderlands with a strong military or administrative focus.
+
+**Confederated regions:** Preserve member-state autonomy while coordinating defence, trade, infrastructure or law.
+
+**Temple or sanctuary polities:** Govern through religious institutions, civic service or a combination of spiritual and temporal authority.
+
+**Nomadic and pastoral confederations:** Organise around seasonal movement, shared grazing rights, trade routes and negotiated leadership.
+
+**Independent city-states:** Control a city, nearby settlements and essential hinterland resources.
+
+These forms can overlap and evolve. A merchant republic may contain hereditary offices; a kingdom may have strong elected assemblies; a confederation may maintain a common military command without becoming one state.
+
+## 42.14. Capitals, Provincial Centres and Settlement Hierarchies
+
+A capital is an administrative and symbolic centre, not necessarily the largest city or richest settlement.
+
+A useful settlement hierarchy includes:
+- National or imperial capitals.
+- Provincial and regional capitals.
+- Major trade and industrial cities.
+- Ports and river hubs.
+- Fortified towns and border settlements.
+- Academy and research centres.
+- Market towns and agricultural centres.
+- Villages, hamlets and remote outposts.
+- Temporary camps, seasonal settlements and frontier stations.
+
+For each important settlement, record its function, population scale, water source, food supply, transport links, governing authority, local economy and major vulnerabilities.
+
+A city cannot support a large population merely because it has a powerful academy or famous family resident. Its food, water, sanitation, transport and energy systems must be credible.
+
+## 42.15. Borders, Borderlands and Jurisdiction
+
+Borders can be defined by rivers, ridgelines, coastlines, surveyed markers, historic agreements or administrative boundaries. Some are stable; others remain disputed.
+
+Borderlands may contain:
+- Mixed populations.
+- Competing land claims.
+- Seasonal migration routes.
+- Shared water and grazing resources.
+- Family branches with divided loyalties.
+- Smuggling and informal markets.
+- Fortifications and military observation posts.
+- Neutral crossings and customs stations.
+
+A border dispute should identify what is contested: land, people, taxes, resources, access, security, historical claims or political recognition. Avoid treating every disagreement as a simple question of who has the stronger army.
+
+## 42.16. Seas, Rivers, Lakes and Maritime Jurisdiction
+
+Waterways are essential political and economic spaces.
+
+A coherent maritime framework should distinguish:
+- Internal waters and protected harbours.
+- Territorial coastal waters.
+- Shared straits and navigational passages.
+- International or neutral shipping corridors.
+- Fishing grounds and breeding habitats.
+- River navigation rights.
+- Reservoirs, canals and irrigation systems.
+- Underwater resources and aquatic beast habitats.
+
+The exact legal distances and maritime conventions remain open. Until they are fixed, use consistent local treaties and avoid contradictory claims about who controls a waterway.
+
+Water's Azure Littoral may have extensive maritime expertise, but it does not automatically own every ocean route or water resource.
+
+## 42.17. Roads, Passes and Overland Corridors
+
+Land routes connect settlements and states while concentrating strategic value at bridges, mountain passes, river crossings and maintenance stations.
+
+The global map should identify:
+- Major paved or engineered roads.
+- Trade roads and caravan corridors.
+- Mountain passes and seasonal routes.
+- River crossings and bridges.
+- Military roads and restricted supply routes.
+- Beast migration corridors that must remain unobstructed.
+- Remote trails and frontier tracks.
+
+A route's importance depends on capacity, safety, seasonal reliability, tolls, political access and alternative paths. A narrow pass can be strategically important even if it carries little ordinary traffic.
+
+## 42.18. Aerial and Aquatic Routes
+
+Aerial transport and aquatic beast services create additional networks, but they do not eliminate the importance of land infrastructure.
+
+Aerial routes depend on weather, altitude, flight endurance, landing sites, rescue coverage, airspace rules and suitable beasts. Heavy cargo may remain more economical by land or sea.
+
+Aquatic routes depend on navigable depth, currents, storms, port facilities, water quality, species compatibility and the protection of marine habitats.
+
+Wind's courier and route expertise, Water's shipping networks and other families' specialist services can create influence without granting exclusive control of the sky or sea.
+
+## 42.19. Political Geography of the Sixfold Accord
+
+The six-family alliance against Dark is established as a loose historical alliance, not necessarily a permanent unified state or a single central government.
+
+Its historical and current forms must be distinguished:
+- The original coalition and its stated purpose.
+- The agreements, institutions or military coordination used during the betrayal.
+- The political arrangements after the conflict.
+- Any later treaties, trade restrictions or security cooperation.
+- The present-day relationship between the six families.
+- The degree to which ordinary kingdoms participated or were affected.
+
+The alliance should not be assumed to remain intact in the present. Its current status is an open decision. Former allies may compete, disagree, reinterpret history or maintain only limited cooperation.
+
+## 42.20. Political Relationships Among the Seven Families
+
+The families are not a single bloc of identical interests. Their relationships should be mapped as a changing network of cooperation, competition, distrust and negotiated necessity.
+
+Potential relationship dimensions include:
+- Trade dependence.
+- Shared borders or nearby routes.
+- Historical military cooperation.
+- Disputes over resources or migration.
+- Academic and technical exchange.
+- Diplomatic recognition.
+- Family branch disputes.
+- Public opinion and cultural memory.
+- Conflicting positions on Dark.
+- Competition for influence in third-party kingdoms.
+
+A family can cooperate with one rival on trade while opposing it on security. Avoid reducing relationships to a permanent list of friends and enemies.
+
+## 42.21. Diplomatic Systems and Recognition
+
+Diplomacy operates through recognised representatives, treaties, embassies, envoys, merchant delegations, neutral mediators and local agreements.
+
+A diplomatic record should identify:
+- The parties and their legal status.
+- The authority of each representative.
+- The subject and geographic scope.
+- Obligations and permitted exceptions.
+- Duration, renewal and withdrawal procedures.
+- Dispute resolution and enforcement.
+- Whether local residents or third parties are affected.
+
+A family branch cannot sign a treaty on behalf of its ancestral leadership unless it has authority to do so. Likewise, a kingdom's local governor may not possess the authority to bind the entire state.
+
+## 42.22. Neutral Territories and International Institutions
+
+Neutrality is a legal and political arrangement, not a magical condition that prevents conflict.
+
+A neutral city, academy, market or arbitration house needs:
+- A recognised charter or treaty.
+- Defined territory and jurisdiction.
+- Rules governing armed personnel.
+- Independent administration.
+- Funding and inspection mechanisms.
+- Protection for residents and visitors.
+- Procedures for alleged violations.
+- Limits on political and commercial capture.
+
+Neutrality may be contested or suspended if a party violates the agreement. Neutral institutions from Sections 21, 32, 33, 36 and 40 can be located in these territories, but their charters must remain consistent with their actual powers.
+
+## 42.23. Migration, Citizenship and Population Movement
+
+People move because of work, education, marriage, conflict, climate, trade, family ties, displacement and personal choice.
+
+States should have distinct policies for:
+- Citizenship and naturalisation.
+- Permanent and temporary residency.
+- Refugees and displaced populations.
+- Seasonal workers and travelling merchants.
+- Family branches and visiting delegations.
+- Beast handlers and professional specialists.
+- Students and researchers.
+- Cross-border family and household arrangements.
+
+Ancestry does not automatically confer citizenship in every territory. A migrant should not lose all rights merely because they cross a border, and a family member should not automatically receive immunity from local law.
+
+## 42.24. Population, Settlement and Demographic Plausibility
+
+Exact population figures remain open, but the map should use consistent relative scales.
+
+For each state or region, estimate:
+- Total population range.
+- Urban and rural distribution.
+- Major settlement sizes.
+- Population density and habitable land.
+- Food and water capacity.
+- Transport and communication capacity.
+- Cultivation and professional workforce proportions.
+- Beast population pressures and protected habitats.
+- Migration and displacement patterns.
+
+Powerful tamers should remain a minority if their training, resources and risks make high-level cultivation difficult. The presence of a famous family should not imply that every resident is a trained combatant.
+
+## 42.25. Political Economy and Resource Geography
+
+Political borders often follow economic interests. States may compete over:
+- Fertile land and irrigation systems.
+- Mineral and mana-crystal deposits.
+- Mana veins and extraction rights.
+- Ports, straits and river crossings.
+- Forests, fisheries and medicinal habitats.
+- Industrial sites and skilled labour.
+- Beast breeding grounds and migration corridors.
+- Roads, communication networks and market access.
+
+Resource wealth does not automatically produce prosperity. Extraction costs, corruption, labour conditions, environmental damage, transport and political stability all matter.
+
+A region with modest resources may prosper through education, craftsmanship, logistics or trade. A resource-rich region may remain poor if its population bears the costs while profits leave the territory.
+
+## 42.26. Military Geography and Strategic Depth
+
+Military geography should be developed from the physical map, not by placing forts wherever a plot needs a battle.
+
+For each strategic region, consider:
+- Natural barriers and approach routes.
+- Supply depots and water sources.
+- Evacuation corridors and civilian settlements.
+- Observation and communication positions.
+- Beast habitat and movement.
+- Weather and seasonal limitations.
+- Reinforcement time and alternative routes.
+- Political consequences of mobilisation.
+
+A capital deep inside a state may be protected by strategic depth. A border city may be economically important but difficult to defend. A port can be secure from land attack yet vulnerable to blockade or storms.
+
+The seven families' military identities from Sections 15–20 and 37 remain distinct. Their doctrines must not be flattened into one universal army.
+
+## 42.27. Conflict Types and Escalation
+
+Not every international conflict is a total war. Distinguish:
+- Diplomatic disputes.
+- Trade restrictions and sanctions.
+- Border incidents.
+- Resource and water disputes.
+- Raids and local insurgencies.
+- Proxy conflicts.
+- Civil wars and succession crises.
+- Limited military campaigns.
+- Full interstate wars.
+- Occupation and post-war reconstruction.
+
+For every major conflict, identify its causes, parties, objectives, civilian impact, legal claims, escalation risks and possible settlement. A family may support a faction indirectly without formally declaring war.
+
+## 42.28. Historical Layers of the Political Map
+
+The present map should reflect earlier settlement, migration, wars, treaties, dynastic changes, disasters, trade shifts and the rise or decline of institutions.
+
+A useful historical sequence can include:
+1. Early settlement and the development of regional cultures.
+2. Discovery and practical understanding of mana.
+3. Growth of cultivation traditions and beast partnerships.
+4. Formation of early kingdoms and trading cities.
+5. Emergence and expansion of the Seven Families.
+6. The ancient promise and the betrayal of Dark.
+7. The Sixfold coalition's political and military consequences.
+8. Later border changes, treaties and state reforms.
+9. The present geopolitical arrangement.
+
+The sequence is a planning scaffold. Exact dates, names and chronology remain open until the author decides them.
+
+## 42.29. The Protagonist's Starting Region
+
+The protagonist's immediate region should be designed before the entire world is exhaustively named. A focused local map gives the story a stable stage while leaving room for expansion.
+
+The starting-region map should include:
+- The protagonist's home settlement and nearby family estate.
+- The nearest major town and market.
+- The relevant academy or training institution.
+- Local beast habitats and safe travel boundaries.
+- Roads, rivers, passes and transport links.
+- Nearby villages and working communities.
+- The nearest major political border.
+- Any family branch, neutral institution or mercenary presence.
+- The region's food, water and economic dependencies.
+- A small number of mysteries, ruins or restricted areas.
+
+The protagonist's age, family position and established household context should be preserved. Do not relocate the character or redefine their family simply to fit a newly invented map.
+
+## 42.30. A Practical Map-Building Sequence
+
+Build the map in layers rather than naming dozens of kingdoms at once:
+
+**Layer A — World topology:** decide the number and broad arrangement of major landmasses, oceans and inland seas.
+
+**Layer B — Physical geography:** place major mountain systems, river basins, deserts, forests, plains, coastlines and climate zones.
+
+**Layer C — Family ancestral territories:** position the seven established homelands in relation to geography and one another.
+
+**Layer D — Major political powers:** add the principal kingdoms, empires, republics and independent states required by the story.
+
+**Layer E — Trade and transport:** connect capitals, ports, passes, mana resources, markets and neutral institutions.
+
+**Layer F — Historical borders:** add disputed regions, former frontiers, battle sites and treaty boundaries.
+
+**Layer G — Story geography:** detail the protagonist's home region, travel distances, local settlements and chapter-relevant locations.
+
+This order reduces contradictions. Political borders should respond to terrain and history rather than being drawn first and rationalised later.
+
+## 42.31. Geographic and Political Naming Standards
+
+Names should be distinct enough to avoid confusion between a family, state, city, region and institution.
+
+Maintain a gazetteer entry for every important named place:
+- Canonical name.
+- Alternate names and local-language forms.
+- Place type and map scale.
+- Geographic location and neighbouring features.
+- Governing authority and legal status.
+- Population or settlement scale, if known.
+- Economic and strategic role.
+- Major routes and travel constraints.
+- Relevant family branches or institutions.
+- Historical events and unresolved claims.
+- Canon status: confirmed, proposed or undecided.
+
+Avoid reusing a single name for unrelated places unless the relationship is intentional and documented.
+
+## 42.32. Travel Time and Distance Consistency
+
+Travel times must account for distance, terrain, weather, transport type, cargo, beast capability, route safety and political restrictions.
+
+A journey record should specify:
+- Origin and destination.
+- Route and intermediate stops.
+- Straight-line distance, if known.
+- Actual route distance.
+- Mode of travel.
+- Typical and adverse travel time.
+- Seasonal restrictions.
+- Costs, tolls and permits.
+- Risks and available assistance.
+
+Do not assume a powerful beast can carry unlimited people or cargo, fly indefinitely or ignore weather and fatigue. Do not let a map scale contradict journey times described in chapters.
+
+## 42.33. Information, Borders and Political Awareness
+
+Information travels through couriers, merchants, public notices, archives, signal networks, academies, travellers and mana-based communications established in Section 39.
+
+Different states may have different levels of access and reliability. Remote communities may learn of a war weeks after it begins. A capital may receive conflicting reports. A family branch may know more about a local event than its ancestral leadership.
+
+Political awareness should reflect communication infrastructure, censorship, literacy, trust, distance and the incentives of whoever transmits the message.
+
+## 42.34. Environmental Boundaries and Protected Regions
+
+Some areas should be governed primarily for ecological or public safety reasons:
+- Beast breeding and migration reserves.
+- Dangerous mana-vein zones.
+- Watershed and forest protection areas.
+- Volcanic and geothermal hazard regions.
+- Ancient ruins or unstable formations.
+- Sacred or memorial sites.
+- Research exclusion zones.
+- Disaster-prone settlements.
+
+Protected status must define who manages the area, what activities are allowed, how local residents are affected and how violations are handled. Protection should not be used as an excuse for arbitrary displacement.
+
+## 42.35. Frontier Regions and Unmapped Areas
+
+Not every part of the world needs to be fully surveyed. Some regions may remain poorly mapped because of distance, danger, political restriction, unstable mana conditions, hostile terrain or limited infrastructure.
+
+An unmapped area is not automatically empty or uninhabited. It may contain established communities, migration routes, independent polities, protected habitats or knowledge systems unfamiliar to outsiders.
+
+Exploration stories should distinguish between a place being unknown to a particular institution and being unknown to everyone.
+
+## 42.36. Political Institutions at Multiple Scales
+
+Governance may exist at several levels:
+- Household and village councils.
+- Municipal and provincial administrations.
+- Kingdom and imperial institutions.
+- Regional leagues and confederations.
+- Family ancestral councils and branch structures.
+- Neutral treaty organisations.
+- Professional guilds and market authorities.
+
+These institutions can overlap, but their jurisdictions must be explicit. A family council may regulate its own members while a kingdom's courts retain authority over crimes committed within its territory.
+
+Disputes between authorities should have procedures: negotiation, courts, arbitration, treaty review, local appeal or, in severe cases, political confrontation.
+
+## 42.37. The Seven Families and Third-Party Kingdoms
+
+Third-party kingdoms should retain agency when dealing with the families. Their leaders may:
+- Invite a family branch to provide services.
+- Restrict foreign military formations.
+- Negotiate academy and research exchanges.
+- Diversify trade to avoid dependence.
+- Use competing family expertise to improve bargaining power.
+- Protect local customs and resource rights.
+- Align with one family while maintaining relations with others.
+- Refuse external pressure and accept the associated risks.
+
+A small state can exercise meaningful influence through geography, specialised resources, diplomacy or control of a key route. Political power is not determined by cultivation rank alone.
+
+## 42.38. Global Political Map Reference Template
+
+Use the following template when adding a kingdom, empire, republic or autonomous territory:
+
+| Field | Required information |
+|---|---|
+| Name | Canonical name and alternate names |
+| Political form | Kingdom, empire, republic, city-state, confederation or other |
+| Geographic scale | Continent, region, state, province or local territory |
+| Location | Neighbours, terrain, climate and waterways |
+| Capital | Seat of government and its functions |
+| Government | Ruler, council, assembly, institutions and succession |
+| Population | Approximate scale and major communities |
+| Economy | Food, industry, resources, trade and labour |
+| Cultivation | Local traditions, academies and access |
+| Beasts | Native species, habitats, working and protected populations |
+| Military | Defence organisation, strategic geography and limits |
+| Family relations | Branches, treaties, rivalries and influence |
+| External relations | Allies, rivals, trade partners and neutral status |
+| Internal tensions | Succession, class, regional, resource or cultural disputes |
+| Story role | Why the state matters to the narrative |
+| Canon status | Confirmed, proposed or undecided |
+
+A state should not be considered complete merely because it has a name and capital. Its geography, institutions, economy and relationship with neighbouring powers must make sense.
+
+## 42.39. Global Map Consistency Checklist
+
+Before accepting a new location or political entity, check:
+1. Does its geographic position fit the established physical map?
+2. Are its borders and neighbours clear?
+3. Does its political status distinguish sovereignty from family influence?
+4. Can its population be supported by food, water and infrastructure?
+5. Are its major economic activities compatible with its geography?
+6. Are travel routes and travel times plausible?
+7. Do family branches operate under the correct local legal arrangements?
+8. Are mana resources and beast habitats protected or exploited consistently?
+9. Does its military capability reflect logistics and strategic depth?
+10. Does its history fit the chronology of the Seven Families and the betrayal?
+11. Are its residents culturally diverse and internally divided where appropriate?
+12. Does the location add narrative value rather than merely increasing the number of names?
+
+## 42.40. Integration with Existing World Systems
+
+The geopolitical map must remain consistent with:
+- **Section 12:** The six non-Dark family civilisation frameworks and their comparative identities.
+- **Sections 15–20:** The seven ancestral territories, internal governments, military structures, economies and local institutions.
+- **Section 21:** Seven-family integration, sovereignty safeguards and unresolved cross-family decisions.
+- **Sections 22–30:** Universal cultivation, beast progression, taxonomy, abilities, bonding, aptitude, training and breakthroughs.
+- **Sections 31–33:** Mana resources, professions, beast markets, contracts and legal rights.
+- **Sections 34–36:** Education, social life, citizenship, territorial jurisdiction and inter-family law.
+- **Section 37:** Military doctrine, warfare, civilian protection and conflict escalation.
+- **Section 38:** Medical access, emergency response and rehabilitation.
+- **Section 39:** Roads, ports, communications, aerial routes and public infrastructure.
+- **Section 40:** Trade networks, industrial capacity, labour, finance and strategic resources.
+- **Section 41:** Regional cultures, migration, festivals, memory and religious diversity.
+
+No new political map should silently rewrite established family institutions or the Dark territory's independent status.
+
+## 42.41. Story Applications and Geopolitical Conflict Seeds
+
+The map can generate plot without requiring a world war:
+- A small kingdom controls the only safe pass between two major trade regions.
+- Two states dispute a river whose seasonal course has shifted.
+- A family branch is accused of exceeding the authority granted by its host kingdom.
+- A neutral market city faces pressure from rival powers seeking control of its charter.
+- A mana vein crosses a border and the two governments disagree over extraction and ecological safeguards.
+- A frontier community refuses relocation for a project approved by distant authorities.
+- A maritime republic imposes new port fees, affecting several family trade networks.
+- A migration route is blocked by a new fortification.
+- A kingdom attempts to diversify its suppliers to reduce dependence on one family.
+- An imperial succession crisis threatens a treaty protecting a beast habitat.
+- A remote province receives contradictory reports about a conflict in the capital.
+- A disputed historical border contains records relevant to the betrayal of Dark.
+- A small state offers refuge to people whose political loyalties are questioned elsewhere.
+- A neutral academy is accused of allowing one family to dominate its admissions and research.
+- A local council challenges a royal decision because it would destroy the region's water supply.
+
+These conflicts should have identifiable interests, affected communities and plausible routes to negotiation or escalation.
+
+## 42.42. Open Decisions for Future Development
+
+1. How many major continents or equivalent landmasses exist?
+2. What are their names, relative sizes and broad shapes?
+3. Which continent contains the protagonist's starting region?
+4. Where are the seven ancestral territories positioned relative to one another?
+5. Are any of the seven ancestral territories on the same continent?
+6. Which kingdoms, empires, republics and city-states are essential to the first major story arc?
+7. What is the present-day status of the Sixfold Accord?
+8. Which states recognise Dark's independent ancestral territory?
+9. What are the major oceans, inland seas, mountain ranges and river systems?
+10. How are climate zones and seasonal patterns distributed?
+11. Where are the major mana veins and strategic crystal deposits?
+12. Which neutral cities or treaty territories host international institutions?
+13. What are the principal trade corridors and maritime chokepoints?
+14. How many major political powers are relevant to the protagonist's early story?
+15. What are the dominant political forms and succession systems?
+16. What are the broad population and urbanisation scales?
+17. Which borders are stable, disputed or historically recent?
+18. What are the world's major historical eras and approximate chronology?
+19. How common are international passports, travel permits, customs controls and citizenship agreements?
+20. What level of geographic knowledge is available to ordinary people?
+21. How far can aerial and aquatic transport networks operate reliably?
+22. Which regions remain poorly mapped, politically inaccessible or environmentally dangerous?
+23. What legal status do neutral territories possess?
+24. Which third-party kingdoms have enough power to challenge or negotiate with the Seven Families?
+25. What exact local map is needed for the protagonist's first arc?
+
+## 42.43. Canon Protection and Development Rules
+
+Until the author resolves the open decisions:
+- Treat this section as a proposed geopolitical framework, not a final world map.
+- Do not invent continent names, exact borders, capital cities, population figures or distances as confirmed canon.
+- Preserve the Seven Families as transnational powers rather than a single world government.
+- Preserve the distinction between ancestral territory, sovereign state, family branch and local citizenship.
+- Preserve Dark's established independent ancestral territory and its Abyssal Council governance.
+- Do not assume the six-family alliance remains politically unified in the present.
+- Preserve the established fact that Light masterminded the betrayal of Dark while leaving present-day knowledge distribution unresolved.
+- Give ordinary kingdoms, republics, city-states and communities independent political interests and agency.
+- Do not make every state a puppet of one of the Seven Families.
+- Do not assume elemental affinity determines climate, geography or political allegiance.
+- Keep geography, mana resources, beast habitats, population and infrastructure mutually consistent.
+- Do not allow aerial, aquatic or mana-based transport to erase distance, cost, weather, logistics or political control.
+- Keep borders, travel times, currencies, legal conventions and historical dates provisional until deliberately established.
+- Preserve local residents' rights when family branches or external powers operate within their territories.
+
+**Recommended next development:** Section 43 — Global History, Chronology and the Seven Families' Ancient Betrayal. Once the political geography is established as a framework, the next major need is a coherent historical timeline: how mana cultivation, beast taming, kingdoms, the Seven Families, the ancient promise, the Sixfold coalition and the betrayal of Dark developed over time. This should carefully separate confirmed events, disputed histories and secrets that the author has not yet revealed.
