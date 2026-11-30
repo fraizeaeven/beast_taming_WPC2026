@@ -7999,3 +7999,400 @@ The framework provides a consistent starting point, but these author decisions r
 15. Should the existing term "beast rank" be reserved for this capability ladder, with other historical or local ranking terms documented as synonyms?
 
 **Final integration principle:** Species tells us what a beast is; lineage tells us where its inherited traits come from; physical maturity tells us where it is in life; Core Realm describes mana development; Beast Rank describes demonstrated overall capability; evolutionary status records biological transformation; and threat rating describes danger in a particular situation. These measurements must remain distinct so the world's ecology, markets, medicine, military and personal partnerships can all use the same language without reducing every beast to a single number.
+
+
+# 25. Beast Species Taxonomy and the Seven Families' Beast Lineages
+
+**Status: Proposed shared taxonomy and lineage catalogue.** This section organises the named beasts already introduced in the seven-family worldbuilding material. It does not silently finalise disputed species names, evolutionary outcomes, rarity, lifespans or breeding rights. Those remain author decisions unless explicitly confirmed elsewhere.
+
+## 25.1 Purpose: classify living creatures without reducing them to rank
+
+The world needs a consistent way to identify beasts across family territories, neutral markets, academies, medical institutions, military organisations and wild habitats. A shared taxonomy makes it possible to compare records without forcing every culture to use the same local names or breeding traditions.
+
+This section answers four different questions:
+
+1. **What kind of living creature is this?** Its broad biological group and species identity.
+2. **What inherited population does it belong to?** Its subspecies, regional population or documented lineage.
+3. **How has this individual developed?** Its life stage, core development and evolutionary status.
+4. **What can this individual safely and reliably do?** Its demonstrated capabilities, Beast Rank, health and contextual threat rating.
+
+These questions must remain separate. A Phoenix-line beast is not automatically Rank IX; a young Rock Boar is not a different species because it has a low Beast Rank; and a rare lineage is not automatically a better partner than a common one.
+
+## 25.2 Shared taxonomy: recommended hierarchy
+
+Use the following hierarchy where evidence supports it:
+
+| Level | Record term | Meaning |
+|---|---|---|
+| 1 | Life Group | Broad biological pattern, such as mammalian, avian, reptilian, aquatic, insectoid, plant-like, amphibious or mana-formed |
+| 2 | Kindred / genus group | Related species sharing significant anatomy, reproduction or inherited traits |
+| 3 | Species | A distinct naturally reproducing population or recognised mana-bearing life form |
+| 4 | Subspecies / regional population | A stable geographic population with inherited differences |
+| 5 | Lineage | A documented inherited branch within a species, including a family-bred line |
+| 6 | Individual | One identifiable living creature, with its own health, temperament, history and capabilities |
+
+The hierarchy is a practical scholarly standard, not a claim that all mana-bearing life follows ordinary terrestrial biology. Some beasts may reproduce through unusual mana cycles, have life stages that do not fit familiar categories or possess anatomy that makes conventional genus boundaries misleading.
+
+Where evidence is weak, records should say **provisional**, **disputed** or **unclassified** rather than invent certainty. Local names remain valid cultural names and should be preserved as aliases in shared registries.
+
+## 25.3 Species, lineage, breed and evolutionary form
+
+These terms must not be used interchangeably.
+
+- **Species:** A distinct natural kind of beast, identified through anatomy, inheritance, reproduction and other relevant evidence.
+- **Subspecies / regional population:** A geographically or ecologically distinct population with stable inherited traits.
+- **Lineage:** An inherited branch with a traceable ancestry or stable family-bred characteristics. A lineage can exist within one species and does not automatically constitute a new species.
+- **Breeding strain:** A deliberately maintained population selected for particular traits. Selection does not prove that a new species has formed.
+- **Individual adaptation:** A lasting feature developed by one beast. It is not automatically inherited by its offspring.
+- **Evolutionary form:** A major biological and mana transformation. It may eventually be recognised as a new lineage, subspecies or species, but the transformation alone does not settle the taxonomy.
+- **Hybrid:** An offspring or individual with ancestry from distinct species or lineages. Viability, fertility and welfare must be assessed rather than assumed.
+
+A breeder cannot declare a new species merely to raise a market price. Equally, a neutral registry should not dismiss a genuinely distinct population simply because it was first documented by a family institution.
+
+## 25.4 Elemental affinity is a trait, not the whole taxonomy
+
+A beast's affinity describes how it interacts with mana. It does not replace its species identity.
+
+A species may have:
+- A dominant affinity that appears in most healthy individuals.
+- Secondary affinities that occur naturally in some populations.
+- Regional adaptations caused by different mana environments.
+- Individual deviations that are rare but biologically possible.
+- No easily classified elemental affinity, despite having other forms of mana activity.
+
+The seven family traditions commonly cultivate beasts compatible with their elemental paths. This is a matter of compatibility, husbandry, training and inherited tradition—not proof that every member of a species belongs exclusively to one family.
+
+A creature's habitat, body structure, diet and behaviour remain relevant even when its mana affinity is unusual. A water-affinity mammal does not become an aquatic species solely because of that affinity.
+
+## 25.5 The seven-family lineage catalogue: status and use
+
+The following catalogue gathers the established named creatures and places them within a consistent record structure. The listed roles describe common observed or intended uses, not compulsory behaviour for every individual.
+
+The catalogue uses three evidence labels:
+
+- **Established name:** Already used in the existing family worldbuilding material.
+- **Proposed profile:** A working description consistent with the established role, still open to refinement.
+- **Unresolved name or boundary:** Conflicting labels or incomplete evidence must be reconciled before canon is fixed.
+
+No exact Beast Rank, lifespan, breeding rate or evolutionary endpoint is assigned here. Those require separate development and should not be guessed from prestige or elemental theme.
+
+## 25.6 Dark Family — Eternal Abyss Clan / Dark Family
+
+The Dark Family's complete species catalogue remains deliberately undeveloped in this section. Its beast traditions should not be filled with generic shadow monsters simply to make the family appear distinctive.
+
+The established world rules still apply:
+- Dark-family breeders maintain compatible family lines where viable.
+- Dark cultivation is not restricted to beasts that look dark or possess a simple shadow element.
+- The family's ancient ability to cultivate beasts of the other six elements is a central historical secret and must not be turned into a claim that every Dark tamer can bond with every beast without cost.
+- Cross-element compatibility, individual consent, ecology and training remain meaningful constraints.
+- The Dark Family's historical persecution may have affected records, breeding populations and access to neutral institutions. Missing records should not be treated as proof that a species never existed.
+
+**Open catalogue work:** establish Dark's common family-bred species, protected ancestral lines, civilian working beasts, specialist support species and any lineages connected to the ancient betrayal. Do not reveal a secret lineage merely through an ordinary registry entry unless the story intends that discovery.
+
+## 25.7 Earth Family — Mountain Throne Clan
+
+Earth-family beast culture is associated with terrain, mining, construction, defence, transport through difficult ground and the protection of mountain communities.
+
+| Established name | Proposed biological / ecological profile | Traditional roles | Notes |
+|---|---|---|---|
+| Rock Boars | Heavy-bodied terrestrial mammals adapted to broken ground and mineral-rich habitats | Quarry support, rough-terrain transport, defensive charges | Strong and sure-footed; temperament and safe handling matter |
+| Ironback Turtles | Long-lived, heavily armoured terrestrial or semi-aquatic reptiles; exact habitat boundary remains open | Defensive support, carrying equipment, protection | Slow movement, weight, diet and habitat needs limit deployment |
+| Stonehorn Rams | Mountain-adapted horned mammals with strong balance and impact resistance | Pass work, herd management, controlled breaching | Do not assume every individual is aggressive |
+| Cavern Badgers | Burrowing mammals adapted to underground networks and low-light environments | Tunnel survey, rescue, excavation support | Sensory ecology and safe underground handling need development |
+| Granite Bears | Large terrestrial mammals with powerful bodies and high endurance | Heavy labour, guarding and selected combat roles | Size does not make them suitable for cramped or populated spaces |
+| Mountain Titan line | Rare ancestral lineage associated with immense strength and earth manipulation | Exceptional guardianship and strategic protection | Protected and uncommon; not a routine breeding or ownership animal |
+
+**Lineage design:** Earth breeders should prioritise structural health, joint integrity, load tolerance, stable temperament and adaptation to the intended terrain. Selecting only for size or armour risks producing animals with chronic health problems or poor mobility.
+
+The Mountain Titan line should have strict population records, habitat protection and independent breeding oversight. Its rarity should be biological and ecological, not maintained through artificial scarcity or political privilege.
+
+## 25.8 Wind Family — Heavenly Sky Clan
+
+Wind-family beasts support flight, observation, route finding, communication, weather awareness and movement across difficult terrain.
+
+| Established name | Proposed biological / ecological profile | Traditional roles | Notes |
+|---|---|---|---|
+| Gale Falcons | Agile aerial predators with strong directional control | Scouting, signalling, hunting and selected courier work | Fast, but carrying capacity and endurance are limited |
+| Cloud Hares | Lightweight terrestrial mammals adapted to open highland and cloud-step environments | Ground courier work, route support and rapid message movement | Speed does not imply aerial ability |
+| Windmanes | Wind-adapted herd or pack species; exact body plan and social structure remain open | Route work, transport support and frontier travel | Requires a dedicated anatomy and behaviour profile |
+| Mist Owls | Nocturnal or low-visibility avian hunters with specialised hearing and silent flight | Night reconnaissance, habitat observation and search work | Sensory strengths should have countervailing limitations |
+| Storm Kites | Aerial species adapted to unstable wind and storm conditions | Weather observation and aerial patrol | Name also appears in a Lightning-family candidate list; see Section 25.13 |
+| Sky Roc line | Rare ancestral high-altitude flying lineage | Exceptional flight, long-range observation and strategic transport in limited circumstances | Large size, food needs, nesting territory and flight conditioning prevent routine deployment |
+
+Sky Roc populations require protected nesting grounds and migration corridors. Flight training must respect skeletal maturity, wing condition, weather limits and rest. Rider and cargo capacity must be measured individually rather than assigned from species reputation.
+
+The Wind Family's most valuable contribution is not simply fast flying beasts. It is a mature relationship between species, route infrastructure, weather knowledge, rescue services and responsible aerial traffic.
+
+## 25.9 Lightning Family — Thunder Sovereign Clan
+
+Lightning-family beast culture is associated with electrical discharge, rapid response, controlled energy transfer, precision work and the safe use of mana instruments.
+
+| Established name | Proposed biological / ecological profile | Traditional roles | Notes |
+|---|---|---|---|
+| Thunder Lynxes | Agile mammalian predators with rapid movement and directional electrical discharge | Close reconnaissance, interception and rapid-response support | Their discharge should have range, recovery and environmental limits |
+| Spark Serpents | Elongated mana-bearing reptiles capable of controlled electrical transfer | Instrument work, energy conduction and technical applications | Electrical safety and the beast's own sensory needs are essential |
+| Copperback Stags | Candidate species named in Lightning-family development | Possible herd-based sensing or conductive adaptation | Detailed profile and confirmation as a family line remain open |
+| Volt Hounds | Candidate species named in Lightning-family development | Possible tracking, patrol and rapid-response roles | Must be distinguished biologically from Thunder Lynxes and Radiant Hounds |
+| Storm Kites | Candidate name also used in Wind-family material | Possible storm-energy interaction | Potential naming collision; do not treat as one shared species without evidence |
+| Thunder Qilin line | Rare ancestral lineage associated with immense electrical energy and refined control | Exceptional technical, defensive or strategic support | High output must require control, recovery and specialised care |
+
+Lightning breeders should select for stable discharge, nervous-system health, sensory reliability and the ability to regulate output. A beast that produces the largest electrical burst is not necessarily the most useful or healthiest.
+
+The Thunder Qilin line should not become a universal symbol of political legitimacy. Its rarity and power do not grant automatic authority to its tamer.
+
+## 25.10 Light Family — Sacred Dawn Clan
+
+Light-family beast culture is associated with sanctuary, detection, protection, recovery support and the careful management of radiant mana.
+
+| Established name | Proposed biological / ecological profile | Traditional roles | Notes |
+|---|---|---|---|
+| Dawn Deer | Gentle, perceptive terrestrial mammals with restorative support traits | Sanctuary work, recovery support and detection of unusual or corrupted mana | Their abilities should not imply guaranteed healing |
+| Radiant Hounds | Mammalian tracking and guardian species with light-affinity techniques | Search, protection, tracking and selected purification work | Must remain biologically and behaviourally distinct from Volt Hounds |
+| Lantern Moths | Insectoid species associated with controlled light production or mana signalling | Night guidance, sanctuary ecology and signalling | Light output, attraction behaviour and life cycle require study |
+| Halo Cranes | Tall wetland or waterside birds associated with graceful movement and support techniques | Wetland stewardship, sanctuary support and observation | Their habitat and migration needs should shape breeding practice |
+| Sunmane Lions | Large social mammals with radiant mana traits | Guarding, controlled deterrence and ceremonial or sanctuary roles | Their social needs make solitary confinement especially harmful |
+| Solar Kirin line | Rare ancestral lineage associated with exceptional Light mana and purification | Rare strategic guardianship and high-level sanctuary support | Not proof of moral worth, purity or entitlement to rule |
+
+Light-family institutions should be especially careful not to treat a beast's radiant appearance as evidence of moral alignment. A Light-affinity beast can be frightened, aggressive, injured or poorly treated; a non-Light beast can be compassionate and cooperative.
+
+The Dawn Deer and other support species must not be treated as inexhaustible medical resources. Their welfare and recovery remain central.
+
+## 25.11 Fire Family — Crimson Flame Clan
+
+Fire-family beast culture is associated with heat, transformation, endurance, industrial work, controlled force and the safe use of volcanic or furnace environments.
+
+| Established name | Proposed biological / ecological profile | Traditional roles | Notes |
+|---|---|---|---|
+| Flame Wolves | Pack-oriented mammals with controlled heat bursts and strong group awareness | Tracking, patrol, hunting and formation combat | Pack bonds and social needs matter; an isolated wolf may behave differently |
+| Ember Hawks | Aerial predators adapted to hot updrafts and ash-rich environments | Observation, signalling and aerial support | Wing and respiratory health require protection from industrial pollution |
+| Ashhorn Rams / Magma Horn Rams | Horned mammals associated with heat resistance and strong impact | Heavy transport, controlled breaching and furnace-region work | The two names conflict in earlier material; retain as unresolved aliases until species identity is decided |
+| Cinder Bears | Large mammals adapted to volcanic foothills and high-temperature habitats | Heavy labour, guarding and selected combat roles | Heat tolerance does not mean immunity to burns, smoke or exhaustion |
+| Magma Tortoises | Armoured reptiles adapted to geothermal environments | Heavy protection, heat-zone support and slow transport | Thermal limits, shell health and cooling requirements need explicit rules |
+| Phoenix line | Exceptionally rare ancestral lineage associated with advanced Fire affinity and limited regenerative traits | Rare high-level support and strategic roles | No resurrection, immortality or automatic recovery from fatal injury |
+
+The Phoenix line's regenerative traits, if confirmed, must have strict biological costs and limits. A Phoenix should not be a device for undoing death or removing the consequences of dangerous decisions.
+
+Fire breeders should balance heat tolerance and output with lung health, skin and shell integrity, hydration, temperament and the ability to recover after exertion. Industrial prestige must not excuse harmful breeding conditions.
+
+## 25.12 Water Family — Azure Tide Clan
+
+Water-family beast culture is associated with rivers, coasts, wetlands, deep-water ecosystems, shipping, fisheries, water management and aquatic rescue.
+
+| Established name | Proposed biological / ecological profile | Traditional roles | Notes |
+|---|---|---|---|
+| River Serpents | Elongated aquatic or amphibious predators adapted to currents and river channels | Aquatic mobility, patrol and waterway combat | Freshwater range and migration needs should be documented |
+| Mist Cranes | Wetland or coastal birds associated with concealment and medicinal mist techniques | Support, observation and selected medical assistance | Mist abilities must not replace proper medicine or sanitation |
+| Azure Dragons | Rare aquatic lineage associated with deep waters, major currents and exceptional water manipulation | Strategic waterway guardianship and advanced aquatic techniques | Uncommon and difficult to raise; not automatically the best partner |
+| Other aquatic family lines | Additional species are implied by the broader family framework but not yet fully named | Fisheries, rescue, transport, water-system work and ecological roles | Species catalogue remains incomplete and should be expanded deliberately |
+
+Water's catalogue must include ordinary working and ecological species, not only prestigious dragons. A functioning aquatic civilisation depends on small current-sensing creatures, filter-feeders, rescue species, fisheries partners and species that support wetland health.
+
+Water breeders should account for salinity, temperature, depth, oxygenation, current strength, seasonal migration and the difference between freshwater and marine physiology. A creature adapted to one water system must not be transferred to another without ecological and health assessment.
+
+## 25.13 Shared names, convergent traits and unresolved classification conflicts
+
+Two families may independently use similar names for different beasts. Similar appearance or elemental effects do not prove shared species identity.
+
+The current material contains several matters to resolve:
+
+1. **Storm Kites:** Appears in Wind-family and Lightning-family candidate material. It may be one species with regional populations, two unrelated species with a shared common name, or a name that should be reserved for one family. No assumption is made here.
+2. **Ashhorn Rams / Magma Horn Rams:** Both names appear in Fire-family references. They may be synonyms, a regional strain, two species or an earlier naming inconsistency.
+3. **Magma Horn Rams / Stonehorn Rams:** The names are similar but belong to different family contexts. Similar horned anatomy does not establish shared ancestry.
+4. **Radiant Hounds / Volt Hounds:** Both are proposed hound-like species with different elemental traditions. Their taxonomy and abilities should be differentiated rather than treating elemental colour as the only distinction.
+5. **Flame Wolves and other wolf-like species:** Pack behaviour alone is insufficient to establish a shared species or lineage.
+6. **Kirin lines:** Solar Kirin and Thunder Qilin share a mythic naming pattern. They may be related, convergently evolved or entirely separate species. Their taxonomy must be based on anatomy and inheritance, not naming convention.
+
+A neutral registry should preserve local names and record disputed equivalence. It should not force a single answer before field evidence exists.
+
+## 25.14 Cross-family species, migration and ecological overlap
+
+Family-bred does not mean family-exclusive. A species may naturally occur across borders, migrate through several territories or be maintained by more than one family.
+
+Recommended rules:
+- A family may maintain a recognised breeding lineage without owning every wild member of that species.
+- Wild populations and migration corridors should not become property merely because they cross ancestral territory.
+- A family-bred lineage may have different traits from a wild population without being a separate species.
+- A beast traded across borders should retain its original species and lineage record.
+- Quarantine and ecological assessment are required before introducing non-native beasts into a new habitat.
+- Cross-family breeding should be assessed for compatibility, health and ecological impact rather than forbidden or encouraged solely for political reasons.
+- Hybrid offspring should receive transparent ancestry records and appropriate medical care.
+
+Shared habitats create opportunities for cooperation and conflict. Waterways, mountain passes, high-altitude nesting sites and volcanic migration routes may cross family boundaries. Ecological agreements should therefore be treated as real diplomacy, not decorative background.
+
+## 25.15 Lineage records and responsible breeding
+
+A lineage record should document evidence, not prestige claims.
+
+Minimum recommended record:
+- Species and recognised taxonomic identity.
+- Lineage name and registry identifier.
+- Known parentage and ancestry confidence.
+- Origin and geographic population.
+- Inherited traits and observed variation.
+- Known inherited disorders or vulnerabilities.
+- Breeding history and population diversity.
+- Health screening and welfare standards.
+- Conditions under which the lineage was developed.
+- Independent verification and known conflicts of interest.
+
+Breeding priorities should include health, genetic diversity, temperament, species-appropriate behaviour, ecological suitability and the welfare of parents and offspring.
+
+Beast Rank must not be the sole breeding criterion. Selecting only the highest-ranked individuals may narrow the gene pool, increase inherited defects and produce beasts poorly suited to ordinary life.
+
+Family institutions may protect valuable lines, but protection should not become a licence for forced breeding, permanent confinement or denial of veterinary care. A beast's welfare is not subordinate to a clan's reputation.
+
+## 25.16 Rarity and conservation status
+
+Rarity should be recorded through separate dimensions rather than one vague label.
+
+Recommended population categories:
+- **Common:** A stable, broadly distributed population.
+- **Uncommon:** Present in multiple locations but not abundant.
+- **Scarce:** Limited populations or declining local abundance.
+- **Rare:** Few viable populations or significant breeding constraints.
+- **Extremely Rare:** Very small populations with substantial risk of loss.
+- **Possibly Extinct / Unverified:** No reliable recent evidence, but absence has not been conclusively established.
+
+A separate **lineage availability** field may describe how difficult it is to obtain a particular breeding line. A common species can contain an extremely rare lineage; an individually rare beast may belong to a common species.
+
+Conservation status must also record:
+- Population trend.
+- Habitat security.
+- Breeding success.
+- Genetic diversity.
+- Threats from hunting, trade, pollution or mana disruption.
+- Migration and nesting requirements.
+- Confidence and date of the latest survey.
+
+The Mountain Titan, Sky Roc, Thunder Qilin, Solar Kirin, Phoenix and Azure Dragon lines are already described as rare or exceptional in the family material. Their exact conservation categories remain unassigned pending population and ecological development.
+
+## 25.17 Evolutionary pathways and species boundaries
+
+Evolution should be recorded as a biological event, not an assumed promotion.
+
+A recognised evolutionary pathway should document:
+1. The original species and individual identity.
+2. The conditions preceding the change.
+3. Whether the change was gradual, sudden or associated with a breakthrough.
+4. Physical and mana-system changes.
+5. Changes in diet, habitat, behaviour and social needs.
+6. Whether the transformation is stable and reversible.
+7. Whether offspring inherit any of the new traits.
+8. Health costs, lifespan effects and recovery requirements.
+9. Independent observations from more than one individual, where available.
+
+One evolved individual does not prove that an entire species has a new branch. Repeated, heritable and stable evidence is needed before a transformed form is formally recognised as a lineage or new species.
+
+Evolution should not be a universal reward for bonding with a powerful tamer. A beast may deepen its core, refine existing abilities or become more skilled without changing species or physical form.
+
+## 25.18 Individual identity, temperament and partnership records
+
+A species profile describes tendencies, not the personality of an individual.
+
+Every bonded beast should have an individual record that includes:
+- Name or identifier chosen by its responsible keeper or partnership.
+- Species, lineage and origin.
+- Physical maturity and health.
+- Core development and Beast Rank assessment.
+- Known abilities and limitations.
+- Temperament, preferences and stress responses.
+- Social needs and compatibility with other beasts.
+- Training history and learned communication.
+- Consent and handling preferences, where they can be established.
+- Bond history and recovery needs.
+
+A beast must not be treated as interchangeable equipment. A tamer who loses a bonded partner does not receive an automatic replacement, and a new bond begins as a new relationship. A high market value or rare lineage does not erase an individual beast's agency.
+
+## 25.19 Family traditions: shared taxonomy, distinct husbandry
+
+The seven families may share a registry standard while retaining different husbandry expertise.
+
+| Family | Husbandry emphasis | Important risk if neglected |
+|---|---|---|
+| Dark | Compatibility across elemental traditions, recovery and protection of vulnerable records | Treating cross-element potential as limitless or using secret lineages as expendable assets |
+| Earth | Structural health, load-bearing anatomy, underground safety and terrain adaptation | Overbreeding for size, armour or labour capacity |
+| Wind | Flight health, migration, weather conditioning and route safety | Exhaustion, wing injuries and disruption of nesting corridors |
+| Lightning | Discharge regulation, sensory health and safe mana instrumentation | Overstimulation, nervous-system damage and unsafe output testing |
+| Light | Sanctuary care, restorative support, consent and medical limits | Treating radiant beasts as morally pure or inexhaustible healers |
+| Fire | Heat tolerance, industrial safety, hydration and recovery | Treating heat resistance as immunity to injury or using beasts as disposable industrial tools |
+| Water | Water quality, salinity, current, aquatic medicine and ecosystem stewardship | Habitat mismatch, pollution and disruption of migration or breeding grounds |
+
+These emphases are institutional specialisations, not exclusive ownership of knowledge. A Water physician may study a Fire beast's hydration needs; a Lightning engineer may help a Wind academy improve flight instrumentation; and a Dark researcher may identify compatibility patterns overlooked by a single-element institution.
+
+## 25.20 Neutral registry and international recognition
+
+**Recommendation:** establish a cross-family Beast Taxonomy and Lineage Registry under a treaty-based neutral institution, building on the shared institutions proposed in Section 21.
+
+Its responsibilities could include:
+- Maintaining standard species and lineage identifiers.
+- Recording synonyms and disputed classifications.
+- Publishing conservation and population data at an appropriate level of detail.
+- Accrediting independent taxonomists and specialist appraisers.
+- Maintaining lineage provenance and breeding-health standards.
+- Reviewing allegations of false species claims or forged ancestry.
+- Protecting sensitive locations of endangered populations.
+- Supporting cross-border quarantine and disease reporting.
+- Providing an appeal process when a family registry is challenged.
+
+The registry should not own beasts, control every breeder or override local law. Its authority comes from shared standards, treaty recognition and the practical need for trustworthy records.
+
+A family may keep confidential husbandry knowledge, but it should not be able to falsify a species identity or conceal a serious inherited disorder in a traded breeding line.
+
+## 25.21 Illustrative taxonomic record
+
+The following example demonstrates the proposed notation without assigning a fixed rank or evolutionary destiny.
+
+**Common name:** Gale Falcon  
+**Life Group:** Avian  
+**Species:** Gale Falcon  
+**Population:** Highwind Expanse upland population  
+**Lineage:** Skyspire courier-bred line (provisional example)  
+**Elemental affinity:** Wind-dominant; individual variation to be recorded  
+**Physical stage:** Mature adult  
+**Core development:** Assessed separately using the beast-core framework  
+**Beast Rank:** Individually assessed; not inferred from species  
+**Evolutionary status:** Standard Form unless evidence supports another classification  
+**Population status:** To be determined through field survey  
+**Typical roles:** Observation, signalling and selected courier tasks  
+**Known constraints:** Limited carrying capacity, flight fatigue, weather exposure and wing-injury risk  
+**Threat rating:** Contextual; not fixed by species identity  
+**Record confidence:** Provisional until independently verified
+
+The same format can be applied to a Flame Wolf, Ironback Turtle, Dawn Deer, Thunder Lynx, River Serpent or any other recognised beast.
+
+## 25.22 Story and worldbuilding consequences
+
+This taxonomy creates conflicts and opportunities beyond combat:
+
+- A merchant sells a supposed Phoenix-line juvenile whose ancestry papers are forged.
+- A remote community discovers that a supposedly extinct regional population still survives.
+- A family registry claims ownership of a lineage whose wild population migrates across several territories.
+- A new transformed beast challenges the accepted boundary between two species.
+- A neutral appraiser discovers that a prestigious breeding programme has concealed inherited illness.
+- A rare Sky Roc's nesting route conflicts with a major courier corridor.
+- An Azure Dragon protects a river ecosystem that a powerful trading house wants to exploit.
+- A Dark-family archive contains evidence that a species was deliberately misclassified during the historical betrayal.
+- Two families use the same common name for different creatures, creating a dangerous mistake in a cross-border expedition.
+- A low-ranked support species becomes indispensable because its ecological role cannot be replaced by a stronger combat beast.
+
+These conflicts reinforce the central idea that beasts are living participants in the world's ecology, economy and history—not merely collectible power sources.
+
+## 25.23 Decisions still required before the taxonomy becomes canon
+
+1. Should the proposed six-level taxonomy hierarchy be accepted?
+2. Should **kindred / genus group** be the formal middle category, or should the world use a different scholarly term?
+3. Should Storm Kites be one cross-family species, two separate species with the same common name, or a name reserved for one family?
+4. Are Ashhorn Rams and Magma Horn Rams synonyms, separate Fire-family species or a species and a regional lineage?
+5. Should Magma Horn Rams be renamed to avoid confusion with Earth-family Stonehorn Rams?
+6. Which candidate Lightning species—Copperback Stags, Volt Hounds and Storm Kites—are confirmed family lineages?
+7. What are the remaining Water-family species beyond River Serpents, Mist Cranes and Azure Dragons?
+8. What are the definitive Dark-family common and protected lineages?
+9. Are Solar Kirin and Thunder Qilin related, convergent or entirely separate?
+10. Should family-bred lineages receive formal registry identifiers distinct from wild populations?
+11. How much lineage and breeding information should be public, confidential or protected?
+12. Should hybrids be possible across all species, only compatible groups or only in exceptional cases?
+13. Which rare lineages receive formal conservation protection, and who has authority to enforce it?
+14. Should the neutral registry be a single treaty institution or a federation of accredited family and independent registries?
+15. What are the definitive life stages, lifespans, reproductive cycles and habitat requirements for each named species?
+
+**Integration principle:** Taxonomy identifies the creature; lineage records inherited history; affinity describes mana interaction; physical maturity describes life stage; Core Realm describes mana development; Beast Rank describes demonstrated capability; evolutionary status records transformation; and threat rating describes situational danger. These are complementary records, never substitutes for one another.
