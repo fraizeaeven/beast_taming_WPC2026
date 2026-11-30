@@ -510,3 +510,9 @@ Do not silently promote a working proposal into canon.
 ## 17. Elemental boundaries and cross-element interaction
 
 The recommended working rules for Dark–Light relationship, elemental effect creation, material sources and cross-element mana disruption are documented in [WORLD_ELEMENTAL_BOUNDARIES_AND_CROSS_ELEMENT_INTERACTION_PROPOSAL.md](WORLD_ELEMENTAL_BOUNDARIES_AND_CROSS_ELEMENT_INTERACTION_PROPOSAL.md). These are proposals requiring author approval. In particular, distinguish ordinary physical interaction between effects from direct mana-level disruption, and do not infer that the Dark Family's ancestral all-seven beast-cultivation method is a universal Dark-affinity ability.
+
+## 18. Elemental ability architecture
+
+The next design layer is documented in [WORLD_ELEMENTAL_ABILITY_ARCHITECTURE_PROPOSAL.md](WORLD_ELEMENTAL_ABILITY_ARCHITECTURE_PROPOSAL.md). That document turns the broad elemental operating principles in these profiles into a repeatable ability specification and tests one narrow mechanism prototype for each element.
+
+The prototypes are deliberately not species assignments or approved abilities. Use them to test distinctness, activation, costs, limits, failure and counterplay; do not treat them as a definitive ability catalogue.
