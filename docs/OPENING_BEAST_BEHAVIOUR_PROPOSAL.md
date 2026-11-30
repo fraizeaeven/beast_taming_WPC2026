@@ -169,3 +169,18 @@ The beast's behaviour must remain causally independent of this emotional respons
 5. Which beast, route and household task can support this behaviour once the world and cast details are selected?
 
 **Current editorial recommendation:** Keep the behaviour and its likely cause modest. The opening's power comes from a boy who notices a real detail, wants to prove himself, and acts before he understands what that detail means—and from a beast whose refusal makes sense even before the humans understand it.
+
+
+---
+
+## 11. Individual beast design — provisional character proposal
+
+The behaviour proposal now has a matching individual design document: **[Opening Beast — Individual Character Design Proposal](OPENING_BEAST_INDIVIDUAL_DESIGN.md)**.
+
+The recommended individual is a sturdy, low-centred, broad-footed working beast. Its measured gait, flexible weight-bearing contact surfaces and deliberate temperament make the repeated hesitation at one patch of ground physically credible. It is patient with familiar handling, cautious on unfamiliar footing, space-conscious when uncertain and more likely to brace or withdraw than charge when crowded.
+
+The preferred cause remains a disturbed section of route whose surface gives slightly under weight. The beast notices the loss of support through ordinary physical contact; this is not magical ground-sensing and must not be generalised into a species-wide ability.
+
+The protagonist notices a real repeated pattern but crowds the animal before understanding it. The beast is not choosing him, testing him, bonding with him or reacting to his insecurity. Its needs remain independent of his emotional arc.
+
+Species, individual name, element, rank, cultivation, contract status, age, sex, history and long-term story role remain undecided. The anatomy and temperament are proposals for this individual only, not approved species biology.
