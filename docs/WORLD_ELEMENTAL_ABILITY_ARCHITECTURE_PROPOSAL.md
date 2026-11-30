@@ -365,3 +365,9 @@ These require the broader cultivation, contract, evolution and combat systems to
 **Unresolved:** numerical scales, formal ranks, exact costs, anatomy, evolution, contracts, ability inheritance and the specific abilities of named beasts.
 
 Do not silently promote a prototype, descriptive label or design recommendation into approved canon.
+
+## 15. Combat and ability interaction
+
+The encounter-level application of this architecture is developed in [WORLD_BEAST_COMBAT_AND_ABILITY_INTERACTION_PROPOSAL.md](WORLD_BEAST_COMBAT_AND_ABILITY_INTERACTION_PROPOSAL.md). It tests how established ability mechanisms interact through physical effects, environmental changes, tactical decisions and (only where separately specified) direct mana-level disruption.
+
+The combat proposal includes five stress tests: same-element opponents with different expressions, cross-element interaction without automatic counters, a weaker beast achieving an objective against a stronger opponent, an unfavourable environment, and cooperation between independent beasts. These are illustrative tests, not approved story events or combat canon.
