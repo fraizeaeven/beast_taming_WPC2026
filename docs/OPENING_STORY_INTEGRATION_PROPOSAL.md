@@ -327,3 +327,18 @@ The current recommendation is a sturdy, low-centred, broad-footed working beast.
 This gives the protagonist a valid observation to make without making him an instant expert. He notices the repeated hesitation, but he interprets it too quickly and crowds the animal before the cause is understood. The beast's behaviour remains independent of his need for recognition.
 
 **Continuity boundary:** This is an individual-character proposal, not a species entry. No species name, elemental affinity, rank, cultivation stage, contract status, age, sex, history or recurring role is established. Do not turn the proposed foot anatomy or behaviour into a universal rule for beasts. The existing beast-affinity proposal establishes that beasts possess affinities and species-specific abilities, but it does not assign this individual any of them.
+
+---
+
+## 14. Species and natural history — working proposal
+
+The opening individual now has a separate species and ecology proposal: **[Opening Beast — Species and Natural History Proposal](OPENING_BEAST_SPECIES_AND_NATURAL_HISTORY_PROPOSAL.md)**.
+
+The recommended working concept is the **Tarnback**, a low-set, broad-footed herbivore associated with damp foothill woodland and seasonally wet margins. Its proposed ordinary human role is short-distance hauling over uneven rural routes. Its broad feet distribute weight across soft ground, but do not make it immune to unstable footing.
+
+The proposal develops habitat, diet, loose-group behaviour, reproduction, domestication, working uses, care needs and ecological limits. It is designed to make the animal coherent as a living species before any elemental expression is assigned.
+
+**Continuity boundary:** Tarnback is a placeholder name and the entire species profile remains unapproved. No affinity, elemental ability, rank, core stage, contract, bond, exact size, lifespan, load limit or canon husbandry rule is established. The opening animal's deliberate caution remains an individual trait, not a universal species rule.
+
+Editorial recommendation: review the species' natural history before designing its affinity. Do not use elemental magic to explain ordinary anatomy or the opening animal's response to uncertain footing.
+
