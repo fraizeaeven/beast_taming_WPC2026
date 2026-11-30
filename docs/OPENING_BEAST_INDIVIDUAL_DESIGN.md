@@ -144,21 +144,24 @@ A credible sequence would be:
 
 The cause can be revealed in the same chapter or later; that timing remains an author decision. Do not require Master Eryn to appear unless the situation genuinely needs her expertise and her role has been established.
 
-## 10. Species context — separate working proposal
+## 10. Species context and approved affinity direction
 
-The individual design now has a companion species proposal: **[Opening Beast — Species and Natural History Proposal](OPENING_BEAST_SPECIES_AND_NATURAL_HISTORY_PROPOSAL.md)**.
+The individual design has a companion species record: **[Opening Beast — Species and Natural History Proposal](OPENING_BEAST_SPECIES_AND_NATURAL_HISTORY_PROPOSAL.md)**.
 
-Its recommended working concept is the **Tarnback**, a sturdy herbivorous beast of damp foothill woodland and seasonally wet margins. The proposal connects broad, flexible feet to weight distribution on soft ground, a generalist plant diet, loose-group behaviour, gradual habituation to handlers and short-distance hauling as its primary human use.
+The author has approved the **Tarnback** species concept and its Earth-affinity-related direction. The working species concept is a sturdy herbivorous beast of damp foothill woodland and seasonally wet margins. Its broad, flexible feet distribute weight on soft ground; its proposed ecology includes a generalist plant diet, loose-group behaviour, gradual habituation to handlers and short-distance hauling as a practical human use.
 
-This is not yet approved species biology. The name, habitat, diet, social pattern, reproduction, domestication and working role remain proposals. The species proposal deliberately leaves elemental affinity, elemental abilities, rank, core development and contract status unresolved.
+The species name remains provisional. Detailed habitat, diet, social pattern, reproduction, domestication and working-role details remain subject to revision. The author has also selected individual aptitude variation and behavioural observation as the direction for identifying Tarnback aptitude.
 
-The opening individual may fit this concept, but its particular cautious temperament remains an individual trait rather than a rule for every member of the species.
+The opening individual's particular cautious temperament remains an individual trait, not a rule for every Tarnback. Its elemental affinity is now established by the species direction, but its personal aptitude, confirmed abilities, rank, core development and contract status remain undecided.
 
-## 10. What remains deliberately undecided
+See **[Universal Beast Elemental-Affinity Mechanism](WORLD_BEAST_ELEMENTAL_AFFINITY_MECHANISM_PROPOSAL.md)** for the working system model. Its mana physiology, manifestation routes, costs and ability-development rules remain proposals.
 
-- Species name and classification.
+## 11. What remains deliberately undecided
+
+- Final species name and classification.
 - Individual name or stable-yard nickname.
-- Elemental affinity.
+- This individual's aptitude and whether it develops a secondary aptitude.
+- Any confirmed elemental ability and its mechanics.
 - Beast rank, cultivation stage and core development.
 - Whether it has a contract, bond or other formal relationship with a tamer.
 - Age, sex, origin, breeding history and previous handlers.
@@ -166,7 +169,7 @@ The opening individual may fit this concept, but its particular cautious tempera
 - Exact route, ground material and nature of the disturbed section.
 - Whether this individual returns later in the novel.
 
-The broad-footed anatomy and temperament are a design proposal, not approved species biology. If a later species design contradicts them, revise the individual rather than silently inventing a universal rule.
+The broad-footed anatomy and temperament remain an individual design proposal. The species concept and Earth-affinity direction are approved, but detailed species biology and this individual's magical capabilities should not be silently promoted from proposal to canon.
 
 ## 11. Author approval checklist
 
