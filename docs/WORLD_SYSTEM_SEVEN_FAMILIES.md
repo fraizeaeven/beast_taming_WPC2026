@@ -13143,3 +13143,623 @@ Potential storylines include:
 22. Which social institutions are genuinely neutral, and who audits them?
 
 **Integration principle:** A believable beast-taming civilisation is sustained by millions of ordinary decisions and forms of work. Bonded tamers matter, but so do non-tamers, handlers, physicians, builders, farmers, merchants, inspectors, teachers and neighbours. Social respect should emerge from contribution, competence, responsibility and trust—not simply from ancestry, cultivation realm or the rarity of a beast.
+
+
+# 36. Beast Taming Law, Governance, Rights and Inter-Family Legal Systems
+
+**Development status:** Proposed shared legal framework. This section establishes a common model for regulating relationships between people, beasts, institutions and the seven transnational families. It is not a claim that every jurisdiction already follows identical laws.
+
+## 36.1 Core principle: law governs relationships, responsibilities and power
+
+Beast-related law must address more than ownership. It governs living creatures, bonded partnerships, custody, professional work, trade, public safety, habitats, cultivation practices, institutional authority and disputes across borders.
+
+The legal system should balance five interests:
+
+1. The safety and legitimate interests of people and communities.
+2. The welfare, agency and biological needs of beasts, taking species and individual capacity into account.
+3. The rights and responsibilities of tamers, handlers, custodians and professionals.
+4. Public interests such as health, ecological stability, trade and infrastructure.
+5. Limits on family, commercial, military and political power.
+
+A beast's legal treatment may vary by jurisdiction and by its demonstrated cognitive and social capacities. However, even where a beast is legally classified as property for some transactions, that classification must not erase minimum welfare duties or permit cruelty, reckless endangerment or unlawful exploitation.
+
+## 36.2 A layered legal order
+
+There is no single world government with universal authority over the seven families. Law operates through overlapping levels:
+
+- **Local law:** Settlement rules, municipal services, public spaces, transport, nuisance, emergency response and local licensing.
+- **Territorial law:** The law of a kingdom, empire, autonomous territory or other recognised jurisdiction.
+- **Family law and charter:** Internal rules governing family membership, branches, ancestral institutions, breeding estates and family-controlled facilities.
+- **Professional regulation:** Standards for licensed handlers, physicians, breeders, appraisers, engineers, instructors and other regulated occupations.
+- **Treaties and inter-family agreements:** Rules accepted by signatory governments, family authorities or recognised institutions.
+- **Neutral institutional rules:** Charters governing markets, academies, registries, arbitration houses and other bodies that operate across borders.
+
+These levels can conflict. A family charter does not automatically override local criminal law, and a treaty does not automatically give a neutral institution authority over every resident. Jurisdiction must be established through recognised legal instruments and the location, parties and subject matter of a dispute.
+
+## 36.3 Jurisdiction and the principle of territorial law
+
+As a default, people and organisations must obey the law of the territory in which they act. Family affiliation may create internal obligations, but it does not grant automatic immunity from local courts or regulators.
+
+Jurisdiction may depend on:
+
+- Where an incident occurred.
+- Where a contract was made or performed.
+- Where a beast is kept, transported or treated.
+- The residence or recognised legal status of the parties.
+- Whether a treaty assigns a particular dispute to an agreed forum.
+- Whether the matter concerns a family's internal constitutional affairs.
+- Whether the conduct has cross-border effects, such as illegal capture or ecological damage.
+
+A visiting tamer cannot claim that a family custom permits conduct prohibited by the host territory. Conversely, local authorities should not seize a visiting beast or interfere with a lawful bond without a valid legal basis and reviewable procedure.
+
+## 36.4 Legal categories for beasts
+
+A single label of ownership is insufficient for every legal purpose. A proposed legal framework recognises distinct categories:
+
+1. **Wild beast:** A member of a free-ranging population not lawfully taken into custody.
+2. **Protected wild beast:** A wild individual or population subject to special conservation or safety restrictions.
+3. **Lawfully held unbonded beast:** An individual in lawful custody, care, breeding or service arrangements.
+4. **Bonded partner:** An individual in a recognised tamer–beast partnership under Section 27.
+5. **Institutional-care beast:** An individual under the responsibility of an academy, clinic, sanctuary, research institution or public authority.
+6. **Working or service beast:** An individual engaged in a defined activity under regulated welfare and safety conditions.
+7. **Rescued or rehabilitating beast:** An individual receiving temporary protection and care, with permanent placement not yet determined.
+8. **Disputed-status beast:** An individual whose capture, custody, identity, bond or legal record is under investigation.
+
+These categories describe legal relationships, not species rank or moral worth. A beast may move between some categories through lawful processes, but a bonded partner cannot be converted into an ordinary sale item by changing a registry label.
+
+## 36.5 Minimum welfare protections
+
+Every jurisdiction should establish minimum protections for beasts under human custody or control. These standards apply regardless of market price, family prestige, Beast Rank or the owner's cultivation realm.
+
+A proposed minimum includes:
+
+- Sufficient species-appropriate food and clean water.
+- Suitable habitat, movement, shelter and environmental conditions.
+- Necessary medical attention and recovery time.
+- Protection from deliberate cruelty, neglect and avoidable suffering.
+- Workloads and training appropriate to age, health and species.
+- Safe transport and handling.
+- Protection from unlawful experimentation and forced breeding.
+- Access to appropriate social, environmental or behavioural needs.
+- A plan for care when the responsible person is absent, incapacitated or deceased.
+
+Standards must account for differences between species. A burrowing beast, an aquatic beast and a high-altitude flyer cannot be assessed against an identical enclosure design. Professional standards should specify measurable requirements where possible and permit evidence-based exceptions for treatment or rescue.
+
+## 36.6 Legal recognition and agency of bonded partners
+
+Section 27 establishes that a bond is a relationship, not ownership. The legal system should reflect that distinction.
+
+A proposed bonded-partner status recognises:
+
+- The tamer's responsibility for lawful conduct and appropriate care.
+- The beast's individual welfare and capacity for acceptance, refusal or distress.
+- The partnership's protected status against ordinary sale or involuntary transfer.
+- The need for appropriate procedures when a bond is disputed, strained or ended.
+- The distinction between partnership records and property or custody records.
+
+The exact legal capacity of a beast to make decisions, give evidence or hold enforceable claims remains a jurisdiction-specific question. A beast's behaviour may be relevant evidence of willingness, distress or refusal, but legal institutions need trained assessors and careful procedures rather than treating every gesture as unambiguous testimony.
+
+## 36.7 Consent, bonding and coercion
+
+No purchase, contract, family order, academy certificate or military command should be treated as proof that a beast has freely accepted a bond.
+
+Prohibited or legally challengeable conduct may include:
+
+- Forcing a bond through threats, injury or deprivation.
+- Concealing material health or behavioural information during a proposed bond.
+- Using illegal techniques to impair a beast's ability to refuse.
+- Falsifying a bond record.
+- Threatening a dependent person to compel a bonding attempt.
+- Treating a failed bond as permission to sell or punish the beast.
+- Forcing a bonded pair to perform a dangerous technique as proof of loyalty.
+
+The law should distinguish deliberate coercion from difficult cases involving rescue, emergency containment, rehabilitation or young beasts whose long-term capacity is not yet clear. Protective custody may be justified in an emergency, but it must not be misrepresented as a permanent bond or a transfer of partnership rights.
+
+## 36.8 Guardianship, custody and stewardship
+
+Legal responsibility for an unbonded beast may arise through custody, guardianship, stewardship, professional service or institutional care. These roles must be recorded clearly.
+
+A custodian is responsible for lawful care and may not assume unrestricted authority to sell, breed, work or relocate the beast. A guardian or steward may be appointed to protect an individual whose needs cannot be met by its current custodian.
+
+Possible safeguards include:
+
+- Written scope and duration of authority.
+- Identification of the responsible institution or person.
+- Care and welfare obligations.
+- Restrictions on sale, breeding, transfer or hazardous work.
+- Independent inspection where risk or vulnerability is high.
+- Review and appeal of a custody decision.
+- Emergency authority that expires unless renewed through proper procedure.
+
+Guardianship is not a route to acquiring a valuable beast through administrative manipulation. The beast's needs and lawful status must remain central.
+
+## 36.9 Sale, transfer, lease and service contracts
+
+Section 33 distinguishes sale, custody, breeding rights, service and partnership. This section proposes the legal safeguards for those transactions.
+
+A valid agreement should disclose, where relevant:
+
+- The parties and their legal capacity.
+- The beast's identity and available records.
+- Known health, welfare and behavioural information.
+- The precise right being transferred or granted.
+- Care obligations, work limits and permitted uses.
+- Duration, payment and termination conditions.
+- Transport and handover arrangements.
+- Remedies for fraud, concealment or breach.
+- Dispute resolution and the applicable jurisdiction.
+
+A sale of lawful custody does not sell a bonded partnership. A lease for work does not grant breeding rights. A breeding agreement does not permit unlimited reproductive use. Contract language must state these distinctions plainly.
+
+## 36.10 Breeding, lineage and reproductive protection
+
+Breeding law should protect the welfare of individual beasts and the long-term health of populations. A breeder's commercial interest does not override medical advice, ecological limits or lawful conservation restrictions.
+
+Proposed requirements include:
+
+- Verified identity and lineage records where available.
+- Disclosure of uncertainty, inherited conditions and known risks.
+- Suitable age and health assessments.
+- Limits on harmful or excessive breeding.
+- Protection against forced reproductive procedures.
+- Independent review for rare or protected lineages.
+- Accurate registration of offspring and transfers.
+- Rules against falsifying species, subspecies, lineage or rarity claims.
+
+A lineage registry records evidence; it does not guarantee the future rank, temperament, affinity, compatibility or evolution of offspring. No breeder may promise a guaranteed bond or a predetermined Beast Rank.
+
+## 36.11 Wild-beast capture, rescue and conservation law
+
+Wild-beast populations are ecological communities, not an unlimited supply of market inventory. Capture rules should reflect population health, migration, breeding cycles, habitat conditions and public safety.
+
+A proposed system distinguishes:
+
+- Lawful capture under a permit.
+- Emergency removal of an immediate threat.
+- Rescue of an injured or displaced individual.
+- Scientific observation without capture.
+- Illegal poaching or trafficking.
+- Conservation relocation under authorised supervision.
+
+Permits may specify species, number, location, season, method, purpose, duration and reporting duties. Protected populations may be subject to a complete capture ban except for carefully reviewed rescue or conservation operations.
+
+A person who rescues a beast does not automatically acquire ownership or bonding rights. Authorities should provide a timely assessment and placement process so rescue does not become a loophole for private capture.
+
+## 36.12 Markets, brokers and consumer protection
+
+Beast markets should be subject to licensing and inspection proportionate to the species and risks involved.
+
+Regulatory duties may include:
+
+- Accurate identity and lineage documentation.
+- Honest disclosure of health and training claims.
+- Safe housing and transport.
+- Separation of wild capture, rescue and lawful breeding records.
+- Transparent fees and contract terms.
+- Records of custody and transfer.
+- Protection against forged permits and stolen beasts.
+- Complaint procedures and independent inspection.
+- Restrictions on misleading claims about bond compatibility, evolution or rank.
+
+A market's licence is not a guarantee that every seller is honest. Buyers should have access to independent appraisers and a clear process for reporting fraud. Market authorities should disclose conflicts of interest where they also operate breeding estates or commercial services.
+
+## 36.13 Professional duties and licensing law
+
+Regulated professionals owe duties appropriate to their role. A licence confirms a defined scope of competence; it does not confer general authority over beasts or people.
+
+Examples:
+
+- **Beast physicians:** Duty of care, informed treatment records, confidentiality and referral where beyond competence.
+- **Handlers:** Safe custody, appropriate equipment, incident reporting and refusal of unlawful instructions.
+- **Breeders:** Welfare, accurate records, disclosure and responsible placement.
+- **Appraisers:** Independence, evidence-based valuation and conflict disclosure.
+- **Mana engineers:** Safe design, maintenance records, testing and hazard warnings.
+- **Instructors:** Competent supervision, fair assessment and protection against coercion.
+- **Expedition leaders:** Risk assessment, lawful permits, participant safety and withdrawal when conditions exceed capacity.
+- **Welfare inspectors:** Impartial investigation, accurate records and protection from improper influence.
+
+Professional misconduct may result in warnings, retraining, supervision, restricted practice, suspension or licence revocation. Serious offences may also lead to civil or criminal proceedings.
+
+## 36.14 Public safety and dangerous-beast regulation
+
+Public safety law should regulate demonstrable risks, not simply labels such as rare, powerful or feared.
+
+Authorities may require additional measures for an individual beast based on evidence such as repeated aggression, uncontrolled mana discharge, hazardous size, disease risk or inability to be safely managed in a particular environment.
+
+Possible measures include:
+
+- Specialist handling requirements.
+- Restricted access to particular public spaces.
+- Secure transport arrangements.
+- Approved habitat standards.
+- Additional training or risk assessments.
+- Temporary emergency restrictions.
+- Periodic review and reassessment.
+
+Restrictions should be proportionate, time-limited where appropriate and open to appeal. A beast should not be permanently labelled dangerous solely because of its species, lineage or owner's family affiliation.
+
+## 36.15 Liability for injury, damage and negligence
+
+Legal responsibility should depend on conduct, foreseeability, control, duty and evidence. The mere fact that a beast caused damage does not answer who is legally responsible.
+
+Potential responsible parties may include:
+
+- A custodian who knowingly neglected basic safeguards.
+- A handler who used unsafe methods.
+- An employer who imposed unreasonable workloads or hazardous conditions.
+- A manufacturer whose defective equipment caused an incident.
+- An institution that ignored inspection findings.
+- A tamer who deliberately directed unlawful harm.
+- A public authority that negligently failed to maintain a regulated facility.
+
+The beast itself should not automatically be treated as a criminal actor. Where an incident arises from distress, illness, environmental disruption or an unpredictable reaction, the response should prioritise safety, treatment and prevention while investigating human and institutional responsibility.
+
+Civil remedies may include compensation, repair, medical costs, replacement of damaged infrastructure, rehabilitation expenses and corrective orders. Criminal sanctions should be reserved for conduct meeting the jurisdiction's defined offence standards.
+
+## 36.16 Beast-related offences
+
+A shared model of offences may include:
+
+- Cruelty, neglect and deliberate injury.
+- Illegal capture, poaching and trafficking.
+- Theft or unlawful concealment of a beast.
+- Fraudulent sale, lineage or rank documentation.
+- Coercive bonding and unlawful interference with a partnership.
+- Unlicensed hazardous breeding or experimentation.
+- Deliberate release of a dangerous beast in a public area.
+- Illegal use of beasts to intimidate, assault or destroy property.
+- Falsification of health, transport or quarantine records.
+- Obstruction or bribery of inspectors and appraisers.
+- Illegal trade in protected species or restricted biological materials.
+- Reckless operation of facilities or mana equipment.
+
+Offence definitions must be precise enough to distinguish deliberate misconduct from accidents, reasonable emergency action, honest error and unavoidable harm. Penalties should reflect severity, intent, repeated conduct, harm, cooperation and the possibility of rehabilitation.
+
+## 36.17 Investigation, evidence and procedural fairness
+
+Beast-related disputes can involve technical evidence, uncertain species identification, mana traces, behavioural assessment, medical records and conflicting witness accounts.
+
+A fair investigation should:
+
+1. Secure the scene and prevent further harm.
+2. Arrange suitable care for injured people and beasts.
+3. Preserve physical, documentary and mana-related evidence.
+4. Record the condition of equipment and facilities.
+5. Obtain qualified assessments within the relevant professional scope.
+6. Interview witnesses without coercion.
+7. Disclose conflicts of interest.
+8. Distinguish verified facts from inference and speculation.
+9. Give affected parties an opportunity to respond.
+10. Produce a reasoned decision subject to review or appeal.
+
+A beast's behaviour may contribute to the evidence, but assessors must consider species characteristics, stress, injury, unfamiliar environments and prior handling. No single observation should automatically be treated as a complete account of intent.
+
+## 36.18 Courts, tribunals and alternative dispute resolution
+
+Different disputes require different forums. A local nuisance complaint should not require the same court process as a cross-family treaty dispute or a serious trafficking prosecution.
+
+Possible institutions include:
+
+- Municipal Beast and Public Safety Offices.
+- Territorial civil and criminal courts.
+- Professional licensing tribunals.
+- Independent Beast Welfare Tribunal.
+- Market and Trade Arbitration Houses.
+- Conservation and Habitat Review Boards.
+- Treaty Arbitration Chambers.
+- Family internal tribunals for matters within a lawful family charter.
+
+Alternative dispute resolution may be useful for commercial contracts, professional disagreements and custody arrangements. It must not be used to pressure a vulnerable party into abandoning a serious cruelty complaint or to conceal criminal conduct.
+
+## 36.19 Remedies, penalties and rehabilitation
+
+The legal system should use remedies that address harm and reduce recurrence.
+
+Possible remedies include:
+
+- Restitution and compensation.
+- Medical treatment and rehabilitation funding.
+- Corrective training or supervised practice.
+- Mandatory facility improvements.
+- Restrictions on custody, breeding or professional work.
+- Temporary protective placement.
+- Licence suspension or revocation.
+- Fines and confiscation of unlawfully obtained proceeds.
+- Community service or conservation obligations where appropriate.
+- Criminal penalties for serious intentional offences.
+
+Confiscation should not mean automatic destruction or indefinite neglect. Authorities taking custody of a beast become responsible for its welfare and must arrange suitable care, review and lawful placement.
+
+## 36.20 Emergency powers and temporary protective orders
+
+Authorities may need to act quickly when a beast is injured, a facility is failing, a disease outbreak occurs or an immediate public threat exists.
+
+Emergency powers should specify:
+
+- The legal trigger for intervention.
+- Which officials may act.
+- The permitted scope and duration.
+- The minimum necessary force or restriction.
+- Care obligations for affected beasts.
+- Required records and notification.
+- Independent review after the emergency.
+- Compensation or remedy for unlawful action.
+- A clear process for restoring ordinary custody and civil authority.
+
+Emergency custody is not a permanent transfer of ownership or a bond. An authority must not use an emergency declaration to seize a valuable beast for private, political or military advantage.
+
+## 36.21 Military and security use of beasts
+
+Military and security institutions may use beasts under specialised law, but service does not erase welfare, professional or command accountability.
+
+Legal safeguards should include:
+
+- Lawful authorisation and defined mission scope.
+- Qualified handlers and appropriate command responsibility.
+- Species-appropriate workload, equipment and recovery.
+- Medical and rehabilitation support.
+- Records of injury, death, loss and reassignment.
+- Prohibitions on unlawful attacks and deliberate cruelty.
+- Independent review of serious incidents.
+- Rules for retirement, post-service care and transfer.
+- Protection against forced bonding and unlawful recruitment.
+
+A military commander may issue lawful operational orders to personnel, but cannot claim unlimited ownership of a bonded partner. The established Dark military partnership levels and rank structure remain specific to Dark; other families may use their own military standards.
+
+## 36.22 Surveillance, detection and privacy
+
+Beasts may have sensory abilities useful for locating people, detecting substances, tracking movement or observing an area. These abilities create privacy and abuse risks.
+
+A proposed legal framework should distinguish:
+
+- Public safety detection under lawful authority.
+- Search and rescue.
+- Private security on controlled premises.
+- Commercial tracking with valid consent.
+- Covert surveillance of private persons.
+- Political intimidation or unlawful monitoring.
+
+Authorities should define when warrants, consent, notification or independent oversight are required. Evidence obtained through unlawful surveillance may be restricted or excluded under local procedure. A beast's natural sensory ability does not give its handler unrestricted authority to intrude into private spaces.
+
+## 36.23 Cross-border recognition and conflicts of law
+
+A tamer and beast may travel through territories with different legal definitions, permits and professional standards. Cross-border recognition can reduce arbitrary interference while preserving local authority.
+
+A treaty or recognition agreement may cover:
+
+- Identity and bond-record verification.
+- Health, quarantine and transport documentation.
+- Recognition of professional licences.
+- Lawful custody and service contracts.
+- Protected-species restrictions.
+- Emergency assistance and temporary care.
+- Evidence sharing in trafficking or fraud investigations.
+- Return or placement of rescued or stolen beasts.
+- Enforcement of civil judgments and arbitration awards.
+
+Recognition should not force a territory to accept a practice that violates its fundamental welfare or public-safety law. Disputes over recognition should be handled through a defined review process rather than unilateral seizure.
+
+## 36.24 Neutral registries and shared legal infrastructure
+
+Neutral institutions can maintain records and standards across borders, but they must not become an unelected world government.
+
+Possible institutions include:
+
+- **Inter-Family Beast Identity Registry:** Verifies identity and record provenance without claiming ownership.
+- **Treaty and Arbitration Houses:** Administer agreed procedures for cross-border disputes.
+- **Independent Beast Welfare Commission:** Publishes model standards and conducts authorised reviews.
+- **Professional Credentials Exchange:** Verifies licences and disciplinary status within agreed privacy limits.
+- **Protected Lineage and Habitat Register:** Records conservation restrictions and evidence-based lineage information.
+- **Cross-Border Incident Clearinghouse:** Coordinates notifications and evidence preservation for serious incidents.
+
+Each institution needs a charter defining membership, funding, access, audit, data protection, appeal and limits of authority. Neutrality is a governance goal requiring scrutiny, not a label that guarantees impartiality.
+
+## 36.25 Records, privacy and data protection
+
+Beast and tamer records can contain sensitive medical, financial, location, family and partnership information. Data collection must have a lawful purpose and appropriate access controls.
+
+A record system should distinguish:
+
+- Public identity and permit information.
+- Restricted health and treatment records.
+- Private bond and compatibility assessments.
+- Commercial contracts and valuation records.
+- Protected conservation and habitat data.
+- Law-enforcement evidence.
+- Professional licensing and disciplinary records.
+
+Access should be limited to people with a defined legal need. Records must be corrected when errors are established, while preserving an auditable history of changes. Public registries should not reveal a beast's precise location or a vulnerable person's private information without a valid reason.
+
+## 36.26 The seven families' legal traditions
+
+The following are proposed tendencies, not claims that each family has one uniform legal culture. Local governments and branches may adopt different laws.
+
+- **Dark — Eternal Abyss Clan:** Its ancestral territory may rely on the Patriarch and Abyssal Council's established division of authority, with military oversight under the Council and civilian accountability through existing institutions. Its legal tradition may emphasise defensive security, institutional restraint, recovery obligations and protection against external coercion. The Council's authority remains bounded by the territory's governing arrangements.
+- **Earth — Mountain Throne Clan:** Mountain jurisdictions may place strong emphasis on land, mines, structural safety, tunnels, water sources, worksite liability and long-term stewardship. Geological and public-works inspectors may hold substantial evidentiary authority, subject to appeal and independence safeguards.
+- **Wind — Heavenly Sky Clan:** Wind jurisdictions may prioritise route rights, aerial safety, courier standards, migration corridors, weather hazards and freedom of movement. Disputes may arise when private route control conflicts with public access or information security.
+- **Lightning — Thunder Sovereign Clan:** Lightning jurisdictions may emphasise technical standards, instrument reliability, mana-system safety, experimental permits, evidence integrity and audit trails. Specialist expertise should not place technical regulators beyond judicial scrutiny.
+- **Light — Sacred Dawn Clan:** Light jurisdictions may emphasise sanctuary protections, medical ethics, public relief, archival integrity, mediation and restoration. Their institutions must remain accountable; moral language cannot replace due process. The extent of present-day knowledge within Light about the betrayal of Dark remains unresolved.
+- **Fire — Crimson Flame Clan:** Fire jurisdictions may emphasise industrial safety, labour protection, foundry standards, hazardous materials, fire prevention, reconstruction and emergency response. Production targets cannot excuse unsafe working conditions or beast exploitation.
+- **Water — Azure Tide Clan:** Water jurisdictions may emphasise harbour law, navigation, fisheries, water rights, watershed protection, aquatic habitats and cross-border shipping. Commercial access must be balanced against public water rights and ecological obligations.
+
+## 36.27 Inter-family treaties and the Sixfold Accord legacy
+
+The historical Sixfold Accord and the betrayal of Dark must be distinguished from modern legal arrangements. The six-family alliance is not automatically a permanent unified government, and its historical actions do not prove that every present-day citizen supports them.
+
+Modern treaties may address practical shared interests:
+
+- Anti-poaching and trafficking cooperation.
+- Recognition of health and transport documents.
+- Shared disease response.
+- Migration corridor protection.
+- Cross-border rescue and disaster relief.
+- Market fraud and stolen-beast investigations.
+- Professional credential recognition.
+- Neutral arbitration and evidence exchange.
+- Rules for military transit and emergency assistance.
+
+Treaties should identify signatories, scope, duration, enforcement, withdrawal and dispute procedures. A treaty signed by a family authority does not automatically bind every independent kingdom unless that kingdom has accepted the relevant obligations.
+
+The legal history of the betrayal remains a potential source of contested claims, suppressed records, reparations demands and diplomatic tension. The exact knowledge held by present-day Light institutions and individuals remains unresolved and should not be generalised.
+
+## 36.28 Treaty enforcement and sanctions
+
+Treaties need credible but limited enforcement mechanisms. Possible measures include:
+
+- Formal notice and consultation.
+- Independent fact-finding.
+- Mediation and arbitration.
+- Temporary suspension of specific treaty privileges.
+- Targeted restrictions on named officials or organisations.
+- Compensation and restoration orders.
+- Coordinated action against trafficking networks.
+- Suspension or withdrawal under the treaty's own terms.
+
+Collective punishment of ordinary residents should not be the default response to a government's breach. Sanctions should be proportionate, reviewable and designed to avoid unnecessary harm to civilians and dependent beasts.
+
+## 36.29 Corruption, political influence and institutional capture
+
+Beast law creates opportunities for powerful interests to manipulate permits, registries, markets, courts and enforcement agencies.
+
+Possible forms of corruption include:
+
+- Bribes to overlook illegal capture.
+- False lineage or health documents.
+- Selective enforcement against rival branches.
+- Political seizure disguised as emergency custody.
+- Market inspectors protecting favoured breeders.
+- Courts pressured to ignore a wealthy tamer's misconduct.
+- Military institutions hiding unlawful beast use.
+- Conservation rules manipulated to eliminate commercial competitors.
+- Neutral registries altering records under political pressure.
+
+Safeguards may include independent audits, public decisions with privacy protections, protected whistleblowing, conflict disclosures, external review, rotation of inspectors and meaningful penalties for official misconduct.
+
+## 36.30 Legal status of family branches and transnational authority
+
+The seven families are transnational powers, but their branches operate in territories with different governments and laws. Family identity does not automatically create sovereign jurisdiction over every member or resident.
+
+A branch may exercise authority over internal membership, property, education or family institutions where local law permits. It cannot automatically:
+
+- Override territorial criminal law.
+- Detain residents without lawful authority.
+- Exempt its businesses from ordinary regulation.
+- Claim public land by ancestry alone.
+- Impose family discipline on non-members.
+- Remove a beast from a lawful custodian without due process.
+- Use family military forces as unrestricted domestic police.
+
+Branch charters should identify the scope of internal authority and the mechanisms for resolving conflicts with territorial governments.
+
+## 36.31 Law, class and unequal access to justice
+
+Formal equality does not guarantee equal access to legal protection. Wealthy families may afford specialist advocates, expert witnesses and political influence, while rural residents may struggle to travel to a court or obtain independent assessment.
+
+Possible safeguards include:
+
+- Legal aid for serious welfare and custody cases.
+- Regional complaint offices.
+- Mobile inspection and mediation teams.
+- Independent expert panels.
+- Fee limits or public funding for essential assessments.
+- Translation and accessibility support.
+- Protection against retaliation for reporting misconduct.
+- Publication of anonymised enforcement statistics.
+- Appeals outside the institution whose decision is challenged.
+
+A person should not lose a valid complaint merely because the opposing party owns a rare beast, holds a prestigious title or commands a powerful military unit.
+
+## 36.32 Legal education and public awareness
+
+Law is effective only when ordinary people can understand it. Public education may be provided through schools, markets, guilds, clinics, settlement offices and professional associations.
+
+Basic public guidance should explain:
+
+- Safe interaction with unfamiliar beasts.
+- How to report neglect, trafficking or dangerous conduct.
+- The difference between custody and bonding.
+- What permits are required for capture or transport.
+- How to verify a professional licence or market record.
+- Where to obtain emergency care.
+- How to resolve a dispute or challenge an official decision.
+- The rights and duties attached to working with a beast.
+
+Professional legal education should be available to inspectors, handlers, physicians, merchants, expedition leaders and military personnel. Specialist rules should be accessible to the people expected to follow them.
+
+## 36.33 Model legal case studies
+
+These examples illustrate how the proposed system might work; they do not establish final judicial precedents.
+
+- **Disputed market sale:** A buyer discovers that a beast's lineage document was falsified. The market authority preserves records, an independent appraiser reviews the evidence and a court determines remedies without treating the beast as a defective object.
+- **Bond coercion allegation:** A beast repeatedly refuses a proposed bond after being deprived of food. Authorities investigate coercion, arrange care and assess the responsible person's conduct. No purchase contract can validate the attempted bond.
+- **Cross-border rescue:** A migrating beast is injured near a border. Local rescuers provide treatment, notify the relevant authorities and use treaty procedures to determine long-term placement without automatically granting ownership to the rescuer.
+- **Industrial accident:** A working beast is injured by a failed mana regulator. Investigators examine equipment maintenance, employer instructions, handler training and inspection records before assigning liability.
+- **Military emergency:** A commander orders a bonded pair into a mission beyond its approved capacity. The incident is reviewed under military law and welfare standards; rank does not erase responsibility.
+- **Protected habitat dispute:** A mining company receives a permit near a migration corridor. Conservation authorities, local residents and the company present evidence before an independent review body.
+- **Unlawful seizure:** An official claims emergency powers to confiscate a rare beast for a private patron. The custody order is challenged, records are audited and the official faces disciplinary or criminal proceedings if misconduct is proven.
+- **Professional negligence:** A licensed physician fails to refer a case beyond their competence. The professional board reviews the standard of care and the court considers any resulting harm.
+- **Privacy dispute:** A security firm uses a detection beast to monitor private residences without lawful authority. The affected residents challenge the surveillance and the evidence is reviewed under local privacy law.
+
+## 36.34 Story opportunities
+
+- A neutral tribunal must decide whether an old treaty was signed under coercion.
+- A rural handler challenges a family estate whose influence has protected repeated welfare violations.
+- A registry discovers that a famous lineage record was altered generations ago.
+- A branch leader claims family jurisdiction over a beast in a foreign territory.
+- A Light archivist finds evidence relevant to the betrayal of Dark, but publication could endanger witnesses.
+- A Dark representative demands recognition of a historical legal injury while other families dispute the tribunal's authority.
+- A military unit attempts to classify a bonded beast as equipment to avoid welfare obligations.
+- A poor village wins a case against a wealthy transport company after a preventable accident.
+- A treaty designed to protect migration corridors threatens a profitable mining operation.
+- A court must decide how to hear evidence from a beast whose behaviour is central to a dispute.
+- An inspector refuses a bribe and becomes the target of political retaliation.
+- A rescued beast's status is disputed by a sanctuary, a breeder and a family branch.
+- A public emergency exposes the danger of allowing one institution to control both enforcement and appeals.
+- A cross-family legal team builds a precedent that protects independent professionals from guild monopolies.
+
+## 36.35 Integration rules with existing systems
+
+- **Section 21:** The seven families remain transnational powers without a single central world government; legal authority is layered and jurisdiction-specific.
+- **Section 22:** Core Realm does not grant legal immunity or superior rights.
+- **Section 23:** Species biology and individual welfare inform legal standards.
+- **Section 24:** Beast Rank is not a legal status, proof of guilt or automatic basis for seizure.
+- **Section 25:** Species and lineage claims require evidence; registries must preserve uncertainty and provenance.
+- **Section 26:** Techniques and abilities may create safety duties, but their lawful use depends on context, training and applicable law.
+- **Section 27:** Bonding is a relationship, not ownership; consent, separation and death require appropriate safeguards.
+- **Section 28:** Human aptitude does not determine legal worth or entitlement.
+- **Section 29:** Cultivation practices remain subject to safety, medical and professional standards.
+- **Section 30:** Core damage and failed breakthroughs require care and fair treatment, not automatic punishment or exclusion.
+- **Section 31:** Mana resource extraction, trade and access remain subject to labour, environmental and public safety law.
+- **Section 32:** Professional credentials define scope and accountability.
+- **Section 33:** Sale, custody, breeding rights and service contracts are distinct legal relationships.
+- **Section 34:** Academies must respect student rights, beast welfare, fair examinations and credential integrity.
+- **Section 35:** Civilian work, public services and social mobility depend on accessible and enforceable legal protections.
+
+## 36.36 Decisions still required before the legal framework becomes canon
+
+1. What minimum legal protections for beasts are shared across all seven families?
+2. Which species or individuals may qualify for a distinct legal personhood or limited legal agency status?
+3. Who may represent a beast's interests in court or administrative proceedings?
+4. What is the minimum legal age and consent standard for bonding?
+5. Which authority records and verifies bonded partnerships?
+6. What procedures govern bond dissolution, separation and disputes?
+7. Which offences are recognised by every signatory to the principal treaties?
+8. What legal protections apply to wild populations and migration corridors?
+9. Which body issues capture, breeding, transport and hazardous-work permits?
+10. How are professional licences recognised across family borders?
+11. Which neutral institutions have binding authority, and which only provide advice or records?
+12. What courts hear disputes involving multiple jurisdictions?
+13. How are emergency custody orders reviewed and ended?
+14. What liability standard applies when a beast causes injury without clear human negligence?
+15. Which forms of surveillance by detection beasts require warrants or consent?
+16. What legal aid is available to poor residents and independent professionals?
+17. What sanctions may be imposed for treaty violations without punishing ordinary civilians?
+18. How are family charters reconciled with territorial sovereignty?
+19. What limits apply to military custody, requisition and deployment of beasts?
+20. Which records are public, restricted or confidential?
+21. How are historical claims arising from the betrayal of Dark heard and remedied?
+22. What present-day Light institutions know about the betrayal, and who is authorised to disclose that history?
+23. Which legal traditions are common to the world, and which remain regional?
+24. What is the final structure and authority of the proposed neutral Beast Welfare Commission and Treaty Arbitration Chambers?
+
+**Integration principle:** Law should protect people, beasts and communities without granting unchecked authority to families, markets, guilds, armies or neutral institutions. A coherent legal order distinguishes ownership from partnership, custody from consent, rank from legal worth and emergency protection from permanent seizure. Its legitimacy depends on evidence, fair procedure, enforceable duties, independent review and accountability across borders.
