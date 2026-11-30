@@ -8396,3 +8396,413 @@ These conflicts reinforce the central idea that beasts are living participants i
 15. What are the definitive life stages, lifespans, reproductive cycles and habitat requirements for each named species?
 
 **Integration principle:** Taxonomy identifies the creature; lineage records inherited history; affinity describes mana interaction; physical maturity describes life stage; Core Realm describes mana development; Beast Rank describes demonstrated capability; evolutionary status records transformation; and threat rating describes situational danger. These are complementary records, never substitutes for one another.
+
+
+# 26. Beast Abilities, Skills and Technique System
+
+**Status: Proposed shared framework.** This section defines how a beast's natural capabilities, learned skills and deliberate mana techniques are recorded, trained and used. It builds on the proposed universal cultivation realms, beast development framework, Beast Rank ladder and seven-family taxonomy. It does not finalise every species' individual move list or make the proposed systems canon without author approval.
+
+## 26.1 Core principle: potential, skill and execution are different
+
+A beast's power is not one undivided statistic. A useful record separates three layers:
+
+1. **Natural ability:** A capability arising from the beast's species, lineage, anatomy, senses, instincts or mana physiology. It may appear without formal instruction, although maturity and practice can affect control.
+2. **Learned skill:** A repeatable behaviour developed through experience, conditioning, social learning or deliberate training. It may be physical, sensory, defensive, cooperative or practical.
+3. **Mana technique:** A deliberately executed pattern that organises the beast's mana into a specific effect. It requires control, energy, timing and a suitable physical or mana structure.
+
+A fourth layer is **partnership technique**: a coordinated action that depends on a tamer and beast combining their separate abilities or mana patterns. It is not simply a beast technique made stronger by standing beside a tamer.
+
+A creature may have an extraordinary natural ability but poor control. Another may have modest natural output yet become exceptionally effective through refined skills and reliable techniques. The system must allow both to matter.
+
+## 26.2 The five-part ability record
+
+Every important ability should be described through five fields:
+
+| Field | Question answered |
+|---|---|
+| Source | Is it natural, learned, mana-based or partnership-based? |
+| Effect | What does it actually do, and what does it not do? |
+| Conditions | What range, environment, preparation or target conditions are required? |
+| Cost | What mana, stamina, time, focus, recovery or risk does it consume? |
+| Counterplay | How can it be avoided, resisted, interrupted, redirected or outlasted? |
+
+An ability without limits is not a usable worldbuilding rule. An ability without counterplay risks making encounters arbitrary. A record should distinguish confirmed effects from rumours, legends and untested claims.
+
+## 26.3 Ability categories
+
+Recommended broad categories:
+
+- **Physical:** Strength, speed, jumping, flight, swimming, burrowing, climbing, armour, claws, horns, bite and impact.
+- **Sensory:** Sight, hearing, scent, vibration detection, mana perception, navigation, tracking and environmental awareness.
+- **Biological:** Heat regulation, toxin production, venom, camouflage, regeneration within biological limits, filtration, pressure tolerance and specialised digestion.
+- **Elemental:** Fire, water, earth, wind, lightning, light or dark-aligned mana interactions.
+- **Defensive:** Barriers, armour reinforcement, evasion, concealment, resistance and protective positioning.
+- **Control and disruption:** Restraint, terrain alteration, interference, displacement, suppression and interruption.
+- **Support:** Detection, rescue, healing assistance, transport, communication, environmental stabilisation and resource gathering.
+- **Social and cooperative:** Pack coordination, herd signalling, warning calls, role distribution and cooperation with other beasts.
+
+These categories describe function, not a hierarchy. Support and sensory abilities can be decisive without dealing direct damage.
+
+## 26.4 Natural abilities: species traits and individual variation
+
+A species profile should list common natural abilities, their normal limits and known variations. It must not imply that every individual has identical output or temperament.
+
+For each natural ability, record:
+- Whether it is universal, common, occasional or exceptional within the species.
+- Whether it appears at birth, during juvenile development or only after maturity.
+- Whether it is physical, sensory, biological or mana-mediated.
+- Its normal operating range and duration.
+- Whether it requires a particular habitat, diet or environmental condition.
+- Known health costs or vulnerabilities.
+- Whether training improves strength, accuracy, efficiency or only reliability.
+
+Natural ability is not the same as a technique. A Gale Falcon's ability to fly is a natural capacity; a trained aerial braking manoeuvre is a learned skill; a controlled wind blade is a mana technique if it deliberately shapes mana into that effect.
+
+## 26.5 Learned skills: training without artificial evolution
+
+Skills are repeatable behaviours developed through learning. They may be acquired through:
+- Observation of parents, pack members or other experienced beasts.
+- Play and exploration during healthy development.
+- Guided conditioning by a tamer or specialist handler.
+- Repeated practice with appropriate rest and positive reinforcement.
+- Cooperative work with other beasts.
+- Environmental experience, such as navigating currents or reading storm patterns.
+
+A learned skill does not automatically change species, lineage, Beast Rank or Core Realm. It may improve a beast's practical performance and contribute to a later assessment, but training cannot erase biological limits.
+
+Skills should be described with proficiency rather than a universal numeric level. Suggested descriptors are **Untrained**, **Developing**, **Reliable**, **Refined** and **Exceptional**. These are observational labels, not cultivation realms or military ranks.
+
+Training should account for the species' cognitive abilities, communication style, age, health and preferences. A beast should not be assumed to learn in the same way as a human.
+
+## 26.6 Mana techniques: structured use of a beast's core
+
+A mana technique is a deliberate pattern of mana circulation and release that produces a repeatable effect.
+
+A technique generally requires:
+1. A suitable mana capability or affinity.
+2. Sufficient core development for the intended output.
+3. A stable pattern the beast can reproduce.
+4. Physical or sensory coordination appropriate to the technique.
+5. Practice under safe conditions.
+6. Recovery time appropriate to its cost.
+
+Techniques may be inherited as a natural pattern, discovered independently, taught through demonstration, developed by a family academy or adapted from a tamer's instruction. The source should be recorded when known.
+
+A technique is not automatically available because a beast has a matching elemental affinity. Affinity indicates compatibility, not mastery. A fire-affinity beast may be unable to shape a precise flame projectile; a water-affinity beast may excel at pressure control rather than producing large waves.
+
+## 26.7 Technique classifications by function
+
+Recommended technique classes:
+
+| Class | Purpose | Typical examples |
+|---|---|---|
+| Offensive | Cause controlled damage or force an opponent to move | Charge, claw arc, flame burst, pressure jet |
+| Defensive | Reduce or redirect incoming harm | Shell brace, wind deflection, earthen guard |
+| Mobility | Change position or movement pattern | Burst dash, current ride, aerial dive |
+| Control | Restrict movement or shape the engagement | Root snare, water binding, gust wall |
+| Detection | Reveal, track or interpret information | Mana pulse, scent sweep, vibration map |
+| Support | Protect, recover or assist allies | Stabilising warmth, rescue lift, cleansing support |
+| Environmental | Interact with terrain or local conditions | Tunnel shaping, mist screen, controlled heat |
+| Cooperative | Coordinate with another beast or tamer | Pack pincer, relay signal, paired barrier |
+
+A technique can belong to more than one class, but its primary function should be stated to avoid confusing its purpose.
+
+## 26.8 Technique complexity and mastery
+
+Do not equate technique complexity with destructive output. A subtle detection pattern may require more precision than a broad blast.
+
+Recommended mastery descriptors:
+- **Observed:** The beast can reproduce the action inconsistently or only under narrow conditions.
+- **Practised:** The beast can perform it in controlled circumstances.
+- **Reliable:** The beast can execute it repeatedly under ordinary operational pressure.
+- **Refined:** The beast uses less waste, better timing or more precise control.
+- **Adaptive:** The beast can alter the pattern in response to changing conditions without losing stability.
+
+These descriptors apply to a particular technique, not the beast as a whole. A beast can have an adaptive defensive technique and only a practised offensive one.
+
+Mastery should be evidenced through repeatable performance, not a single dramatic demonstration.
+
+## 26.9 Technique costs, fatigue and recovery
+
+Every significant technique should have a cost profile. Relevant costs include:
+- Mana consumed from the beast's own core.
+- Physical stamina and muscular strain.
+- Heat, cold, pressure or other physiological stress.
+- Concentration and sensory overload.
+- Temporary reduction in mobility or defence.
+- Recovery time and increased vulnerability after use.
+- Environmental damage or collateral risk.
+- Long-term harm if repeatedly used beyond safe limits.
+
+A technique that consumes little mana may still be physically exhausting. A technique with modest immediate cost may cause cumulative injury if repeated too often.
+
+Recovery is species-specific. A flying beast may need wing rest; an aquatic beast may require suitable water quality and oxygenation; a heat-adapted creature may still need cooling and hydration. A tamer cannot simply restore every cost by transferring mana.
+
+## 26.10 Range, duration, precision and area
+
+Technique descriptions should specify their operating envelope:
+- **Range:** Contact, close, medium, long or specialised environmental range.
+- **Duration:** Instant, brief, sustained or maintained through repeated effort.
+- **Area:** Single target, narrow path, local zone or broad area.
+- **Precision:** Fine, directional, approximate or indiscriminate.
+- **Reliability:** Stable, conditional or highly dependent on the environment.
+- **Interruption:** Whether movement, injury, distraction or counter-techniques can break execution.
+
+Broad-area techniques should usually sacrifice at least one of precision, efficiency, duration or control. Long-range techniques may require clear line of sight, sensory information, a prepared route or an environmental medium.
+
+These are not arbitrary game statistics. They are practical fields for making the limits of an ability understandable to readers.
+
+## 26.11 Elemental technique principles across the seven families
+
+Elemental names describe broad mana interactions. They do not grant unrestricted control over the natural element.
+
+| Element | Common technique principles | Important limits |
+|---|---|---|
+| Fire | Heat transfer, ignition, controlled flame, thermal pressure and combustion support | Fuel, oxygen, heat tolerance, smoke, collateral fire and cooling |
+| Water | Flow redirection, pressure, currents, mist, filtration and aquatic movement | Available water, volume, pressure, contamination and environmental impact |
+| Earth | Ground shaping, compaction, stone reinforcement, vibration and anchoring | Material composition, mass, structural stability and time to alter terrain |
+| Wind | Airflow, lift, drag, sound carriage, deflection and pressure differences | Weather, available space, turbulence, precision and stamina |
+| Lightning | Electrical discharge, conduction, sensing, rapid energy transfer and interruption | Conductivity, grounding, insulation, range, control and nervous-system stress |
+| Light | Illumination, signalling, perception support, focused radiant effects and limited cleansing interactions | Line of sight, energy cost, glare, material interaction and no automatic moral or healing effect |
+| Dark | Concealment, mana interference, absorption or suppression in limited conditions, counterbalance and specialised harmonisation | Cannot erase all other elements, create absolute nullification or bypass every defence |
+
+A beast's affinity may express one principle strongly and another poorly. Two creatures of the same species may develop different techniques according to individual aptitude and training.
+
+## 26.12 Species examples: natural ability versus skill versus technique
+
+The following examples illustrate the distinction. They do not establish exclusive moves or fixed power levels for every individual.
+
+| Species | Natural ability | Learned skill | Possible mana technique |
+|---|---|---|---|
+| Flame Wolf | Heat tolerance and pack coordination | Silent flanking with packmates | Short-range controlled flame arc |
+| Ironback Turtle | Armoured shell and stable low centre of gravity | Bracing to protect a partner | Earth-reinforced shell guard |
+| Gale Falcon | Flight and aerial vision | Route circling and signal response | Narrow wind-assisted dive |
+| Thunder Lynx | Rapid movement and directional discharge | Timing an approach between openings | Focused electrical pounce |
+| Dawn Deer | Sensitive perception and restorative support traits | Guiding an injured creature to safety | Limited stabilising light pulse |
+| River Serpent | Aquatic movement and current awareness | Navigating difficult river channels | Directed pressure stream |
+| Rock Boar | Powerful charge and sure footing | Controlled pushing and quarry manoeuvres | Short ground-shock impact |
+
+The examples should be expanded only when species biology, technique costs and counterplay are understood.
+
+## 26.13 Technique acquisition and teaching
+
+Techniques can be acquired through different routes:
+- **Instinctive emergence:** A natural pattern becomes usable as the beast matures.
+- **Observation:** The beast learns by watching another creature.
+- **Guided training:** A tamer or specialist helps shape a safe repeatable action.
+- **Family tradition:** A breeding community preserves a technique through generations of teaching.
+- **Independent discovery:** An individual develops a new method through experimentation.
+- **Partnership development:** A tamer and beast discover a coordinated pattern neither could perform alone.
+
+A technique's origin does not determine its quality. An inherited technique may be poorly suited to an individual; a newly discovered one may be exceptionally efficient.
+
+Teaching must be species-aware. A technique developed for one lineage may be unsafe or physically impossible for another, even if both share an elemental affinity.
+
+## 26.14 Partnership techniques: two individuals, coordinated execution
+
+A partnership technique is a coordinated action requiring the tamer and bonded beast to contribute distinct capabilities.
+
+Possible structures:
+- **Tamer-guided:** The tamer provides timing, direction or a stabilising mana pattern while the beast performs the primary action.
+- **Beast-led:** The beast initiates an action and the tamer supports, protects or extends its effect.
+- **Alternating:** Tamer and beast perform separate actions in a planned sequence.
+- **Simultaneous:** Both execute compatible patterns at the same time.
+- **Environmental:** One partner prepares terrain or conditions that allow the other to act effectively.
+
+A partnership technique requires communication, trust, timing and compatible mana control. It cannot be forced into existence simply because both partners have high Core Realms.
+
+The tamer and beast retain separate cores and individual agency. A partnership does not merge their cultivation realms or allow one partner to spend the other's mana without consequence.
+
+## 26.15 Partnership strain and the weakest essential link
+
+The safe execution of a demanding partnership technique depends on every essential component.
+
+The limiting factor may be:
+- The lower available mana reserve.
+- Poor timing or communication.
+- Insufficient technique mastery.
+- A physical limitation or injury.
+- An incompatible mana pattern.
+- Environmental conditions.
+- Emotional distress or loss of trust.
+- The inability of one partner to sustain the technique's duration.
+
+The weakest essential link limits reliable execution, but it is not always the partner with the lower Core Realm. A technically skilled lower-realm partner may contribute more safely than a higher-realm partner with poor control.
+
+A failed partnership technique may cause mana backlash, loss of balance, temporary sensory disruption, physical injury or separation of the partners. Severe outcomes should be possible but not inevitable; the risk depends on the technique and circumstances.
+
+## 26.16 Combined techniques with multiple beasts
+
+Teams may coordinate several beasts without creating a permanent merged entity.
+
+Examples include:
+- A scout identifies a target, a control beast restricts its route and a defender protects the team.
+- A wind beast carries signals while a lightning beast relays a controlled discharge through a prepared instrument.
+- An earth beast stabilises a damaged structure while a water beast manages flooding.
+- Several Flame Wolves coordinate a pack manoeuvre through learned signals rather than a single shared consciousness.
+
+Multi-beast techniques require clear roles, communication, spacing, compatible timing and contingency plans. More participants create more possible contributions but also more failure points.
+
+A team technique should not be described as a simple multiplication of each participant's power. Coordination may improve efficiency or coverage; it does not create unlimited combined output.
+
+## 26.17 Counters, resistance and interaction rules
+
+Counterplay should be based on mechanisms rather than a simplistic elemental wheel.
+
+A technique may be countered by:
+- Breaking line of sight.
+- Leaving its effective range.
+- Interrupting preparation or concentration.
+- Changing terrain or environmental conditions.
+- Using suitable material, insulation, grounding or barriers.
+- Exploiting the technique's recovery window.
+- Forcing the user to divide attention.
+- Resisting the effect through anatomy, training or a compatible defensive technique.
+- Avoiding the engagement entirely.
+
+Resistance is not immunity. A fire-resistant beast may still suffer smoke inhalation, oxygen deprivation or physical impact. A lightning-affinity beast may still be harmed by uncontrolled electrical discharge. A light technique may fail to reveal a concealed target if it lacks a meaningful detection mechanism.
+
+No element should universally defeat another. Each counter has a mechanism, range, cost and failure condition.
+
+## 26.18 Status effects and conditions
+
+For consistent narration and assessment, techniques may cause temporary conditions. Suggested descriptive terms include:
+- **Staggered:** Balance or action briefly disrupted.
+- **Restrained:** Movement limited by a physical or mana effect.
+- **Disoriented:** Sensory processing or orientation impaired.
+- **Exposed:** Defensive position compromised.
+- **Mana-disrupted:** Normal circulation temporarily disturbed.
+- **Overheated / chilled:** Physiological condition outside a safe operating range.
+- **Exhausted:** Physical capacity temporarily reduced.
+- **Suppressed:** A specific ability or output is reduced under defined conditions.
+
+These conditions must have causes and durations appropriate to the effect. They are not universal magical commands. A creature with suitable anatomy, training or environment may resist or recover more effectively.
+
+## 26.19 Technique records, naming and verification
+
+A shared technique record should include:
+- Technique name and recognised aliases.
+- User species or individual.
+- Source: natural, learned, mana-based or partnership.
+- Primary function and category.
+- Mana principle or affinity, if relevant.
+- Required proficiency and core capability.
+- Range, area, duration and precision.
+- Mana and physical costs.
+- Recovery requirement.
+- Environmental conditions.
+- Known counters and failure modes.
+- Safety classification.
+- Evidence, assessor and confidence level.
+
+Names may differ by family, region or academy. A neutral registry may record equivalent techniques under a shared identifier while preserving local terminology.
+
+A spectacular story or market demonstration is not sufficient verification. Techniques should be tested under repeatable conditions, with welfare safeguards and clear records of uncertainty.
+
+## 26.20 Technique safety and prohibited training practices
+
+Training must not treat injury as proof of commitment.
+
+Recommended safeguards:
+- No deliberate exhaustion beyond safe physiological limits.
+- No forced exposure to incompatible elemental conditions.
+- No repeated high-output testing while injured or recovering.
+- No coercive deprivation of food, water, rest or social contact.
+- No unverified stimulants used to inflate technique performance.
+- No forced partnership technique when either partner cannot safely participate.
+- No use of juvenile beasts in techniques requiring adult anatomy or core stability.
+- No concealment of training injuries from physicians or assessors.
+
+Institutions should distinguish controlled risk in legitimate training from abuse. Beast welfare, consent and recovery are operational requirements as well as ethical principles.
+
+## 26.21 Progression: how abilities improve without arbitrary power jumps
+
+A beast may improve through several distinct processes:
+- **Physical development:** Stronger muscles, improved coordination or mature anatomy.
+- **Skill refinement:** Better timing, precision, awareness and reliability.
+- **Mana efficiency:** Less waste for the same effect.
+- **Technique stability:** Reduced failure and safer execution.
+- **Technique adaptation:** Adjusting a known pattern to new circumstances.
+- **Core development:** Greater capacity or control as the beast's mana core develops.
+- **Evolution:** A biological and mana transformation, governed by Section 23.
+
+These improvements are not interchangeable. Core advancement does not instantly grant technique mastery. A new technique does not automatically cause evolution. Evolution does not guarantee that every old technique becomes stronger.
+
+Meaningful progression should show practice, setbacks, changing limits and new responsibilities rather than a sudden unexplained increase in power.
+
+## 26.22 Relationship to Beast Rank and cultivation realms
+
+The three systems answer different questions:
+
+- **Core Realm:** How developed is the beast's mana core?
+- **Beast Rank:** What overall capability has the individual demonstrated across relevant dimensions?
+- **Technique mastery:** How reliably can the individual execute a particular action?
+
+A high Core Realm may support greater output but does not guarantee control. A high Beast Rank does not mean every technique is refined. A low-ranked beast may possess a rare support technique that is strategically valuable.
+
+Assessors should consider techniques as evidence of capability, not as a substitute for the full Beast Rank assessment. A single destructive technique should not determine the rank of a creature whose endurance, control, mobility or recovery are poor.
+
+## 26.23 Seven-family doctrine and specialist traditions
+
+The families may specialise in different approaches while recognising common safety and assessment standards.
+
+| Family | Likely technique tradition | Typical specialist emphasis |
+|---|---|---|
+| Dark | Counterbalance, disruption, concealment, suppression and harmonisation | Reading interactions between different elemental patterns; strict limits against claims of absolute nullification |
+| Earth | Anchoring, reinforcement, terrain shaping, endurance and controlled impact | Structural stability, defence, mining and rescue |
+| Wind | Mobility, deflection, aerial coordination, signalling and observation | Route control, flight safety, reconnaissance and recovery |
+| Lightning | Precision discharge, rapid transfer, interruption and sensory instrumentation | Measurement, control, safe conduction and technical applications |
+| Light | Protection, illumination, detection, stabilisation and limited cleansing | Sanctuary defence, recovery support, consent and medical limits |
+| Fire | Heat, pressure, controlled bursts, transformation and sustained force | Industrial safety, endurance, breaching and recovery |
+| Water | Flow, pressure, redirection, concealment, filtration and aquatic coordination | Rescue, shipping, water systems, public health and ecological care |
+
+These are traditions, not exclusive monopolies. A beast or tamer may learn techniques outside its family's usual doctrine when compatibility, training and lawful access permit.
+
+## 26.24 Illustrative encounter design principles
+
+For readable and fair encounters, a technique should be introduced with enough information for its later use to make sense.
+
+Recommended sequence:
+1. Establish what the beast can naturally do.
+2. Show the learned skill or technique being prepared.
+3. Make the relevant range, condition or limitation understandable.
+4. Give the opponent a chance to recognise, evade, resist or counter it where plausible.
+5. Show the cost, consequence or recovery requirement.
+6. Allow adaptation through learning rather than unexplained immunity.
+
+A stronger beast may still lose because of terrain, fatigue, poor information, incompatible conditions, teamwork or a meaningful tactical counter. A weaker beast may win through preparation and specialisation, but not through an arbitrary ability that ignores established limits.
+
+Not every encounter needs a full technical explanation. The underlying rules should be consistent even when narration is brief.
+
+## 26.25 Story opportunities
+
+- A common species develops an unusual but non-destructive detection technique that changes how expeditions operate.
+- A prestigious family technique proves unsafe for a particular lineage, forcing an academy to revise its curriculum.
+- A tamer and beast discover that their strongest partnership technique is not their most reliable one.
+- A battlefield victory depends on a support beast's warning skill rather than a high-rank attack.
+- A neutral appraiser discovers that a famous technique demonstration relied on stimulants and concealed injuries.
+- A Dark researcher develops a counter-technique that disrupts one pattern but fails against another, exposing the limits of a celebrated doctrine.
+- A rare beast refuses to perform a technique that would endanger its offspring, creating a conflict between military orders and welfare law.
+- Two families disagree over whether a technique is a shared discovery or protected institutional knowledge.
+- A low-output beast becomes essential to a rescue because its technique works safely in a confined or fragile environment.
+- A newly evolved beast temporarily loses access to a familiar technique while its anatomy and mana pathways adapt.
+
+## 26.26 Decisions still required before the technique system becomes canon
+
+1. Should the four-layer distinction—natural ability, learned skill, mana technique and partnership technique—be accepted?
+2. Should the proposed skill proficiency descriptors be used, or should all skill assessment remain qualitative?
+3. Should techniques have formal grades, or should capability be described only through mastery, cost and performance?
+4. Should each family maintain a protected technique archive, and what may be taught across family borders?
+5. How common should innate or inherited mana techniques be?
+6. Should a beast be able to develop techniques outside its dominant elemental affinity, and under what constraints?
+7. Should partnership techniques require a minimum bond-development threshold, or should simple cooperative actions be possible from early bonding?
+8. How should a technique's mana cost be measured and recorded?
+9. Should high-risk techniques require institutional licensing or only specialist supervision?
+10. Should multi-beast techniques be common military doctrine or rare specialist practice?
+11. Should status-condition terminology be standardised across academies and military organisations?
+12. How much can a beast adapt a technique during combat without prior training?
+13. Should technique names be standardised internationally or remain local with shared registry identifiers?
+14. Which family should be developed first as a detailed technique catalogue?
+15. Should the world include forbidden techniques, and if so, should prohibition depend on inherent harm, coercive use or political control?
+
+**Integration principle:** Natural abilities arise from what a beast is; learned skills arise from what it has practised; mana techniques arise from how it deliberately shapes its own mana; partnership techniques arise from coordinated action between distinct individuals. Core Realm, Beast Rank and technique mastery measure different things. Every important technique needs a defined effect, conditions, costs, limits and counterplay.
