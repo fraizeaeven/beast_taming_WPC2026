@@ -330,3 +330,9 @@ A further thematic possibility is that the Dark Family's ancestral method emphas
 The author's established direction is that beast taming combines control and partnership; beasts retain their own will; each major family has particular compatible beast species; most family members cultivate those family-associated beasts rather than searching the wilderness; wild-beast exploration is expensive; and mercenaries and beast markets have economic importance.
 
 The contract categories, contract functions, family selection process, species examples, market classifications, professional roles, pricing factors, legal concepts and possible Dark Family philosophy are structured proposals. They must remain adjustable until explicitly confirmed by the author.
+
+---
+
+## 18. Beast cultivation, growth and evolution
+
+The beast-specific framework for cultivation, physical maturation, ability development, evolution, recovery and developmental records is set out in [WORLD_BEAST_CULTIVATION_EVOLUTION_AND_GROWTH_ARCHITECTURE_PROPOSAL.md](WORLD_BEAST_CULTIVATION_EVOLUTION_AND_GROWTH_ARCHITECTURE_PROPOSAL.md). Use it when considering lineage development, long-term care, training and evolution-related costs. Its pathways and conditions remain proposals; do not treat them as approved universal rules.
