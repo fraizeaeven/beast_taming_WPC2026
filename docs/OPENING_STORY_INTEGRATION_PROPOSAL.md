@@ -299,3 +299,18 @@ The proposed beast-yard task gives him something immediate to want, gives a sibl
 **The opening's central dramatic question is:** Can the protagonist become someone others trust with responsibility if he keeps treating every limitation as proof that he is being denied his worth?
 
 That question connects the opening action to his long-term psychological arc without explaining the arc to the reader.
+
+
+---
+
+## 12. Beast behaviour development — editorial proposal
+
+The opening's beast behaviour has been developed in a separate proposal: **[Opening Beast Behaviour Proposal](OPENING_BEAST_BEHAVIOUR_PROPOSAL.md)**.
+
+**Current recommendation:** During a short supervised transfer, the beast repeatedly stops at the same patch of ground, lowers its head, shifts its weight backwards and tests the surface. The protagonist notices the repeated pattern correctly but concludes too quickly that the beast needs a firmer or clearer cue. He moves in to redirect it before the cause is understood; the beast withdraws and the task is paused without injury.
+
+The preferred underlying explanation is a subtle change in the footing that the beast detects before the handlers do. This is a working explanation, not an established world rule or approved beast condition. Unfamiliar scent/residue and an environmental sound or vibration remain alternatives, but they should not be combined. The final cause must fit the selected beast and location.
+
+The key dramatic distinction is that the protagonist's observation may be sound while his interpretation and intervention are premature. The beast has its own practical reason for refusing; it is not a metaphor for the protagonist and is not present merely to test him.
+
+The exact beast, species, route, physical cause, handling method and timing of the later reassessment remain unresolved. No new beast-system rule or canon event is established.
