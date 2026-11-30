@@ -12690,3 +12690,456 @@ These conflicts allow education to reveal the world's social structure without t
 22. How do the established family academy hierarchies map to the shared descriptive stages without erasing their identity?
 
 **Integration principle:** Academies develop knowledge, judgement and practical competence; they do not manufacture talent, guarantee bonds or confer universal authority. A strong education system offers multiple routes into beast-related life, protects learners and beasts, recognises professional standards and allows achievement beyond inherited status or combat power.
+
+
+# 35. Beast Taming Society, Careers, Daily Life and Social Status
+
+**Development status:** Proposed shared civilisation framework. This section develops how beast-taming affects ordinary life, employment, social mobility and public institutions across the seven-family world. It does not silently establish every proposal as canon.
+
+## 35.1 Core principle: beast-taming is a social system, not only a combat discipline
+
+A civilisation shaped by mana and intelligent or semi-intelligent beasts cannot be understood only through its strongest tamers, elite bloodlines, academies or armies. Beasts influence agriculture, transport, construction, medicine, communication, trade, environmental management, public safety, entertainment and household life.
+
+Most people should encounter beast-taming through ordinary services and relationships rather than spectacular battles. A village may depend on a small number of trained handlers, a market may employ appraisers and transport crews, and a city may rely on beasts for sanitation, cargo movement or emergency response.
+
+The ability to form a powerful bond is only one route to status or influence. Knowledge, reliability, craftsmanship, care, judgement, public service and commercial trust can be equally important in the right community.
+
+## 35.2 The everyday presence of beasts
+
+Beasts occupy different places in daily life according to their species, temperament, size, mana output, training, welfare needs and local ecology. Their presence should feel ordinary where suitable, but never imply that every beast can safely live among people.
+
+Common settings include:
+
+- Household companions suited to domestic environments.
+- Farm and orchard partners assisting with soil, irrigation, pest management or herding.
+- Pack and draft beasts moving goods along roads and mountain routes.
+- Aquatic and shoreline species supporting fishing, water monitoring and harbour work.
+- Messenger and signal beasts serving settlements with limited infrastructure.
+- Detection and rescue beasts working with trained handlers.
+- Specialist beasts housed at clinics, workshops, research facilities and conservation reserves.
+- Wild populations living beyond settled areas and requiring habitat protection.
+
+A beast's suitability is species- and individual-specific. A creature that is calm with one handler may be stressed by crowds, unsuitable for children or dangerous in a confined market. Local customs should therefore include practical rules for distance, feeding, restraint, waste, noise, public access and emergency response.
+
+## 35.3 Household life and domestic partnerships
+
+Some households keep a bonded companion or work with a beast through a lawful service arrangement. Others have no beast at all. Household participation depends on space, food, time, knowledge, cost and the animal's needs—not merely desire or social prestige.
+
+A domestic partnership may involve companionship, limited assistance, pest detection, garden care or accessibility support. It should not automatically be treated as a combat bond or a sign of high cultivation.
+
+Household safeguards may include:
+
+- A suitable habitat and safe resting space.
+- Species-appropriate food and veterinary or beast-physician access.
+- A realistic estimate of long-term care costs.
+- Safe interaction rules for children and visitors.
+- Registration where required by local law.
+- Emergency arrangements if the custodian becomes ill, travels or dies.
+- Protection against abandonment, neglect and impulsive resale.
+
+A household should not acquire a beast simply because a child admires a rare species. Adults must be responsible for care, and the beast's welfare and willingness remain relevant throughout its life.
+
+## 35.4 The social distinction between bonded, handled and service beasts
+
+Every beast encountered in a human settlement is not necessarily bonded to a person. The world should distinguish several relationships:
+
+1. **Bonded partner:** An individual beast and tamer have formed the relationship described in Section 27. Their partnership carries mutual obligations and cannot be treated as an ordinary purchase.
+2. **Professionally handled beast:** A trained handler has responsibility for safe care or work, but no formal tamer–beast bond is assumed.
+3. **Service or working beast:** A beast performs a defined task under suitable care, with legal custody and welfare duties.
+4. **Institutional-care beast:** A clinic, academy, sanctuary, research body or public service is responsible for its care.
+5. **Wild or free-ranging beast:** It remains part of an ecological population and is not automatically available for capture, ownership or work.
+6. **Rescued or rehabilitating beast:** Its immediate needs are protection, treatment and recovery; future placement must be assessed separately.
+
+These categories prevent the mistaken assumption that every beast must be bonded, owned or trained for human use.
+
+## 35.5 Civilian, professional and combat tamers
+
+The term *tamer* describes a person who has a recognised tamer–beast bond. It does not define that person's occupation or social value.
+
+**Civilian tamers** use their partnerships in household life, agriculture, transport, trade, local services, education, accessibility, conservation or community work. Their techniques may be modest, specialised and highly valuable.
+
+**Professional tamers** earn income through a defined occupation that requires competence, experience or a licence. Examples include expedition work, beast medicine, surveying, breeding, appraisal, rescue, logistics, instruction and specialist handling. Some professionals are bonded tamers; others work as handlers or technicians without a bond.
+
+**Combat tamers** train and deploy in military, security, regulated competition or dangerous field roles. Combat is a specialisation with additional risks and standards, not the natural destination of every student or bonded pair.
+
+The categories can overlap. A farmer may be a civilian tamer by daily occupation and a licensed rescue volunteer. A surveyor may be a professional tamer who has completed military reserve training. A former combat tamer may later teach, practise medicine or operate a transport business.
+
+## 35.6 Non-tamers and the people who make the system work
+
+People without bonded beasts form a substantial part of this civilisation. Some cannot form a bond, some do not wish to, some prefer other careers, and some choose not to accept the cost or responsibility of a partnership.
+
+Non-tamers may become:
+
+- Beast physicians, nurses and rehabilitation assistants.
+- Handlers, keepers, trainers and welfare inspectors.
+- Breeders, lineage registrars and habitat specialists.
+- Mana engineers, toolmakers and equipment repairers.
+- Appraisers, market auditors and contract specialists.
+- Cartographers, ecologists, surveyors and researchers.
+- Farmers, merchants, sailors, builders and transport operators.
+- Teachers, administrators, judges, translators and archivists.
+- Rescue coordinators, firefighters and public-safety officers.
+- Cooks, cleaners, craftspeople and suppliers supporting beast facilities.
+
+Their expertise can exceed that of a bonded tamer in a particular field. A highly cultivated combat tamer is not automatically qualified to treat an injured beast, assess a breeding claim or repair a mana regulator.
+
+## 35.7 The civilian beast economy
+
+Beast-related employment should be distributed across a broad economy rather than concentrated in elite tamers.
+
+Major economic sectors include:
+
+- **Food and agriculture:** crop protection, soil work, herding, irrigation, pollination and harvest logistics.
+- **Transport and logistics:** pack routes, draft work, cargo handling, courier networks, harbour operations and rescue transport.
+- **Construction and infrastructure:** excavation, surveying, lifting, material movement, tunnel safety and structural inspection.
+- **Medicine and care:** diagnosis, treatment, rehabilitation, nutrition, breeding health and welfare assessment.
+- **Trade and markets:** breeding records, appraisals, inspection, contracts, transport permits and dispute resolution.
+- **Research and conservation:** habitat surveys, migration records, species monitoring, ecological restoration and responsible study.
+- **Public services:** search and rescue, fire response, disaster preparation, sanitation and controlled detection work.
+- **Education and culture:** instruction, demonstrations, archives, festivals, art, storytelling and public awareness.
+
+A thriving settlement needs reliable supporting services. A port with impressive sea beasts still requires dockworkers, rope makers, navigators, inspectors, cooks, physicians, accountants and people who maintain the harbour.
+
+## 35.8 Employment models and sources of income
+
+A beast-related worker may earn income in several ways:
+
+- Regular wages from a public authority, company, guild or estate.
+- Contract fees for a defined task or period.
+- Payment per delivery, survey, treatment or successful service.
+- Seasonal income from agriculture, migration work or tourism.
+- Professional retainers for ongoing care or inspection.
+- Cooperative dividends from shared equipment or facilities.
+- Research grants, public stipends or conservation funding.
+- Independent business revenue from lawful services and products.
+
+Payment should reflect the work performed, risk, expertise, equipment, time and responsibility. A beast's rarity or market price does not by itself determine the worker's wage.
+
+Where a beast is a bonded partner, the contract is with the responsible human client or organisation; it should not erase the partner's welfare or make the beast an expendable tool. Professional agreements should define rest, workload, hazard limits, treatment, insurance or compensation arrangements where available, and the right to withdraw from unsafe conditions.
+
+## 35.9 Occupational pathways and career examples
+
+The following examples illustrate how people can build stable lives without becoming elite fighters.
+
+- **Village agricultural specialist:** Works with suitable soil, herd or pest-management beasts; earns seasonal and service income; builds trust through reliable harvests.
+- **Licensed beast handler:** Manages transport, public demonstrations or temporary custody; needs species knowledge, safety training and professional references.
+- **Beast physician:** Diagnoses and treats illness or injury; may work with bonded and unbonded beasts; requires extensive study and supervised practice.
+- **Lineage registrar:** Verifies breeding records, subspecies claims and parentage evidence; earns fees from breeders, markets and public registries.
+- **Route surveyor:** Maps safe passages, records habitat changes and assesses beast migration; may travel with a bonded scout or a professional field team.
+- **Mana equipment technician:** Maintains containment systems, measuring tools, transport harnesses and facility infrastructure.
+- **Independent appraiser:** Assesses condition, training claims, lineage documentation and market suitability while disclosing uncertainty and conflicts of interest.
+- **Rescue coordinator:** Organises people, facilities, medicine and transport during fires, floods, collapses or beast incidents.
+- **Community instructor:** Teaches basic safety, species awareness, responsible care and public interaction.
+- **Merchant or logistics planner:** Coordinates feed, medicine, equipment, cargo and specialist services across settlements.
+
+A career can progress from assistant to apprentice, qualified practitioner, senior specialist, supervisor or independent operator. These stages describe professional competence, not cultivation realms or beast ranks.
+
+## 35.10 Social status: more than bloodline and cultivation
+
+Social status may be influenced by family ancestry, wealth, occupation, public reputation, education, cultivation, military service, political office and access to rare resources. These factors do not have equal weight in every region.
+
+A person's status should be understood through several separate dimensions:
+
+- **Heritage:** family name, branch affiliation, ancestry and inherited obligations.
+- **Cultivation:** the person's current Core Realm and demonstrated control.
+- **Partnership:** the quality and public record of a tamer–beast relationship.
+- **Professional standing:** qualifications, experience, reliability and ethical conduct.
+- **Wealth:** property, trade interests, income and access to resources.
+- **Public contribution:** service, invention, rescue work, teaching or community leadership.
+- **Political influence:** office, alliances, patronage and institutional access.
+- **Reputation:** what neighbours, clients and professional peers believe about the individual.
+
+These dimensions can conflict. A wealthy merchant may have more practical influence than a low-ranking family noble. A respected beast physician may be more trusted than a famous combat tamer. A powerful person may have poor professional standing because of misconduct.
+
+## 35.11 Rare and powerful beasts: prestige, fear and responsibility
+
+A rare or powerful beast can attract attention, but public reaction should not be uniform. Some people admire it, some fear it, some seek commercial advantage, and others question whether it is being cared for responsibly.
+
+Possible consequences include:
+
+- Invitations to elite institutions or specialist events.
+- Requests for demonstrations, contracts or research access.
+- Increased scrutiny from authorities and market inspectors.
+- Attempts at recruitment, sponsorship or political association.
+- Theft, poaching, coercion or fraudulent breeding claims.
+- Public anxiety about accidental damage or loss of control.
+- Pressure on the tamer to perform beyond safe limits.
+- Expectations that the pair should enter military or political service.
+
+A rare beast does not automatically make its tamer wealthy, competent, noble or socially admired. The pair may lack money, training, legal recognition or a suitable habitat. A responsible community should judge conduct and demonstrated ability rather than treating rarity as proof of superiority.
+
+## 35.12 Social prejudice and status conflict
+
+The setting should include prejudice without presenting it as universal or uncontested. Different communities may discriminate based on family branch, birthplace, wealth, cultivation level, occupation, bond status, species reputation, disability, education or access to a recognised academy.
+
+Possible social tensions:
+
+- Non-tamers being dismissed by people who equate bonding with worth.
+- Civilian tamers being treated as inferior to combat specialists.
+- Rural practitioners being underestimated by prestigious academies.
+- Poor students being excluded from expensive specialist training.
+- Wild-beast rescuers being accused of interfering with profitable capture routes.
+- People with injured or deceased partners facing pity, stigma or intrusive questions.
+- A beast species being feared because of historical incidents despite individual variation.
+- Independent professionals being denied work by family-controlled guilds.
+- Branch members being treated as outsiders in a distant ancestral territory.
+
+Counter-movements may include professional associations, public education, legal reform, cooperative institutions and respected individuals who challenge inherited assumptions.
+
+## 35.13 Social mobility and routes beyond inherited privilege
+
+Beast-taming can create social mobility, but it should not erase structural inequality. A talented person from a poor settlement may gain opportunity through education, apprenticeship, public service or a valuable profession, while still facing costs and institutional barriers.
+
+Potential routes include:
+
+1. Public foundation education and scholarships.
+2. Apprenticeships with licensed professionals.
+3. Recognition of practical experience and independent study.
+4. Cooperative ownership of tools, facilities or transport.
+5. Public-sector recruitment in medicine, rescue, surveying and infrastructure.
+6. Professional examinations independent of family academies.
+7. Merchant and craft networks that reward reliability.
+8. Research discoveries or conservation achievements.
+9. Military service, where appropriate and voluntarily chosen.
+10. Community leadership and elected or appointed public roles.
+
+Social mobility should be gradual and credible. A single rare beast or dramatic victory may open a door, but sustained trust, skill, judgement and economic opportunity determine whether a person can build a stable life.
+
+## 35.14 Wealth, poverty and the cost of beast care
+
+A bond or working relationship creates recurring costs. These may include food, habitat, medicine, transport, equipment, training, permits, insurance or emergency reserves. Large, rare or biologically demanding species can impose costs beyond what an ordinary household can afford.
+
+Economic inequality may be visible through:
+
+- Access to high-quality feed and specialist treatment.
+- Availability of safe housing and training grounds.
+- Ability to travel for examinations or professional work.
+- Time available for unpaid apprenticeship.
+- Access to mana crystals, instruments and research facilities.
+- Ability to survive periods without contracts or seasonal income.
+- The cost of replacing damaged equipment or rebuilding a habitat.
+
+Communities may respond with public clinics, cooperative feed stores, subsidised treatment, shared facilities, emergency funds, apprenticeships and welfare charities. These institutions should have budgets and limitations; public support does not mean unlimited resources.
+
+Poverty must never be used to imply that a person is inherently unfit to care for a beast. Assessment should consider actual capacity, support networks and the beast's needs.
+
+## 35.15 Rural settlements, towns and major cities
+
+The daily role of beasts changes with settlement size and geography.
+
+**Rural villages** may rely on agricultural, herding, pest-management, water-monitoring and local transport beasts. Care knowledge is often practical and passed through families or apprenticeships. A village may have only one visiting physician or inspector.
+
+**Market towns** connect rural producers with merchants, handlers, appraisers, feed suppliers, equipment makers and travelling professionals. They may hold regular beast markets, seasonal fairs and public training demonstrations.
+
+**Major cities** require licensing, public safety, transport rules, specialist clinics, waste management, designated habitats, inspection services and emergency response. They may support advanced academies, research institutions and professional associations.
+
+**Frontier settlements** face greater uncertainty from migration, wild-beast encounters, limited medical access and fragile supply routes. They may rely on local knowledge and cooperative response more than formal institutions.
+
+Settlement design should account for species-specific movement, noise, waste, food supply, shelter and escape risk. A city cannot simply place every species in the same stable or public square.
+
+## 35.16 Public infrastructure and municipal beast services
+
+Local authorities may operate or regulate services where beasts contribute to public welfare.
+
+Examples include:
+
+- Public beast clinics and mobile treatment stations.
+- Licensed transport yards and rest stations.
+- Feed inspection and storage facilities.
+- Rescue shelters and temporary rehabilitation centres.
+- Designated exercise areas and habitat corridors.
+- Public warning and communication networks.
+- Waste collection and sanitation services.
+- Fire, flood, landslide and structural-collapse response.
+- Quarantine and disease-control facilities.
+- Public registries for dangerous incidents and lost beasts.
+
+Local rules should be proportionate. A small companion species should not face the same restrictions as a large territorial predator or a beast capable of uncontrolled mana discharge. Regulations should be based on evidence, risk and individual assessment rather than reputation alone.
+
+## 35.17 Festivals, sport, entertainment and public culture
+
+Beasts may be part of public culture through festivals, craft traditions, storytelling, sporting events, seasonal work celebrations and demonstrations. Such events can build identity and economic activity.
+
+Possible events include:
+
+- Agricultural harvest celebrations featuring trained working beasts.
+- Migration festivals marking the return of seasonal species.
+- Public rescue and handling demonstrations.
+- Navigation and courier competitions.
+- Beast-care exhibitions and educational fairs.
+- Craft shows for saddles, harnesses, habitats and mana instruments.
+- Non-contact agility and cooperation events.
+- Historical commemorations and lineage exhibitions.
+- Conservation days and habitat restoration projects.
+
+Entertainment must not depend on cruelty or uncontrolled combat. Competitions should use appropriate welfare rules, independent judges, medical support and the option for a beast to withdraw. Public popularity does not justify forcing a partner to perform.
+
+## 35.18 Family, inheritance and intergenerational responsibilities
+
+Beast-related knowledge and property may pass between generations, but a living beast should not be treated as an ordinary heirloom.
+
+Families may inherit facilities, equipment, breeding records, businesses, contracts, land-use rights and professional networks. A bonded partnership does not automatically transfer to an heir when the human partner dies.
+
+A responsible inheritance process should distinguish:
+
+- Ownership of equipment and facilities.
+- Custody and care obligations for unbonded beasts.
+- Existing service contracts and employee rights.
+- Breeding agreements and registry records.
+- The deceased person's bonded partner and its welfare.
+- Emergency guardianship and long-term placement.
+- The wishes and behaviour of the beast, where they can be assessed.
+
+A beast may remain with a trusted caretaker, enter a sanctuary, continue a suitable working arrangement or form a new bond only through the appropriate process. Inheritance law cannot compel a beast to accept a new partner.
+
+## 35.19 Migration, travel and cross-border work
+
+Professional tamers, merchants, handlers and researchers may travel between territories and across the jurisdictions where the seven families operate. Cross-border work creates practical questions about permits, disease control, transport safety, professional credentials and recognition of contracts.
+
+A traveller may need:
+
+- Identity and professional credentials.
+- Beast health and transport records.
+- Proof of lawful custody or authorisation.
+- Route permits and quarantine documentation where applicable.
+- Emergency contacts and destination care arrangements.
+- Evidence of insurance or financial responsibility where required.
+- Permission for research, collection or work in protected habitats.
+
+Family affiliation does not automatically grant immunity from local law. A branch member working abroad must respect local rules and the terms of any treaty or professional agreement.
+
+## 35.20 Public safety, incidents and accountability
+
+Beast-related incidents can arise from fear, illness, poor handling, environmental stress, equipment failure, illegal training, deliberate abuse or human negligence. Not every incident is proof that a species is inherently dangerous.
+
+A sound response distinguishes immediate protection from later responsibility:
+
+1. Secure people and affected beasts without unnecessary force.
+2. Provide medical and veterinary or beast-physician care.
+3. Preserve relevant evidence and witness accounts.
+4. Determine whether the cause was human conduct, beast distress, disease, equipment failure or environmental conditions.
+5. Apply proportionate temporary restrictions if risk remains.
+6. Review professional or institutional failures.
+7. Provide compensation or remediation where responsibility is established.
+8. Restore ordinary activity when the risk is addressed.
+
+A bonded tamer may bear responsibility for negligent conduct, but should not be automatically blamed for every action of a beast. Investigations must consider context, control, warning signs and the beast's welfare.
+
+## 35.21 Guilds, cooperatives and professional associations
+
+Professional groups can protect standards and provide mutual support, but they may also become gatekeepers that restrict entry or protect influential members.
+
+Possible organisations include:
+
+- Regional Beast Handlers' Association.
+- Beast Physicians' Fellowship.
+- Independent Breeders' and Lineage Registrars' Union.
+- Surveyors' and Cartographers' Guild.
+- Mana Engineers' Association.
+- Merchant and Transport Leagues.
+- Rescue and Rehabilitation Network.
+- Independent Appraisers' Registry.
+- Agricultural Beast Cooperative.
+- Public Welfare and Conservation Society.
+
+Their legitimate functions may include training, professional standards, dispute mediation, shared equipment, emergency funds, continuing education and representation. They should disclose funding, manage conflicts of interest and permit fair routes for qualified independent practitioners.
+
+No guild should have the power to declare a person incompetent merely because that person refuses political allegiance or operates outside a family-controlled commercial network.
+
+## 35.22 The seven families' social and occupational identities
+
+The following are proposed tendencies derived from each family's established civilisation. They are not exclusive occupations; people from every family can pursue any lawful profession for which they qualify.
+
+- **Dark — Eternal Abyss Clan:** Its society may place particular value on resilience, practical competence, defensive engineering, recovery, frontier service and cross-element research. Its independent territory and political history can produce strong mutual-aid networks, but also suspicion from outsiders. Dark's unusual cultivation secret must not be assumed to be common public knowledge.
+- **Earth — Mountain Throne Clan:** Mining, construction, geological surveying, infrastructure, underground ecology, stonecraft and defensive works may be prominent. Skilled tradespeople can hold considerable status because settlements depend on safe foundations and reliable routes. Industrial wealth may create conflicts over labour and environmental protection.
+- **Wind — Heavenly Sky Clan:** Courier work, navigation, mapping, aerial transport, weather observation, communications, rescue and route services may shape daily life. Reputation depends heavily on reliability and freedom of movement. Control of routes and information can create tension between public access and commercial or political interests.
+- **Lightning — Thunder Sovereign Clan:** Instrument making, measurement, mana technology, calibration, communications, precision repair and experimental research may be influential. Technical credentials and reproducible results can carry prestige. The risk is that specialist institutions become closed circles that control access to knowledge.
+- **Light — Sacred Dawn Clan:** Medicine, education, public relief, archives, mediation, sanctuary services and ecological stewardship may be prominent. Public trust is a major source of influence, but moral authority must remain accountable. The extent of present-day knowledge about Light's role in the betrayal of Dark remains unresolved and must not be generalised to all citizens.
+- **Fire — Crimson Flame Clan:** Foundry work, metallurgy, tools, machinery, industrial production, emergency response, agriculture and logistics may shape employment. Craft excellence and endurance can be respected, while unsafe ambition and exploitative labour remain social fault lines.
+- **Water — Azure Tide Clan:** Shipping, fisheries, navigation, water engineering, medicine, port services, trade and watershed stewardship may be major sources of work. Harbour access and water rights can create wealth and political influence, making public access and ecological protection important social questions.
+
+## 35.23 Social mobility across the seven families
+
+The seven families may offer different routes into respected work, but none should possess a monopoly on talent or useful contribution.
+
+A person may migrate, study in a neutral institution, apprentice with a foreign professional, join a merchant network or establish an independent practice. Their family origin may influence access and reputation, but cross-family credentials and transparent records can support mobility.
+
+The six-family alliance against Dark is a historical and political relationship, not proof that all ordinary citizens share identical attitudes. Trade, marriage, professional cooperation, personal friendship and local disputes can cross political boundaries. Likewise, Dark's branches and residents need not hold one uniform opinion about the other families.
+
+## 35.24 A day in the life: examples of ordinary beast-taming society
+
+These brief examples show how the system appears in everyday scenes:
+
+- **A farming household:** Before sunrise, a family checks irrigation channels with a trained water-sensitive beast, feeds its working animals and records a hoof injury for the visiting handler. The day's success depends on weather, soil and care—not combat strength.
+- **A market inspector:** A non-tamer examines transport conditions, checks lineage documents and refuses a sale because the seller has concealed a recurring health problem.
+- **A courier team:** A bonded messenger pair carries urgent documents between settlements. Their employer pays for the service, but route conditions and rest requirements determine whether the delivery can safely proceed.
+- **A city clinic:** A beast physician, two assistants, a mana technician and a records clerk treat an injured creature. The most powerful tamer present is not necessarily the person directing treatment.
+- **A frontier village:** Residents organise a night watch after migration signs appear. A local guide recognises tracks, a non-tamer engineer repairs a warning device and a bonded scout checks the outer route.
+- **A retired combat tamer:** After an injury, the former soldier becomes a trainer in safe handling and emergency planning. Their social value continues even though they no longer serve in combat.
+- **A young non-tamer:** A student who cannot or does not wish to bond with a beast becomes an apprentice appraiser and later helps expose fraudulent rarity claims.
+
+These scenes help establish a lived-in world where beast-taming is woven into ordinary work and relationships.
+
+## 35.25 Social conflict and story opportunities
+
+Potential storylines include:
+
+- A village cooperative challenges a merchant monopoly over essential working beasts.
+- A famous tamer discovers that a non-tamer technician has been solving the real safety problems in their team.
+- A rare beast attracts wealthy sponsors, but its partner refuses public demonstrations.
+- A rural apprentice wins professional recognition despite lacking an elite family name.
+- A city proposes restrictions after an incident, and residents debate whether the rules are evidence-based or discriminatory.
+- A beast physician refuses to certify an influential family's animal as fit for work.
+- A transport company hides injuries to meet delivery deadlines.
+- A guild excludes independent workers, prompting a cross-family professional association.
+- A family inheritance dispute centres on who will care for a deceased member's unbonded beasts.
+- A settlement must decide whether to protect a migration corridor that would disrupt a profitable mine.
+- A former combat tamer struggles to find identity and income after losing a bonded partner.
+- A non-tamer researcher uncovers a lineage fraud that could destabilise a prestigious breeding estate.
+- A public clinic runs out of resources during a seasonal disease outbreak.
+- A rare beast is feared by residents, while a local child recognises that it is injured and trying to avoid people.
+- A cross-family work crew discovers that a supposedly political dispute is actually caused by unsafe infrastructure.
+
+## 35.26 Integration rules with existing systems
+
+- **Section 21:** Social and economic life spans family borders; transnational identity does not erase local law or political complexity.
+- **Section 22:** A person's Core Realm is not a complete measure of social status, skill or professional competence.
+- **Section 23:** Species biology, individual welfare and ecological needs constrain how beasts participate in daily life.
+- **Section 24:** Beast Rank is not a social class, price tag or guarantee of suitability for a task.
+- **Section 25:** Species, lineage and rarity claims require evidence and must not be treated as status facts without verification.
+- **Section 26:** Natural abilities, learned skills and techniques have distinct training and safety requirements.
+- **Section 27:** Bonded partners retain individual agency; a bond is not ownership and cannot be transferred by ordinary sale or inheritance.
+- **Section 28:** Human aptitude is multidimensional; no single talent score determines a person's future.
+- **Section 29:** Cultivation methods require adaptation and do not define every worthwhile career.
+- **Section 30:** Core injury and recovery can affect work and livelihood; people need routes to retraining and alternative careers.
+- **Section 31:** Mana resources and crystals influence access and inequality, requiring transparent allocation and responsible extraction.
+- **Section 32:** Professional competence and credentials are distinct from cultivation level and family prestige.
+- **Section 33:** Custody, sale, breeding rights, service and bonded partnership remain legally distinct.
+- **Section 34:** Education provides routes into civilian, professional and specialist work, including careers that do not require a bonded beast.
+
+## 35.27 Decisions still required before the social framework becomes canon
+
+1. What legal status should bonded beasts have in each family's jurisdiction?
+2. Which species, if any, may lawfully live in ordinary household environments?
+3. What minimum care standards apply to household and working beasts?
+4. Which occupations require a professional licence, and which rely on local registration?
+5. What public services must every major settlement provide?
+6. How are beast-related medical costs shared between households, employers and public institutions?
+7. What protections apply to working beasts and their handlers?
+8. Which employment contracts allow a bonded pair to withdraw from unsafe work?
+9. What legal rights do non-tamers have in professional beast institutions?
+10. How are guilds prevented from becoming hereditary or political monopolies?
+11. Which credentials are recognised across family borders?
+12. What forms of public support exist for low-income beast keepers?
+13. How are rare beasts protected from poaching, coercion and exploitative sponsorship?
+14. What rules govern public demonstrations, sport and entertainment?
+15. How are beast-related accidents investigated and compensated?
+16. What happens to unbonded institutional or household beasts when a custodian dies?
+17. How do migration and quarantine rules differ between regions?
+18. Which public roles may use beasts for detection, surveillance or enforcement, and what oversight applies?
+19. How much social mobility exists for people outside the seven major families?
+20. Which social customs are shared across the world, and which remain strongly regional?
+21. How should disability, injury or a partner's death affect access to work and public services?
+22. Which social institutions are genuinely neutral, and who audits them?
+
+**Integration principle:** A believable beast-taming civilisation is sustained by millions of ordinary decisions and forms of work. Bonded tamers matter, but so do non-tamers, handlers, physicians, builders, farmers, merchants, inspectors, teachers and neighbours. Social respect should emerge from contribution, competence, responsibility and trust—not simply from ancestry, cultivation realm or the rarity of a beast.
