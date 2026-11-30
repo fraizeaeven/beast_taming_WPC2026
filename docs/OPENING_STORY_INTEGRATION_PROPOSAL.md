@@ -314,3 +314,16 @@ The preferred underlying explanation is a subtle change in the footing that the 
 The key dramatic distinction is that the protagonist's observation may be sound while his interpretation and intervention are premature. The beast has its own practical reason for refusing; it is not a metaphor for the protagonist and is not present merely to test him.
 
 The exact beast, species, route, physical cause, handling method and timing of the later reassessment remain unresolved. No new beast-system rule or canon event is established.
+
+
+---
+
+## 13. Individual beast design — working proposal
+
+See **[Opening Beast — Individual Character Design Proposal](OPENING_BEAST_INDIVIDUAL_DESIGN.md)** for a provisional physical and behavioural design of the animal in the opening transfer.
+
+The current recommendation is a sturdy, low-centred, broad-footed working beast. It is deliberate rather than timid, patient with familiar handling, cautious on unfamiliar footing and inclined to brace or withdraw when crowded. A disturbed section of route may give slightly under its weight; the animal notices the uncertain support through ordinary contact with the ground.
+
+This gives the protagonist a valid observation to make without making him an instant expert. He notices the repeated hesitation, but he interprets it too quickly and crowds the animal before the cause is understood. The beast's behaviour remains independent of his need for recognition.
+
+**Continuity boundary:** This is an individual-character proposal, not a species entry. No species name, elemental affinity, rank, cultivation stage, contract status, age, sex, history or recurring role is established. Do not turn the proposed foot anatomy or behaviour into a universal rule for beasts. The existing beast-affinity proposal establishes that beasts possess affinities and species-specific abilities, but it does not assign this individual any of them.
