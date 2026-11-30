@@ -8806,3 +8806,417 @@ Not every encounter needs a full technical explanation. The underlying rules sho
 15. Should the world include forbidden techniques, and if so, should prohibition depend on inherent harm, coercive use or political control?
 
 **Integration principle:** Natural abilities arise from what a beast is; learned skills arise from what it has practised; mana techniques arise from how it deliberately shapes its own mana; partnership techniques arise from coordinated action between distinct individuals. Core Realm, Beast Rank and technique mastery measure different things. Every important technique needs a defined effect, conditions, costs, limits and counterplay.
+
+
+# 27. Tamer–Beast Bonding, Compatibility and Partnership Progression System
+
+**Status: Proposed shared framework.** This section defines how a human tamer and a beast form, develop, maintain or end a bond. It integrates the proposed human and beast cultivation systems, Beast Rank, species taxonomy and technique framework. It does not replace either partner's individuality, and it does not silently confirm Dark Family military partnership terminology as a universal system.
+
+## 27.1 Core principle: a bond is a relationship, not ownership
+
+A tamer–beast bond is a mutually established relationship through which two individuals can communicate, coordinate, train and, in suitable circumstances, use specialised mana interactions.
+
+The bond does not mean:
+- The beast becomes property or an obedient tool.
+- The tamer can issue commands that override the beast's will.
+- Both partners share one mana core or automatically equalise cultivation.
+- A beast must accept every mission or technique.
+- Compatibility guarantees affection, loyalty or combat effectiveness.
+- A stronger tamer can safely force a weaker beast to exceed its limits.
+- The death of one partner automatically creates or transfers another bond.
+
+The relationship may include affection, trust, duty, professional cooperation, mutual protection or other forms of attachment. Different pairs need not express it in the same way. A functional bond requires reliable understanding and safe cooperation; it does not require identical personalities.
+
+## 27.2 Four separate records of partnership
+
+A complete partnership record should keep four measurements distinct:
+
+1. **Compatibility profile:** How well the individuals' biology, mana patterns, needs, temperaments and goals can work together.
+2. **Bond condition:** The current quality and stability of their relationship, communication and mutual trust.
+3. **Partnership development:** How reliably they coordinate and perform joint actions.
+4. **Individual cultivation and capability:** Each partner's own Core Realm, Beast Rank, skills, health and experience.
+
+A high compatibility score does not mean the partners have built trust. A close emotional bond does not guarantee technical synchronisation. A technically effective partnership does not mean either individual has a high cultivation realm.
+
+These records should be assessed independently to avoid treating one impressive performance as proof of every other quality.
+
+## 27.3 Compatibility: multiple dimensions, not a single destiny score
+
+Compatibility should be evaluated across several dimensions:
+
+- **Mana compatibility:** Whether their mana patterns can interact without excessive interference or strain.
+- **Affinity compatibility:** Whether their elemental tendencies support, tolerate or complicate joint techniques.
+- **Biological compatibility:** Whether their physical needs, environments, diets, rest patterns and health requirements can be accommodated.
+- **Temperament compatibility:** Whether their responses to stress, proximity, handling and cooperation can be reconciled.
+- **Communication compatibility:** Whether they can understand signals, intentions and warnings.
+- **Training compatibility:** Whether they can practise together at safe and productive intensity.
+- **Purpose compatibility:** Whether their intended roles and preferred activities are mutually acceptable.
+- **Risk compatibility:** Whether both can tolerate the risks and responsibilities of the partnership.
+
+No single dimension should determine the outcome. A pair may have excellent mana compatibility but incompatible habitats or temperaments. Another pair may have modest elemental alignment but communicate exceptionally well and work together safely.
+
+## 27.4 Compatibility categories: a descriptive assessment
+
+Recommended descriptive categories for professional assessments:
+
+- **Strong Compatibility:** Most essential dimensions support a safe and productive partnership.
+- **Conditional Compatibility:** A workable relationship is possible if specific needs, training gaps or environmental conditions are addressed.
+- **Specialised Compatibility:** The pair works well in a narrow role or environment but not across general tasks.
+- **Difficult Compatibility:** Significant friction or risk exists; bonding should not be recommended without compelling evidence and safeguards.
+- **Incompatible for Intended Role:** The pair cannot safely or reliably perform the proposed role, even if another kind of relationship may be possible.
+
+These categories assess a proposed partnership or role, not the value of either individual. A beast labelled unsuitable for frontline combat may be an excellent rescue, detection, transport or civilian partner.
+
+Compatibility is not immutable. Maturity, health, training, environment and communication can change it. However, it must not be manipulated through coercion or unsafe experimentation.
+
+## 27.5 First contact and the decision to bond
+
+A responsible bonding process begins before any mana ritual or formal registration.
+
+Recommended stages:
+1. **Observation:** Learn the beast's species needs, health, behaviour and current circumstances.
+2. **Approach:** Use species-appropriate signals and safe distance; do not assume that human gestures carry meaning for every beast.
+3. **Assessment:** Check health, maturity, temperament, compatibility and the tamer's actual ability to provide care.
+4. **Familiarisation:** Allow repeated, low-pressure interaction where appropriate.
+5. **Voluntary acceptance:** Establish that both individuals are willing and not being forced by restraint, deprivation, threat or manipulation.
+6. **Bond preparation:** Confirm that the tamer understands the responsibilities and risks.
+7. **Bond formation:** Use the world's established bonding method, to be specified in a later dedicated ritual and mana-mechanics section.
+8. **Observation and recovery:** Monitor both individuals for strain, instability or distress after formation.
+
+A market purchase, family arrangement, military order or breeder's recommendation does not prove consent. Guardians may protect a juvenile beast during care, but that is not the same as claiming that a mature partnership has already been freely chosen.
+
+## 27.6 Consent, agency and the special case of young beasts
+
+The world should distinguish guardianship, husbandry, training and bonded partnership.
+
+A juvenile beast may receive care, socialisation and basic training before it is ready for a formal bond. Its developmental stage and species-specific behaviour matter. An institution should not use a young beast's dependence on food or shelter as proof of voluntary acceptance.
+
+Recommended safeguards:
+- No formal bond ritual before a species-appropriate maturity and stability threshold.
+- No coercive bonding through starvation, pain, threats or forced mana exposure.
+- A beast's distress signals must be recognised and acted upon.
+- Where communication is difficult, independent specialists should assess welfare rather than assuming silence means agreement.
+- A guardian's consent does not automatically substitute for the mature beast's own acceptance.
+- A bonded beast retains the right to refuse a specific action that would cause unreasonable harm.
+
+The exact minimum maturity age should be species-specific and remains an author decision. The system should not impose one universal age on all beast species.
+
+## 27.7 Bond formation: shared mana pattern without merged cores
+
+The bond may establish a stable channel for recognising, communicating with or coordinating the other partner. The precise metaphysics and ritual mechanics remain to be defined.
+
+The following boundaries are recommended:
+- The tamer retains an individual human mana core.
+- The beast retains an individual beast mana core.
+- The bond does not combine the two cores into one.
+- Mana transfer, if possible, must have a defined direction, limit, cost and risk.
+- Emotional impressions or intent signals do not equal unrestricted mind reading.
+- Distance, interference, injury, sleep and environmental conditions may affect communication.
+- A bond cannot automatically reveal every memory, thought or intention.
+- A bond does not guarantee that either partner can locate the other at any distance.
+
+The bond is a channel for partnership, not a limitless source of energy or information.
+
+## 27.8 Partnership development: proposed shared stages
+
+**Recommendation:** use six descriptive partnership stages as a shared developmental framework. These stages describe coordination and relationship maturity, not Core Realms or Beast Ranks.
+
+| Stage | Name | Description |
+|---|---|---|
+| 1 | Initial Bond | The pair has formed a bond and is learning basic signals, needs and boundaries |
+| 2 | Trusting Partnership | Communication is reliable in familiar conditions and routine cooperation is possible |
+| 3 | Coordinated Partnership | The pair can execute planned actions and simple joint techniques |
+| 4 | Harmonised Partnership | Timing, mutual awareness and adaptation remain reliable under pressure |
+| 5 | Resonant Partnership | Complex mana interactions and demanding coordinated techniques are possible within limits |
+| 6 | Unified Execution | Exceptional coordination allows advanced joint patterns without merging identities or cores |
+
+The stage names are proposed. They must be reviewed against existing Dark Family terminology before being accepted as universal. In particular, the existing Dark military partnership qualifications—Bond Initiate, Tempered Bond, Harmonised Bond, Resonant Bond, Domain Synchronisation and Abyssal Resonance—are a separate established Dark assessment vocabulary. They must not be silently replaced by this proposed general ladder.
+
+## 27.9 What advancement actually requires
+
+Partnership progression should come from observable development:
+- Consistent communication and accurate interpretation of signals.
+- Trust built through repeated decisions and mutual protection.
+- Knowledge of each other's limits and stress responses.
+- Successful training at appropriate intensity.
+- Safe execution of increasingly complex coordinated actions.
+- Ability to adapt when plans fail.
+- Respect for refusal, rest and recovery.
+- Demonstrated reliability outside ideal training conditions.
+
+A dramatic battle victory is not enough to prove a permanent stage advancement. Assessment should consider repeated behaviour over time, including ordinary care and cooperation.
+
+A partnership can regress temporarily after trauma, injury, prolonged separation or serious betrayal. This does not automatically erase the bond; recovery depends on the individuals and circumstances.
+
+## 27.10 Partnership assessment and verification
+
+An assessment should use multiple forms of evidence:
+- Interviews or communication assessment appropriate to the pair.
+- Observation during routine care and handling.
+- Controlled coordination exercises.
+- Safe tests of relevant joint techniques.
+- Stress and recovery observation.
+- Review of injury history and training practices.
+- Evidence that the beast can refuse and that the tamer respects refusal.
+
+Assessors must not provoke severe distress to test loyalty. A partnership that performs well only under threat or punishment should not be classified as healthy or reliable.
+
+No single instrument can fully measure trust. Mana readings may help identify stability or strain, but they cannot replace observation of behaviour and welfare.
+
+## 27.11 Multiple beasts: one tamer, several individual relationships
+
+A tamer may be capable of forming bonds with more than one beast, but each relationship is individual.
+
+Recommended rules:
+- Each beast has its own bond record and partnership history.
+- Compatibility must be assessed separately for every pair.
+- A tamer's attention, time, mana, finances and care capacity are finite.
+- One beast's partnership stage does not transfer to another.
+- Beasts may have relationships with one another independent of their shared tamer.
+- Group cooperation requires its own training and should not be assumed from individual bonds.
+- The death or departure of one beast does not automatically affect another bond, though grief and practical disruption may influence the remaining partnerships.
+
+There should be no universal fixed maximum number of bonded beasts until the bonding mechanics and mana costs are defined. Different tamers may have different capacities, but unlimited simultaneous bonding should not be assumed.
+
+## 27.12 Group bonds and multi-beast coordination
+
+A group of bonded beasts is not one collective consciousness. Each beast retains its own identity, preferences, abilities and limits.
+
+A group may develop:
+- Familiar signals and shared routines.
+- Cooperative formations.
+- Role-specific rescue or combat procedures.
+- Coordinated environmental techniques.
+- Trust between individual beasts.
+- A group response to emergencies.
+
+Group reliability depends on every participant's training, welfare and willingness. A missing, injured or distressed member may require the group to change or abandon its planned action.
+
+The tamer should not be treated as an infallible central controller. Well-trained beasts may coordinate with one another when the tamer is occupied, incapacitated or unable to communicate.
+
+## 27.13 Multiple-bond strain and the tamer's capacity
+
+The practical limit on a tamer's number of bonds should arise from several factors:
+- Mana-core stability and the demands of maintaining each bond.
+- Attention and communication bandwidth.
+- Time available for individual training.
+- Ability to provide suitable food, habitat, medical care and rest.
+- Financial and logistical resources.
+- The temperaments and social needs of the beasts.
+- The complexity of simultaneous techniques.
+
+The strain may appear as fatigue, reduced concentration, unstable communication, delayed responses or unsafe mana interaction. It should not automatically cause catastrophic injury every time a tamer exceeds a comfortable workload.
+
+The exact numerical limits, if any, should be established only after the bonding ritual and mana-channel mechanics are finalised.
+
+## 27.14 Partnership techniques and the bond threshold
+
+A bond can support increasingly complex joint techniques, but not every cooperative action requires a high stage.
+
+Recommended relationship:
+- Basic signals and simple teamwork may be possible early.
+- Planned joint actions require reliable communication.
+- Sustained or simultaneous mana patterns require more developed coordination.
+- High-risk techniques require demonstrated stability, appropriate cultivation and specific training.
+- Techniques that could injure either partner require explicit preparation and safeguards.
+
+Partnership stage is only one requirement. Each partner must also possess the individual technique, mana capacity, physical ability and health needed for the action.
+
+A high-stage partnership cannot compensate for a missing technique, incompatible environment or injured participant.
+
+## 27.15 Shared mana and transfer: keep the rules conservative until defined
+
+The ability of a tamer and beast to exchange mana is a major worldbuilding decision. Until it is confirmed, the safest proposed rule is that the bond primarily supports recognition, communication and coordinated circulation—not unlimited energy sharing.
+
+If mana transfer is later allowed, define:
+- Whether transfer is one-way or reciprocal.
+- Maximum safe rate and total amount.
+- Whether transferred mana retains the source's affinity.
+- Whether it can destabilise the recipient's core.
+- Whether the donor experiences fatigue or injury.
+- Whether transfer requires consent and active concentration.
+- Whether distance or barriers interrupt it.
+- Whether the transferred mana can be stored or must be used immediately.
+
+The bond should never function as a free battery. It must not bypass the separate Core Realms or erase the consequences of depleted reserves.
+
+## 27.16 Separation, distance and bond maintenance
+
+A partnership should remain meaningful when the pair is not physically together.
+
+Possible conditions:
+- **Nearby:** Communication and coordination are most reliable.
+- **Separated within familiar range:** Limited signals may remain possible, depending on the bond mechanics.
+- **Long-distance:** Communication may become intermittent or unavailable.
+- **Mana interference:** Signals may be distorted or blocked.
+- **Injury or unconsciousness:** The bond may convey distress or become unstable, but should not automatically provide full information.
+- **Prolonged separation:** Trust and practical coordination may require renewed familiarisation, though the bond need not disappear.
+
+The exact distance bands are not established. They should be set only after the author chooses whether the bond is sensory, mana-based, mental or some combination.
+
+## 27.17 Bond strain, injury and recovery
+
+A bond may be strained by:
+- Physical injury to either partner.
+- Mana-core damage or exhaustion.
+- Repeated forced techniques.
+- Emotional trauma or fear.
+- Betrayal or persistent disregard for boundaries.
+- Long separation without communication.
+- External mana interference.
+- A failed or interrupted high-output technique.
+
+Recovery should be individualised. It may involve medical treatment, rest, reduced training, environmental support, gradual communication exercises and professional assistance.
+
+A strained bond does not automatically mean the relationship has failed. Conversely, a technically intact bond does not prove that the partnership is healthy.
+
+Institutions should not force a pair back into combat simply because a bond reading appears stable.
+
+## 27.18 Failed bonding and rejection
+
+A bonding attempt may fail for several reasons:
+- One individual does not accept the relationship.
+- Mana patterns cannot stabilise safely.
+- The tamer or beast is not mature or healthy enough.
+- The ritual is interrupted.
+- The compatibility assessment was inaccurate.
+- External interference disrupts the process.
+- The participants were coerced or inadequately prepared.
+
+A failed attempt should not automatically cause permanent damage. Outcomes may range from no bond formation to temporary fatigue, distress or mana instability. Severe injury should be linked to a specific dangerous failure mechanism, not used as a routine punishment.
+
+The individuals should be allowed to recover and, where appropriate, pursue different relationships. Repeated attempts against the same beast after clear refusal should be treated as coercion, not persistence.
+
+## 27.19 Ending a bond, separation and dissolution
+
+A bond may end through:
+- Mutual decision to separate.
+- A beast's refusal to continue the relationship.
+- A tamer's decision to release the partnership responsibly.
+- Irreconcilable safety or welfare concerns.
+- Death of one partner.
+- Rare magical or biological failure, if such a mechanism is later established.
+
+Dissolution should have defined consequences and should not be a casual way to erase obligations. Care, medical support, property disputes over shared equipment and institutional records may remain relevant.
+
+The beast should not automatically become available for resale or forced reassignment. Its future care and choices must be considered.
+
+The precise mechanics of voluntary dissolution remain open: whether the bond fades gradually, requires a ritual, causes temporary strain or can be ended safely at a distance.
+
+## 27.20 Death of a bonded partner
+
+The established Dark Family principle remains important: a beast's death does not automatically grant a replacement, and a new bond begins as a new relationship.
+
+The wider world should recognise that death may cause:
+- Grief and emotional trauma.
+- Disruption of training routines and professional roles.
+- Temporary instability in mana patterns, if supported by the final bond mechanics.
+- Financial and logistical consequences.
+- A need for medical, social and institutional support.
+
+The surviving partner should not be forced to bond again. Some may eventually choose another partnership; others may not. A new beast is not a substitute for the individual who died.
+
+The same principle applies if the tamer dies. The beast is not automatically inherited as property. Its welfare, agency, existing relationships and future care must be considered.
+
+## 27.21 Bonding traditions across the seven families
+
+The families may develop different customs and institutions without changing the shared principles of individuality and welfare.
+
+| Family | Likely bonding tradition | Institutional emphasis |
+|---|---|---|
+| Dark | Careful compatibility assessment and respect for unusual cross-element partnerships | Recovery, protection from coercion and preservation of suppressed bond records |
+| Earth | Gradual familiarisation through shared work and stable routines | Physical safety, habitat suitability and long-term reliability |
+| Wind | Trust built through route work, navigation and shared movement | Communication, flight safety and separation protocols |
+| Lightning | Measured mana interaction and controlled technical trials | Stability testing, instrumentation and prevention of overload |
+| Light | Sanctuary-based familiarisation and explicit welfare safeguards | Consent, medical oversight and independent mediation |
+| Fire | Shared training, endurance and controlled industrial or field work | Heat safety, recovery and limits on hazardous demonstrations |
+| Water | Familiarisation through habitat care, currents and cooperative tasks | Water quality, aquatic welfare and environmental compatibility |
+
+These are cultural tendencies, not rigid rules. Individuals and regional branches may reject or reinterpret family customs.
+
+## 27.22 Bond institutions and legal protections
+
+A mature society needs institutions that recognise the bond without treating it as a commercial ownership contract.
+
+Recommended safeguards:
+- Registration records identity, species, lineage and responsible care arrangements, not ownership of the beast's will.
+- Independent compatibility assessment is available where the stakes are high.
+- Breeders and merchants must disclose known health and lineage information.
+- Coercive bonding and deliberate bond injury are prohibited.
+- A beast can receive medical treatment even when its tamer is absent or incapacitated.
+- Disputes over a beast's future care require welfare review.
+- Military service does not remove the beast's right to rest and safe treatment.
+- A tamer cannot sell, transfer or assign another individual's bond as if it were equipment.
+- Institutions must provide a route to challenge unsafe orders or abusive handlers.
+
+A family may regulate its own academies and military units, but shared trade and neutral institutions require interoperable minimum welfare standards.
+
+## 27.23 Military and civilian partnerships
+
+The same bond principles apply to civilian, professional, academic and military partnerships. Their roles and risks differ, but the beast remains an individual.
+
+Military selection should consider:
+- Suitability for the actual duty.
+- Reliable communication under pressure.
+- Recovery after exertion.
+- Ability to work with other beasts and personnel.
+- Environmental and logistical needs.
+- The pair's willingness to accept the role.
+- Safe reassignment when the role becomes unsuitable.
+
+A high partnership stage does not automatically make a pair a good commander, scout, healer or frontline fighter. Role suitability requires separate evidence.
+
+Civilian partnerships may be equally advanced in rescue, transport, medicine, agriculture, engineering or research without receiving military status.
+
+## 27.24 Record format for a bonded partnership
+
+Recommended partnership record:
+
+- Tamer identity and individual cultivation record.
+- Beast identity, species and lineage record.
+- Date and circumstances of first contact.
+- Evidence of voluntary acceptance and maturity assessment.
+- Compatibility profile and assessor confidence.
+- Bond formation method and known limitations.
+- Current bond condition and partnership stage.
+- Individual Core Realms and Beast Rank.
+- Shared techniques and separate mastery records.
+- Medical, welfare and recovery requirements.
+- Multiple-beast relationships, if relevant.
+- Separation, strain, injury or dissolution history.
+- Review date and independent assessor, where required.
+
+Sensitive personal and medical details should be protected. A public registry may confirm that a bond exists without publishing private information about either partner.
+
+## 27.25 Story opportunities
+
+- A highly compatible pair fails to build trust because their needs and communication styles were ignored.
+- A low-compatibility assessment is overturned after specialists discover that the pair is suited to an unexpected support role.
+- A tamer is ordered to use a powerful partnership technique, but the beast refuses because the cost would cause permanent injury.
+- A military academy rewards spectacle over reliable care, creating a scandal when a celebrated pair suffers preventable harm.
+- A beast whose tamer died refuses reassignment, forcing an institution to recognise that the animal is not inherited property.
+- A multi-beast team succeeds because its members coordinate independently rather than waiting for commands.
+- A rare cross-element partnership exposes flaws in the family compatibility tests.
+- A failed bonding ritual reveals deliberate interference by a rival institution.
+- A separated pair must rebuild practical coordination after years apart, even though their bond remains intact.
+- A neutral tribunal challenges a family that claims ownership over a beast lineage and the partnerships formed with its members.
+
+## 27.26 Decisions still required before the bonding system becomes canon
+
+1. Should a bond be primarily a mana channel, a mental/emotional connection, a sensory link or a combination?
+2. Should the six proposed universal partnership stages be accepted, or should the Dark Family's existing six military assessment terms form the shared foundation?
+3. At what species-specific maturity point may a formal bond be attempted?
+4. What exactly constitutes voluntary acceptance for species with very different communication abilities?
+5. Can a beast refuse an individual command while retaining the partnership?
+6. Is mana transfer between tamer and beast possible? If yes, what are its direction, cost and limits?
+7. What communication is possible at a distance, and what blocks it?
+8. Can a tamer maintain more than one bond? Should there be a soft capacity limit or a strict numerical maximum?
+9. Can one beast form meaningful bonds with multiple tamers, or is the formal bond exclusive?
+10. What happens mechanically when one partner dies: does the bond end instantly, fade or leave a temporary mana imprint?
+11. What is the safe and lawful method for voluntary bond dissolution?
+12. Should compatibility assessment be mandatory before formal bonding or only recommended?
+13. Which institutions have authority to investigate coercive bonding and abusive training?
+14. Should military partnership stages be assessed separately from civilian partnership development?
+15. Which family or institution should be developed first as a detailed bonding tradition?
+
+**Integration principle:** Compatibility describes potential; consent establishes willingness; the bond establishes a connection; trust develops through conduct; partnership progression measures coordinated reliability; and each individual's Core Realm, Beast Rank, skills and health remain separate. A bond creates the possibility of cooperation, never automatic obedience or unlimited shared power.
