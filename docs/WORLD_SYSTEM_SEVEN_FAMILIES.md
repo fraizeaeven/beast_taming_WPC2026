@@ -10127,3 +10127,477 @@ The families may differ in enforcement and public rhetoric. Their institutions s
 15. How does the protagonist first encounter the Dark Family's restricted cross-element cultivation instruction?
 
 **Integration principle:** Cultivation methods are practices, not realms. The script catalyses human mana development; training improves control and stability; elemental paths shape specialised application; resources and environments influence opportunity; and recovery protects long-term development. No method guarantees a breakthrough, and no training tradition should erase individual aptitude, agency or cost.
+
+
+# 30. Human Cultivation Breakthroughs, Bottlenecks and Core Damage System
+
+**Status: Proposed shared framework.** This section defines how a human cultivator advances between the nine proposed universal Core Realms, why progress may stall, how breakthroughs can fail and what happens when a mana core is injured. It integrates Sections 22, 28 and 29. It does not finalise every realm's exact numerical thresholds or replace individual aptitude, training and medical assessment.
+
+## 30.1 Core principle: advancement is a structural change, not a reward
+
+A breakthrough is a lasting change in the development or function of a person's mana core. It is not simply the result of completing a fixed number of training sessions, defeating an opponent or consuming a valuable resource.
+
+A genuine breakthrough should involve:
+- Sufficient prior development.
+- A core capable of tolerating the transition.
+- A method appropriate to the practitioner's condition.
+- A stable transition rather than a temporary surge.
+- Evidence that the new state persists after recovery.
+- A practical assessment appropriate to the realm.
+
+A dramatic increase in output during a crisis does not, by itself, prove that a person has advanced. Temporary overexertion, borrowed mana, environmental assistance or a partnership technique may imitate some effects of a higher realm.
+
+## 30.2 Keep five measures separate
+
+Cultivation assessment must distinguish:
+
+1. **Core Realm:** The structural stage of the human mana core.
+2. **Core condition:** Its current health, stability, capacity and recovery state.
+3. **Practical control:** The person's ability to use mana accurately and safely.
+4. **Technique mastery:** What the person can reliably perform with their training.
+5. **Partnership development:** The quality of coordination with a bonded beast.
+
+A person can reach a higher Core Realm while remaining inexperienced in combat. A skilled technician may have excellent control at a lower realm. An injured cultivator may retain their realm classification while temporarily losing access to some of their former capacity.
+
+No one measure should be used as a substitute for the others.
+
+## 30.3 The general breakthrough sequence
+
+**Recommendation:** use a shared five-part model for every human realm transition.
+
+1. **Accumulation:** The core and the practitioner's supporting circulation develop enough to approach the next transition.
+2. **Readiness:** Stability, control, health and understanding are assessed. The practitioner must not rely on accumulated quantity alone.
+3. **Transition:** The practitioner uses an appropriate method to guide the structural change.
+4. **Stabilisation:** The changed core is allowed to settle and adapt. High-output practice is restricted until stability is demonstrated.
+5. **Verification:** The new state is confirmed through repeated observation and controlled tests after recovery.
+
+The details vary by realm. The model is a common assessment structure, not a claim that every breakthrough feels or looks identical.
+
+## 30.4 Readiness: why a full core is not enough
+
+A practitioner may have gathered substantial mana but still be unready to advance.
+
+Readiness should consider:
+- Core stability under ordinary circulation.
+- Ability to start and stop mana flow reliably.
+- Absence of unresolved core injury.
+- Adequate physical health and recovery.
+- Understanding of the intended transition.
+- Consistent performance across more than one session.
+- A suitable environment and available supervision.
+- Evidence that the practitioner's method is appropriate.
+
+A full reserve may indicate accumulation, not structural readiness. Forcing a transition solely because a core appears full is a common cause of avoidable failure.
+
+## 30.5 Realm-by-realm development and breakthrough evidence
+
+The following table maps the proposed nine-realm ladder to broad developmental expectations. It is a design framework, not a final list of exact thresholds.
+
+| Proposed Core Realm | Development emphasis | Evidence before advancement |
+|---|---|---|
+| Mana Gathering | Awareness and controlled accumulation | Repeatable mana perception and safe gathering without persistent instability |
+| Core Seed | Initial internal organisation of mana | A persistent, recognisable core seed that remains stable outside the training session |
+| Core Formation | Establishing a coherent core structure | Reliable core formation and controlled circulation under ordinary conditions |
+| Core Tempering | Strengthening consistency and resilience | Stable operation under gradually increased but controlled demands |
+| Core Expansion | Increasing usable capacity and circulation range | Sustained, controlled increase without chronic instability or unacceptable recovery cost |
+| Core Resonance | More refined interaction between the core and compatible mana patterns | Repeatable resonance without uncontrolled interference or dependence on a single ideal environment |
+| Core Manifestation | More reliable external expression of core-developed mana | Controlled external application with clear limits, repeatability and safe closure |
+| Domain Formation | Sustained organisation of mana across a defined area or pattern | Stable domain behaviour under defined conditions, including controlled interruption and recovery |
+| Transcendent Core | Exceptional integration and refinement beyond ordinary development | Persistent, independently verified change that cannot be explained by temporary output or external assistance |
+
+The exact mechanics, terminology and boundaries of these realms remain open decisions from Section 22. A realm name alone must not be used to invent powers that have not been defined.
+
+## 30.6 Mana Gathering to Core Seed
+
+This transition marks the change from primarily gathering and perceiving ambient mana to developing a persistent internal organisation.
+
+Readiness may include:
+- Reliable mana awareness.
+- A repeatable gathering routine.
+- Ability to distinguish ambient mana from bodily sensation.
+- Basic control over the end of a gathering session.
+- No evidence of persistent adverse response.
+
+Possible failure outcomes:
+- No seed forms; the practitioner remains at the preparatory stage.
+- A temporary unstable pattern appears and dissipates.
+- Excessive gathering causes fatigue or short-term mana disturbance.
+- Reckless methods cause injury requiring assessment.
+
+Mana Awareness remains a preparatory condition, not a separate realm. Failure to form a Core Seed does not automatically mean the person has no future cultivation potential.
+
+## 30.7 Core Seed to Core Formation
+
+This transition concerns the establishment of a coherent and persistent mana core.
+
+Readiness may include:
+- A stable Core Seed.
+- Consistent internal circulation.
+- Reliable practice without constant external correction.
+- Adequate recovery between sessions.
+- A method appropriate to the person's aptitude and health.
+
+The main risk is forcing coherence before the seed can sustain it. This may create unstable circulation, irregular output or a core that requires prolonged stabilisation.
+
+Verification should establish that the core persists and functions after ordinary rest, not merely during an instructor-assisted session.
+
+## 30.8 Core Formation to Core Tempering
+
+This transition emphasises durability and consistency rather than simply increasing output.
+
+Training may gradually test:
+- Repeated circulation.
+- Controlled changes in output.
+- Recovery after ordinary exertion.
+- Stability across different but safe environments.
+- Ability to maintain control while performing simple tasks.
+
+The transition should not be interpreted as making the core indestructible. Tempering improves resilience within limits; it does not grant immunity to injury, hostile techniques or reckless overuse.
+
+## 30.9 Core Tempering to Core Expansion
+
+This transition concerns a meaningful increase in the core's usable capacity or the scale of its circulation, according to the final mechanics.
+
+Readiness should include:
+- A stable tempered core.
+- Consistent use of existing capacity.
+- Sufficient recovery between demanding sessions.
+- Evidence that the practitioner can regulate increasing mana volume.
+- No unresolved signs of chronic overload.
+
+A larger capacity may create new demands on control and recovery. A practitioner should not assume that increased capacity immediately produces greater precision, technique mastery or combat effectiveness.
+
+## 30.10 Core Expansion to Core Resonance
+
+This transition introduces more refined interaction between the core and compatible mana patterns.
+
+Resonance must be defined carefully. It should not mean automatic mastery of every element, unrestricted access to mana veins or the ability to control another person's core.
+
+Readiness may include:
+- Reliable control over expanded capacity.
+- Ability to recognise compatible and incompatible mana patterns.
+- Safe practice with low-intensity resonance.
+- Stable performance across repeated sessions.
+- Understanding of environmental interference.
+
+Failure may involve unstable feedback, temporary loss of control or excessive strain. The practitioner should stop the exercise rather than increase output to overpower the instability.
+
+## 30.11 Core Resonance to Core Manifestation
+
+This transition concerns reliable external expression of mana developed through the core.
+
+Manifestation should have defined limits:
+- Range and duration are finite.
+- Output and precision may compete.
+- Environmental conditions can affect performance.
+- External expression consumes resources.
+- Disruption may interrupt the effect.
+- Practical technique training remains necessary.
+
+A practitioner does not automatically gain a new elemental attack or a unique ability by reaching this realm. The realm concerns core development; the specific application must still be learned and recorded as a technique.
+
+## 30.12 Core Manifestation to Domain Formation
+
+Domain Formation is a proposed advanced transition. It should not be treated as unlimited territorial control or automatic authority over every mana source in an area.
+
+A domain should eventually have defined:
+- Effective area and boundary.
+- Duration and maintenance cost.
+- Mana conditions required.
+- Effects the practitioner can and cannot produce.
+- Limits against disruption.
+- Effects on allies, beasts and the environment.
+- Safe termination and recovery requirements.
+
+Readiness requires sustained control, not a single impressive display. The practitioner must demonstrate that the domain can be established, maintained within its stated limits and ended without unacceptable damage.
+
+## 30.13 Domain Formation to Transcendent Core
+
+Transcendent Core is proposed as an exceptional state, not a guaranteed final destination for every cultivator.
+
+It should represent a qualitative change in core integration and refinement beyond ordinary domain development. Its exact capabilities must be defined later and should remain limited by clear costs and failure conditions.
+
+It does not automatically confer:
+- Immortality.
+- Omnipotence.
+- Unlimited mana.
+- Universal elemental mastery.
+- Control over all beasts.
+- Immunity to injury.
+- Political or military authority.
+
+Because this realm is exceptional, verification should require unusually strong evidence and independent review. Legends and disputed historical accounts should not be treated as confirmed examples without supporting evidence.
+
+## 30.14 Bottlenecks: why cultivation stops progressing
+
+A bottleneck is a persistent obstacle to development. It may be temporary, method-related, environmental, health-related or a genuine limitation under the current approach.
+
+Common categories:
+- **Accumulation bottleneck:** Insufficient usable mana has been gathered.
+- **Control bottleneck:** The practitioner cannot regulate existing mana reliably.
+- **Stability bottleneck:** The core cannot sustain the intended state.
+- **Comprehension bottleneck:** The practitioner does not understand the required change or keeps repeating a flawed method.
+- **Physiological bottleneck:** Health, injury or recovery limits safe practice.
+- **Environmental bottleneck:** The available conditions do not support the method.
+- **Resource bottleneck:** The practitioner lacks safe access to instruction, equipment or suitable training conditions.
+- **Psychological bottleneck:** Fear, stress, pressure or loss of confidence interferes with practice.
+- **Method mismatch:** The method is unsuitable for the person's actual profile.
+- **Unresolved limitation:** Repeated evidence suggests the current route may not be viable without substantial adaptation.
+
+A bottleneck should be diagnosed before a practitioner is told to train harder.
+
+## 30.15 Plateau is not proof of a permanent ceiling
+
+A plateau is a period of limited measurable progress. It may be resolved by rest, instruction, method adjustment, medical care or a change in training conditions.
+
+A permanent ceiling should be a cautious conclusion, not a label assigned after one failed attempt. Assessment should consider:
+- How long the plateau has persisted.
+- Whether the method has been properly applied.
+- Whether the practitioner has access to appropriate instruction.
+- Whether health or environmental conditions have changed.
+- Whether the assessment tools are reliable.
+- Whether alternative methods have been reasonably explored.
+
+Some people may have real limits in capacity or realm progression. That does not make their existing skills, professional value or future contributions meaningless.
+
+## 30.16 Failed breakthrough: a spectrum of outcomes
+
+A failed attempt should not always cause catastrophic damage. Recommended outcomes form a spectrum:
+
+1. **No transition:** The core remains in its previous state.
+2. **Incomplete transition:** A temporary or unstable change appears but does not persist.
+3. **Temporary disturbance:** Circulation or control becomes unsettled and requires rest.
+4. **Recoverable injury:** The core or supporting circulation is damaged but may recover with treatment and time.
+5. **Severe injury:** Lasting impairment or major loss of function may occur.
+6. **Catastrophic failure:** Rare, extreme damage may permanently prevent ordinary cultivation or threaten life.
+
+The severity depends on the mechanism, preparation, practitioner condition and response to warning signs. It should not be determined solely by how dramatically the scene is written.
+
+## 30.17 Warning signs during cultivation and transition
+
+Possible warning signs include:
+- Unexpected pain or pressure.
+- Circulation becoming irregular or difficult to stop.
+- Loss of control over mana output.
+- Persistent dizziness, weakness or disorientation.
+- Sudden abnormal changes in core response.
+- Unusual feedback during resonance.
+- Recovery taking substantially longer than expected.
+- Repeated deterioration across sessions.
+
+These signs are not all proof of core damage. They are reasons to stop, assess and seek qualified help rather than continue blindly.
+
+A responsible instructor has authority to halt a training session. A student's refusal to stop should not oblige an instructor to permit a dangerous attempt.
+
+## 30.18 Core damage: distinguish severity and function
+
+Core injury should be described by both severity and functional consequence.
+
+**Proposed severity categories:**
+- **Minor disturbance:** Temporary instability or fatigue without confirmed structural injury.
+- **Moderate injury:** Measurable impairment that limits training or output and requires treatment.
+- **Severe injury:** Major loss of stability, capacity or control, with a prolonged or uncertain recovery.
+- **Critical damage:** Life-threatening or permanently disabling disruption of core function.
+
+**Functional consequences may include:**
+- Reduced safe capacity.
+- Lower output ceiling.
+- Poor circulation control.
+- Delayed recovery.
+- Inability to use certain techniques.
+- Sensitivity to particular mana environments.
+- Increased risk during breakthrough attempts.
+- Partial or complete inability to continue ordinary cultivation.
+
+Severity and function should be recorded separately. Two injuries with similar initial severity may have different long-term effects.
+
+## 30.19 Core damage is not the same as low aptitude
+
+A person who cannot cultivate normally because of injury must not be automatically classified as naturally untalented.
+
+Records should distinguish:
+- Initial aptitude before injury.
+- Confirmed injury and its cause.
+- Current core condition.
+- Remaining safe capabilities.
+- Expected recovery range and uncertainty.
+- Restrictions recommended by qualified specialists.
+
+This distinction matters socially and politically. Families may deliberately misclassify injured descendants as failures to conceal negligence, unsafe methods or internal abuse.
+
+## 30.20 Treatment and rehabilitation
+
+Treatment should be based on the type and severity of injury. No universal medicine or technique should repair every core.
+
+Possible care may include:
+- Immediate cessation of demanding cultivation.
+- Medical examination and observation.
+- Stabilisation of ordinary circulation.
+- Rest and controlled recovery.
+- Suitable nutrition and environmental support.
+- Carefully monitored low-intensity exercises.
+- Rehabilitation of control and confidence.
+- Long-term reassessment before returning to advanced training.
+
+Healing specialists may support recovery, but the Light Family's healing limitations remain in force: no resurrection, no guaranteed restoration and no erasure of trauma. Healing is not an automatic solution to core damage.
+
+Some injuries may heal fully, some partially and some may remain permanent. The exact repair mechanics remain an author decision.
+
+## 30.21 Returning to cultivation after injury
+
+Return should be gradual and based on evidence.
+
+Recommended stages:
+1. **Medical clearance:** Determine whether ordinary activity and low-intensity mana practice are safe.
+2. **Baseline recovery:** Restore health, rest and stable ordinary function.
+3. **Low-intensity practice:** Reintroduce basic awareness and circulation under supervision.
+4. **Control reassessment:** Test stopping, directing and recovering from small amounts of mana use.
+5. **Progressive loading:** Increase one demand at a time.
+6. **Technique review:** Reassess which former techniques remain safe.
+7. **Realm verification:** Confirm the core's actual condition without assuming that the previous realm has been lost or preserved unchanged.
+
+Returning to training does not guarantee return to the previous level of performance. The goal is safe function and individual recovery, not restoration of a prestige label.
+
+## 30.22 Permanent impairment and alternative paths
+
+A cultivator with permanent core impairment may still have meaningful options:
+- Teaching foundational theory.
+- Research and record keeping.
+- Beast care and husbandry.
+- Appraisal and trade.
+- Mana engineering within safe limits.
+- Administration and logistics.
+- Tactical analysis.
+- Civilian professions not requiring high mana output.
+- Adapted techniques suited to remaining capacity.
+
+Some people may choose to stop cultivation entirely. That choice should be respected.
+
+The world should not treat every impaired cultivator as a tragic failure whose only meaningful future is a miraculous cure.
+
+## 30.23 Resources, crystals and breakthrough assistance
+
+Mana crystals, mana-vein sites, instruments and specialist facilities may assist cultivation, but their use must have defined limits.
+
+Possible roles:
+- Providing a controlled reference for mana measurement.
+- Supporting a stable training environment.
+- Allowing an instructor to observe changes.
+- Supplying limited supplemental mana if that mechanic is later confirmed.
+- Helping compare a practitioner's response across sessions.
+
+They should not:
+- Guarantee a breakthrough.
+- Replace readiness.
+- Repair every injury.
+- Allow unlimited absorption.
+- Turn wealth directly into a higher realm without risk or training.
+- Override the practitioner's affinity or core stability.
+
+Any crystal-assisted transition requires rules for quality, compatibility, quantity, contamination, depletion and failure. Until these are defined, crystal use should remain conservative and supervised.
+
+## 30.24 External interference and sabotage
+
+Breakthrough attempts may be disrupted by deliberate or accidental interference.
+
+Possible causes:
+- Mana turbulence near an unstable vein.
+- A technique used nearby.
+- Faulty equipment.
+- Contaminated or misidentified crystals.
+- Sabotage of a training chamber.
+- A hostile person deliberately disrupting concentration.
+- An instructor using an incompatible method.
+- Environmental changes that were not disclosed.
+
+Institutions should investigate serious failures rather than automatically blaming the practitioner. Records of the site, instruments, method and witnesses can reveal whether the cause was personal, environmental or deliberate.
+
+## 30.25 Assessment, certification and disputed realm claims
+
+A realm claim should be supported by repeatable evidence.
+
+Recommended verification:
+- Independent observation of core behaviour.
+- Controlled tests appropriate to the claimed realm.
+- Assessment after recovery, not only immediately after a breakthrough.
+- Review of external mana assistance or partnership effects.
+- Confirmation that the result persists over time.
+- Clear record of uncertainty and known limitations.
+
+Certification should not be confused with actual development. A remote cultivator may lack access to an official examiner, while a prestigious institution may issue an inaccurate certificate.
+
+Disputes should allow reassessment. Political rank, family lineage, military title and market price must not substitute for evidence.
+
+## 30.26 Family differences in breakthrough culture
+
+The seven families may differ in how they prepare students and respond to failure.
+
+| Family | Likely emphasis | Possible institutional failure |
+|---|---|---|
+| Dark | Cautious experimentation, adaptability and protection of restricted knowledge | Concealing failures to protect secrecy or reputation |
+| Earth | Gradual stability, endurance and conservative readiness checks | Excessive reluctance to accept unconventional methods |
+| Wind | Responsive adaptation and controlled transitions in changing conditions | Mistaking rapid adjustment for sufficient stability |
+| Lightning | Instrumented measurement, precision and repeatable tests | Trusting instruments beyond their validated limits |
+| Light | Medical supervision, recovery and ethical oversight | Allowing doctrine or hierarchy to suppress disputed evidence |
+| Fire | Resilience, disciplined output and recovery after intense training | Glorifying pain and encouraging premature attempts |
+| Water | Adaptation, sustained circulation and recovery | Delaying decisive intervention when a method clearly fails |
+
+These are tendencies, not universal behaviour. Internal schools and individual instructors may disagree.
+
+## 30.27 Records and terminology for cultivation incidents
+
+A standard incident record should include:
+- Practitioner identity and confirmed Core Realm before the incident.
+- Method and training conditions.
+- Date, location and environmental mana state.
+- Equipment and crystals used.
+- Preparation and readiness evidence.
+- Symptoms and timeline.
+- Witnesses and instructor decisions.
+- Immediate treatment.
+- Severity and functional assessment.
+- Recovery plan and restrictions.
+- Follow-up results and any disputed findings.
+
+Use precise terms:
+- **Failed breakthrough:** The intended realm transition did not persist.
+- **Bottleneck:** Progress is obstructed by an identified or suspected factor.
+- **Core instability:** The core is not maintaining its normal controlled state.
+- **Core injury:** A confirmed harmful change to core function or structure.
+- **Core impairment:** A lasting or ongoing limitation in function.
+- **Rehabilitation:** The process of restoring safe function where possible.
+
+Do not use these terms interchangeably.
+
+## 30.28 Story opportunities
+
+- A gifted heir reaches a breakthrough early but suffers a lasting control problem because their instructors prioritised speed.
+- A low-status student is blamed for a failed attempt that was actually caused by a contaminated crystal.
+- A family hides the injury rate of its prestigious cultivation method.
+- The protagonist discovers that a bottleneck is caused by an unsuitable training method rather than weak aptitude.
+- A cultivator with permanent impairment becomes the best strategist in a military academy.
+- A neutral examiner challenges a powerful family's claim that one of its descendants reached Transcendent Core.
+- A mana-vein disaster interrupts multiple breakthroughs and exposes unsafe institutional practices.
+- A beast refuses to participate in a joint technique after recognising the tamer's core instability.
+- A rival faction sabotages a training chamber and frames a student's failure as lack of talent.
+- A character chooses a slower, safer route while their peers pursue dangerous prestige.
+
+## 30.29 Decisions still required before the breakthrough and core-damage system becomes canon
+
+1. Should every realm transition use the shared accumulation, readiness, transition, stabilisation and verification sequence?
+2. What exact structural change defines each of the nine proposed Core Realms?
+3. What measurable evidence is required to certify each realm?
+4. How long must a new core state remain stable before a breakthrough is confirmed?
+5. Can a person partially advance and remain in an unstable intermediate state, or must the transition either complete or fail?
+6. How common are bottlenecks, and how often can they be resolved through method changes?
+7. Does every person have a natural maximum capacity, or can capacity continue to develop with diminishing returns?
+8. What are the precise symptoms and mechanisms of core instability versus structural injury?
+9. Which types of core damage can be fully repaired, partially repaired or never repaired?
+10. Can a person with a damaged core still use low-output techniques or maintain a bonded partnership safely?
+11. Can mana crystals assist a breakthrough, and what are the exact risks and limits?
+12. What role can healers and Light-family techniques play in core rehabilitation without violating established healing limits?
+13. Who has authority to certify a realm across family borders?
+14. Should serious breakthrough incidents be reported to neutral institutions?
+15. What is the actual nature and evidence threshold of Transcendent Core?
+
+**Integration principle:** A breakthrough is a verified structural transition. Readiness requires more than accumulated mana; bottlenecks require diagnosis; failure has a range of outcomes; core damage must be distinguished from low aptitude; and rehabilitation depends on the injury rather than prestige or wishful thinking. Advancement should be meaningful because it is earned, limited and consequential.
