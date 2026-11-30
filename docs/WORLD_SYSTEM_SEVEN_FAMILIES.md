@@ -10601,3 +10601,569 @@ Do not use these terms interchangeably.
 15. What is the actual nature and evidence threshold of Transcendent Core?
 
 **Integration principle:** A breakthrough is a verified structural transition. Readiness requires more than accumulated mana; bottlenecks require diagnosis; failure has a range of outcomes; core damage must be distinguished from low aptitude; and rehabilitation depends on the injury rather than prestige or wishful thinking. Advancement should be meaningful because it is earned, limited and consequential.
+
+
+# 31. Human Cultivation Resources, Mana Crystals and Mana Vein Economy
+
+**Development status:** Proposed shared framework. This section connects the cultivation systems in Sections 22 and 28–30 with the world's resource economy, geography, trade and political structures. It does not silently establish unresolved mechanics as canon. In particular, the direct use of crystals as supplemental mana for a human cultivator remains an open decision.
+
+## 31.1 Core principle: cultivation depends on more than personal talent
+
+Cultivation is an individual process, but it takes place within a material world. Mana exists in the environment; people need time, safe conditions, instruction and access to suitable places to cultivate. Crystals, mana-rich land, tools, transport, medical care and reliable information can all influence opportunity.
+
+Resources must not become a shortcut that makes wealth equal to cultivation rank. A wealthy family may provide safer facilities, better instructors and more consistent training, but it cannot purchase genuine understanding, compatibility, structural readiness or a guaranteed breakthrough. A poor cultivator may progress through discipline, patience, good instruction and favourable circumstances, although limited access can make the path harder.
+
+**Shared rule:** Resources improve conditions and options; they do not replace aptitude, practice, adaptation, partnership, readiness or personal effort.
+
+## 31.2 Separate the resource categories
+
+The setting should distinguish resources that are often casually grouped together:
+
+1. **Ambient mana:** Mana present in the environment and available for natural interaction with living systems and cultivation.
+2. **Mana veins:** Geographical structures or zones through which mana is concentrated, distributed or renewed. Their exact physical nature remains to be defined.
+3. **Mana crystals:** Solid formations containing concentrated or structured mana. Their forms, quality and uses vary.
+4. **Cultivation facilities:** Buildings, chambers, equipment and prepared environments that help people train safely or consistently.
+5. **Knowledge resources:** Scripts, methods, maps, measurements, research, records and qualified instructors.
+6. **Biological resources:** Medicinal plants, specialised foods, beast-derived materials and other products that may support health or recovery, subject to safety and ethical rules.
+7. **Labour and services:** Miners, surveyors, engineers, appraisers, transporters, guards, healers, refiners and maintenance workers.
+
+These categories are related but not interchangeable. A crystal deposit is not automatically a safe cultivation site; a high-mana site is not automatically suitable for every affinity; and owning a cultivation chamber does not confer the knowledge to use it correctly.
+
+## 31.3 Mana veins: proposed geographical model
+
+A mana vein is provisionally defined as a persistent geographical concentration or pathway of mana. It may follow deep geological structures, underground water systems, ancient formations, mountain roots, volcanic systems or other natural features. This is a worldbuilding model, not yet a final explanation of the origin of mana.
+
+Mana veins may differ in:
+
+- **Density:** How much mana is present in a given area or volume.
+- **Flow:** Whether mana is relatively still, slowly circulating or moving through a discernible route.
+- **Stability:** Whether conditions remain consistent or fluctuate sharply.
+- **Composition:** Whether the local mana is broadly neutral, carries a pronounced elemental tendency or contains mixed patterns.
+- **Reach:** Whether the concentration is local, regional or connected to a larger network.
+- **Renewal:** Whether the site appears to recover after extraction or use, and at what rate.
+- **Contamination:** Whether foreign patterns, industrial residue, damaged formations or hostile influences make the site unsafe.
+- **Seasonality:** Whether weather, tides, volcanic activity, migration or other cycles alter its behaviour.
+
+A vein is not necessarily a literal underground river of visible energy. Some may be detected only through instruments, long-term measurements or biological indicators. The exact metaphysics and measurement system remain open.
+
+## 31.4 Mana vein sites and their practical classifications
+
+For mapping and administration, institutions may use descriptive site classifications rather than treating every site as a mine.
+
+- **Ambient concentration zone:** A naturally mana-rich area with no confirmed continuous vein.
+- **Vein trace:** Evidence of a possible pathway, not yet sufficiently mapped.
+- **Confirmed vein:** A verified concentration with repeatable measurements.
+- **Vein junction:** A location where two or more pathways appear to meet or interact.
+- **Crystal-bearing formation:** A site where solid mana crystals occur.
+- **Cultivation-compatible site:** A location assessed as suitable for a defined training purpose and population.
+- **Restricted or unstable site:** A location with dangerous fluctuations, contamination, collapse risk or ecological sensitivity.
+- **Depleted or recovering site:** A location where extraction or disturbance has reduced usable output, or where recovery is being monitored.
+
+These are administrative descriptions, not universal power tiers. A small stable site may be more useful for an academy than a powerful but unstable junction.
+
+## 31.5 Mana crystals: forms and distinctions
+
+The established world includes mana crystals in several physical forms: round or spherical pieces, diamond-like formations, crystal clusters and ore-bearing material. These forms should remain meaningful without assuming that shape alone determines quality.
+
+Proposed material categories:
+
+- **Nodules and spheres:** Rounded formations that may be easier to handle, count and transport.
+- **Faceted crystals:** More regular or sharply structured pieces that may be easier to classify by visible features.
+- **Crystal clusters:** Multiple formations attached to a shared matrix; individual pieces may differ in quality.
+- **Vein crystals:** Crystals embedded within a larger geological formation.
+- **Mana-bearing ore:** Ordinary mineral material mixed with recoverable mana-bearing inclusions.
+- **Fragment and dust:** Broken or processed material, potentially useful for industrial applications but difficult to assess consistently.
+
+The physical form does not by itself establish purity, capacity, stability, elemental affinity, age or safe use. A large crystal can be flawed; a small crystal can be unusually stable; a beautiful specimen can be nearly useless for a particular application.
+
+## 31.6 Crystal quality: assess several properties separately
+
+A proposed appraisal record should measure distinct properties instead of assigning one vague quality grade:
+
+1. **Mana content:** Estimated quantity of mana held in the sample.
+2. **Concentration:** Mana content relative to the material's size or mass.
+3. **Stability:** How consistently the mana pattern is retained.
+4. **Purity:** The degree of unwanted material or disruptive patterning.
+5. **Affinity profile:** Whether the crystal has a measurable elemental tendency, mixed pattern or no clear alignment.
+6. **Structural integrity:** Whether cracks, inclusions or damage affect handling and intended use.
+7. **Reactivity:** How the sample responds to controlled exposure, tools or environmental changes.
+8. **Provenance:** Where and under what conditions it was extracted, processed and stored.
+
+No single property should be used as a substitute for the others. In particular, high mana content does not guarantee high stability or safe handling.
+
+## 31.7 Crystal grades and commercial language
+
+Merchants and institutions may use commercial grades for convenience, but the grades should be supported by published measurement standards. A provisional descriptive scale could be:
+
+- **Unverified:** No reliable appraisal has been completed.
+- **Utility grade:** Suitable for ordinary industrial or low-risk applications.
+- **Refined grade:** Consistent enough for specialised tools or controlled facilities.
+- **High grade:** Unusually strong performance across one or more measured properties.
+- **Exceptional specimen:** Rare material requiring individual assessment and traceable custody.
+
+These are trade descriptions, not cultivation realms, beast ranks or universal power levels. A buyer should be able to inspect the underlying measurements and know which property justified the grade. Counterfeit seals, mixed batches and inflated claims are predictable market problems.
+
+## 31.8 What crystals can and cannot do: keep the mechanics conservative
+
+The following uses are reasonable proposed applications, subject to later technical definition:
+
+- Calibration and testing of mana-measuring instruments.
+- Operation or maintenance of certain mana-powered tools and infrastructure.
+- Controlled lighting, heating, signalling or other specialised devices.
+- Research into mana patterns, elemental tendencies and vein behaviour.
+- Construction of regulated cultivation facilities.
+- Storage or transport of mana for a defined technical purpose, if the storage rules are later established.
+- Medical or recovery equipment where a safe mechanism is demonstrated.
+
+**Not yet confirmed:** Whether humans can directly absorb mana from a crystal to accelerate core development, whether crystals can temporarily increase available mana, or whether a crystal can stabilise a damaged core.
+
+Until those rules are decided, crystals must not be treated as consumable experience points. They cannot guarantee a breakthrough, instantly raise a Core Realm, repair any injury, create talent or replace the cultivation script. If direct supplementation is eventually permitted, it must have limits, compatibility requirements, measurable costs and meaningful risks.
+
+## 31.9 Mana veins and cultivation facilities
+
+A mana-rich location may support a cultivation facility, but the facility must be designed around measured conditions and the needs of its users.
+
+Possible facility types:
+
+- **Public cultivation hall:** General-purpose space for supervised practice.
+- **Quiet chamber:** A controlled environment for concentration and low-distraction exercises.
+- **Affinity study room:** A facility designed to observe a particular mana pattern without assuming exclusive access.
+- **Core recovery ward:** A medical setting for assessment and rehabilitation, not a shortcut to repair.
+- **Research chamber:** A controlled space for instruments, experiments and repeatable measurements.
+- **Beast-compatible habitat:** A facility designed around the biology, comfort and safety of a particular species or individual beast.
+- **Vein observation station:** A site used to monitor local mana conditions and environmental change.
+
+A facility must record its operating conditions. A chamber that is safe for one cultivator may be unsuitable for another; high concentration can be counterproductive if the individual cannot regulate exposure.
+
+## 31.10 Access to cultivation resources
+
+Access may be organised through several systems:
+
+- Household or family-owned facilities.
+- Clan academies and training institutions.
+- Public facilities maintained by local governments.
+- Licensed private cultivation halls.
+- Military or specialist facilities with restricted admission.
+- Neutral institutions operating under cross-family agreements.
+- Independent facilities in towns, ports, mining settlements and frontier communities.
+
+Access rules should be transparent enough to expose privilege and corruption. Fees, scholarships, work-exchange arrangements, public quotas, medical priority and emergency access can all create social tensions.
+
+Family membership should not automatically grant unlimited access to every resource. A branch may have its own charter, local obligations and budget. Likewise, non-family residents should not be assumed to have no rights in a territory where they live and contribute.
+
+## 31.11 Ownership, sovereignty and resource rights
+
+A mana vein may cross several estates, settlements, territories or political borders. Ownership of the surface land should not automatically settle every question about the vein beneath it.
+
+A resource-rights framework should distinguish:
+
+1. **Land title:** Who legally holds the surface property?
+2. **Extraction rights:** Who may remove crystals or ore, and under what licence?
+3. **Use rights:** Who may access the site for cultivation, research, water, transport or other purposes?
+4. **Safety authority:** Which institution can suspend operations?
+5. **Environmental responsibility:** Who must prevent or repair damage?
+6. **Revenue rights:** How are fees, taxes, royalties and community benefits distributed?
+7. **Transit rights:** Can workers, inspectors and goods cross neighbouring land?
+8. **Dispute jurisdiction:** Which court, council or treaty body resolves overlapping claims?
+
+A family may possess ancestral authority in its territory, but its branches and residents can still have competing legal interests. Resource rights should create political negotiation, not an automatic licence for unlimited extraction.
+
+## 31.12 Extraction and mining standards
+
+Mana crystal extraction is a specialised occupation rather than ordinary digging. Workers need geological knowledge, safe handling procedures, appropriate equipment and reliable measurements.
+
+A proposed extraction sequence:
+
+1. Survey the site and map the visible formation.
+2. Establish baseline mana and environmental readings.
+3. Identify unstable sections, nearby habitats and water systems.
+4. Approve an extraction plan and define restricted zones.
+5. Use methods appropriate to the formation rather than applying force indiscriminately.
+6. Separate intact crystals, clusters, ore and waste material.
+7. Record the quantity, quality, location and custody of each batch.
+8. Inspect the site after extraction and compare readings with the baseline.
+9. Monitor recovery, structural stability and ecological effects.
+10. Close or restrict the site when safety thresholds are exceeded.
+
+Unsafe extraction may fracture a vein, destabilise a cavern, contaminate a water source, expose workers to hazardous mana patterns or disturb nearby beasts. The exact physical consequences should be developed consistently rather than invoking arbitrary explosions whenever the plot needs one.
+
+## 31.13 Extraction limits and site recovery
+
+A mana vein should not be an infinite mine unless that is an explicitly established property of a particular site. Different formations may respond differently to extraction and disturbance.
+
+Proposed site conditions:
+
+- **Stable:** Current use remains within approved limits.
+- **Stressed:** Measurements show a persistent change requiring reduced activity.
+- **Degraded:** Output, stability or environmental conditions have deteriorated.
+- **Recovering:** Extraction has stopped or been reduced while the site is monitored.
+- **Critical:** Continued activity presents an immediate risk.
+- **Closed:** The site is legally or physically unavailable for extraction or general access.
+
+Recovery rates should be site-specific. Some formations may recover slowly, some may be effectively non-renewable on human timescales, and some may recover only when connected environmental conditions are restored. Do not assign a universal regeneration rate without deciding how mana veins function.
+
+## 31.14 Ecological relationship between veins and beasts
+
+Mana-rich environments can influence local ecosystems, but they should not make every nearby beast automatically stronger or more dangerous.
+
+Possible relationships include:
+
+- Species that prefer particular mana densities or elemental patterns.
+- Migration routes that follow seasonal changes in mana conditions.
+- Nesting and breeding grounds near stable concentrations.
+- Plants that grow differently in particular mana environments.
+- Beasts that naturally consume, filter, store or react to environmental mana.
+- Territorial conflict around water, food, shelter or a stable mana source.
+- Ecological disruption when mining, roads or cultivation facilities alter habitats.
+
+A beast living near a vein may be adapted to the environment rather than simply empowered by it. Removing a crystal deposit may affect nesting grounds, food chains or migration, even if the beast never uses crystals directly.
+
+This links resource extraction to the species taxonomy, beast cultivation and conservation rules in Sections 23–26.
+
+## 31.15 Elemental composition and cross-family resource use
+
+Some mana sites may show a strong elemental tendency; others may be mixed or broadly neutral. The presence of an elemental pattern does not mean that only one family can use the site.
+
+Proposed principles:
+
+- Elemental tendency can make a site more suitable for certain studies or techniques.
+- A strong affinity does not guarantee compatibility for every individual of that element.
+- Mixed sites may be valuable for research, trade or cross-family training, but can be harder to regulate.
+- Neutral or weakly aligned sites may be more practical for general public facilities.
+- A site's elemental profile can change, fluctuate or be misread; repeated measurements matter.
+- No family should have an automatic monopoly on every resource carrying its element.
+
+The Dark Family's unusual capacity to cultivate beasts across the other six elements remains a separate and sensitive matter. This section does not expose, explain or broaden that secret. Publicly documented cross-element resource use should not reveal Dark's hidden cultivation capability by implication.
+
+## 31.16 Seven-family resource specialisations
+
+The following are proposed tendencies based on each family's established civilisation identity. They are not exclusive monopolies.
+
+- **Dark — Eternal Abyss Clan:** Could prioritise secure resource stewardship, defensive infrastructure, specialised appraisal and carefully controlled research. Its ancestral territory and political institutions should retain their established sovereignty and internal checks. Public resource policy must not reveal the secret of its cross-element beast cultivation.
+- **Earth — Mountain Throne Clan:** Strong in deep geology, mine safety, structural engineering, underground transport, stone-supported facilities and long-term site stability. Its danger is overconfidence in extraction and the political influence of mining interests.
+- **Wind — Heavenly Sky Clan:** Strong in surveying, mapping, aerial transport, remote observation, courier networks and early-warning systems for changing site conditions. Its challenge is access, route control and information ownership.
+- **Lightning — Thunder Sovereign Clan:** Strong in precision instruments, measurement standards, controlled experiments, calibration, monitoring and technical processing. Its danger is over-regulation, secrecy or treating measurable data as the whole truth.
+- **Light — Sacred Dawn Clan:** Strong in public access programmes, medical support, education, restoration, ecological stewardship and transparent records. Its historical betrayal of Dark remains a separate unresolved political truth; benevolent institutions do not erase that history.
+- **Fire — Crimson Flame Clan:** Strong in mining machinery, refining, furnaces, industrial processing, high-temperature materials and large-scale infrastructure. Its danger is labour exploitation, environmental damage and the pressure to keep production running.
+- **Water — Azure Tide Clan:** Strong in watershed monitoring, ports, river transport, coastal extraction, fisheries, water safety and distribution networks. Its challenge is balancing trade, public water rights and ecosystem protection.
+
+Cross-family collaboration should remain possible. These are areas of accumulated expertise, not elemental restrictions.
+
+## 31.17 Resource economy and the value chain
+
+The mana-resource economy extends far beyond the person who owns a mine.
+
+A typical value chain may include:
+
+1. Prospectors and surveyors locating possible sites.
+2. Local authorities and landholders negotiating access.
+3. Geological specialists mapping the formation.
+4. Licensed extraction companies and their workers.
+5. Safety inspectors and environmental monitors.
+6. Sorters, appraisers and independent assay houses.
+7. Refiners and material processors.
+8. Secure storage and transport companies.
+9. Wholesalers, merchant leagues and brokers.
+10. Toolmakers, facility operators, researchers and end users.
+11. Reclamation teams and long-term site monitors.
+
+Each stage creates employment, fees, expertise and opportunities for corruption. A small mining settlement may become wealthy through transport and services even if it owns no major vein. Conversely, a territory with a valuable deposit may remain poor if outside powers control extraction, processing and trade.
+
+## 31.18 Pricing and valuation
+
+Mana-resource prices should not be based on a single universal measure. A defensible valuation may consider:
+
+- Quantity and concentration.
+- Stability and purity.
+- Elemental profile and demand.
+- Structural integrity and ease of processing.
+- Provenance and certification.
+- Extraction difficulty and worker risk.
+- Transport distance, security and insurance.
+- Legal restrictions, quotas and export duties.
+- Current supply, industrial demand and research demand.
+- Environmental restoration obligations.
+
+A rare crystal is not automatically expensive if it has no reliable application; a common grade may be strategically important because it is required in large quantities. Prices can vary between regions and change during shortages, wars, disasters or trade disputes.
+
+## 31.19 Certification, appraisal and chain of custody
+
+A functioning market needs trust. The proposed Independent Beast Markets and Appraisers' Registry from Section 21 can be complemented by a neutral Mana Materials and Vein Survey Registry.
+
+A certificate should record:
+
+- Unique sample or batch identifier.
+- Source location and extraction date.
+- Extractor or licensed operator.
+- Material form and weight or dimensions.
+- Measurement method and instrument calibration.
+- Mana content, concentration, stability and purity.
+- Elemental profile and uncertainty range.
+- Known defects, contamination or handling warnings.
+- Appraiser identity and institutional affiliation.
+- Transfer history and any later re-testing.
+
+High-value samples may require two independent assessments. A certificate should disclose uncertainty rather than pretending that every measurement is exact. A sample's condition can change during storage or transport, so a past appraisal is not always proof of present quality.
+
+## 31.20 Trade routes and inter-family dependencies
+
+The resource economy should connect to the trade routes and diplomacy established in Sections 11 and 21.
+
+- Earth may supply specialist extraction equipment, structural materials and mine engineering.
+- Fire may supply refined components, furnaces, machinery and processed materials.
+- Lightning may supply measurement instruments, monitoring systems and precision tools.
+- Wind may supply mapping, courier services, aerial survey and rapid transport.
+- Water may supply river and coastal shipping, port services and watershed expertise.
+- Light may supply medical services, education, restoration and ecological programmes.
+- Dark may supply selected engineering, defensive systems, specialist services and carefully controlled materials without exposing its secret.
+
+A route can be disrupted by weather, terrain, war, political restrictions, banditry, beast migration or a damaged bridge or port. Resource security therefore depends on logistics and diplomacy as much as on the deposit itself.
+
+## 31.21 Black markets, smuggling and resource crime
+
+High-value, restricted or poorly documented resources create predictable criminal markets.
+
+Possible offences include:
+
+- Illegal extraction from protected or disputed sites.
+- Theft from storage facilities or transport convoys.
+- False certificates and grade inflation.
+- Mixing high-grade and low-grade material to deceive buyers.
+- Selling contaminated or unstable crystals without disclosure.
+- Smuggling through neutral markets or remote routes.
+- Bribing inspectors or falsifying environmental reports.
+- Coercing local communities into surrendering access rights.
+- Sabotaging rival mines or survey instruments.
+- Selling restricted research samples or stolen maps.
+
+Not every independent trader is a criminal. Some may operate legally in jurisdictions where formal institutions are weak or expensive. The story should distinguish informal trade, regulatory evasion, fraud and violent resource crime.
+
+## 31.22 Resource conflicts and political leverage
+
+Mana resources can create conflict without requiring every dispute to become a war.
+
+Common sources of tension:
+
+- A vein crosses the border between two territories.
+- A local settlement claims that extraction threatens its water or livelihood.
+- A family branch wants to keep a site closed while central leadership demands revenue.
+- An academy receives preferential access over public cultivators.
+- A merchant league controls the only safe transport route.
+- A neutral appraiser discovers that a powerful family has falsified its reserves.
+- A mine's closure threatens jobs and essential services.
+- A resource shortage forces a military, medical or industrial institution to compete with civilian needs.
+- A newly discovered vein lies near a protected beast habitat.
+- A foreign power offers investment in exchange for long-term extraction rights.
+
+Resource policy should expose differences between a family's leadership, its branches, its workers, local residents and commercial partners. No family should behave as a single person with one uncontested interest.
+
+## 31.23 Resource governance and public accountability
+
+A responsible resource authority should have clearly divided powers.
+
+Possible functions:
+
+- Site survey and public mapping.
+- Licensing and extraction quotas.
+- Worker safety and technical inspection.
+- Environmental monitoring and restoration.
+- Appraisal standards and fraud investigation.
+- Public access and community consultation.
+- Revenue collection and distribution.
+- Emergency closure and incident investigation.
+- Appeals and independent review.
+
+The authority that grants an extraction licence should not be the only body judging whether the operator complied. Independent inspection, published records and meaningful penalties reduce conflicts of interest.
+
+For Dark, this must integrate with the established Patriarch and Abyssal Council arrangement rather than silently replacing it. For the other six families, the resource authority should fit their distinct constitutions and institutions.
+
+## 31.24 Worker safety, health and professional standards
+
+Mining, refining, transport and instrument work can be dangerous even when mana itself is not inherently hostile. Risks may include cave-ins, dust, heat, pressure, unstable structures, contaminated samples, equipment failure and exposure to unfamiliar mana patterns.
+
+A proposed professional system includes:
+
+- Training and certification for prospectors, miners and surveyors.
+- Site-specific safety plans and evacuation routes.
+- Protective equipment appropriate to the hazard.
+- Limits on exposure and working duration where required.
+- Independent inspection of tools and storage systems.
+- Medical assessment after incidents.
+- Incident reporting and compensation.
+- Recovery and retraining for injured workers.
+- Prohibition of coercive experimentation on workers or beasts.
+- Clear responsibility for abandoned or unsafe sites.
+
+A cultivator's realm should not automatically qualify them as a geologist, engineer, appraiser or physician. Technical competence requires its own training and certification.
+
+## 31.25 Crystals in education and research
+
+Educational institutions may use low-risk samples to teach identification, measurement, handling and instrument calibration. Advanced research sites may require stricter admission, supervision and sample tracking.
+
+Students should learn that:
+
+- Shape is not a reliable quality grade.
+- A high reading does not prove safe use.
+- Affinity does not equal compatibility.
+- An instrument can be miscalibrated.
+- Sample provenance matters.
+- A failed experiment should be recorded rather than concealed.
+- A crystal is a material sample, not a source of effortless advancement.
+
+Academies should not pressure students to handle unstable materials to prove courage. Beast-compatible research must also account for the animal's welfare and consent.
+
+## 31.26 Resource inequality and social mobility
+
+Resource access can reinforce class divisions. Wealthy families may afford safer facilities, specialist instructors and long-term access to stable sites. Rural settlements may depend on seasonal access or travel to public halls. Workers may live beside a resource that enriches distant owners but receive little benefit.
+
+Possible social responses include:
+
+- Public cultivation halls funded by resource royalties.
+- Scholarships and training grants.
+- Community ownership or revenue-sharing agreements.
+- Worker cooperatives and independent survey guilds.
+- Open access to non-sensitive geological information.
+- Publicly funded safety and rehabilitation services.
+- Limits on exclusive long-term concessions.
+- Local hiring and infrastructure requirements.
+
+These policies can be contested. Some leaders may argue that public access wastes strategic resources; reformers may argue that residents should benefit from the land beneath their homes. The outcome should vary by territory and political coalition.
+
+## 31.27 Resource shortages and emergency allocation
+
+A shortage can affect civilian life, industry, medicine, research and military readiness at the same time.
+
+A proposed emergency allocation order should be transparent and context-dependent rather than automatically favouring the military:
+
+1. Immediate life safety and essential medical needs.
+2. Critical public infrastructure and emergency services.
+3. Essential civilian production and food or water systems.
+4. Repair and maintenance of safety-critical facilities.
+5. Research or specialist work with a clear urgent purpose.
+6. Military requirements justified by a declared and reviewable threat.
+7. Non-essential commercial and private consumption.
+
+This is a suggested policy framework, not a universal law already accepted by all seven families. Emergency rules need time limits, public records, review and compensation where private stock is requisitioned.
+
+## 31.28 Interaction with human cultivation and breakthroughs
+
+Sections 22 and 28–30 establish that human development depends on core structure, aptitude, methods, training, recovery and breakthrough readiness. This resource system must preserve those distinctions.
+
+Resources may improve the conditions in which a person cultivates, but:
+
+- A mana-rich site does not guarantee that a person can absorb or regulate its mana.
+- A crystal's measured content does not equal usable mana for every individual.
+- Access to expensive facilities does not prove superior aptitude.
+- A high-grade sample does not resolve a bottleneck by itself.
+- Recovery resources may support rehabilitation but cannot promise full repair.
+- A breakthrough still requires the relevant structural transition and verification.
+- The cultivation script remains a catalyst, not a creator of mana.
+
+If crystal supplementation is later approved, it must be integrated with the core-damage rules in Section 30 and the method rules in Section 29.
+
+## 31.29 Interaction with beast cultivation and bonding
+
+Beasts may interact with mana-rich environments according to their own species biology. The same crystal or site may be harmless to one species, useful to another and dangerous to a third.
+
+Rules to preserve:
+
+- Beast maturity and Beast Rank are not determined by access to crystals.
+- A beast's natural relationship with a mana vein does not make it a mining tool.
+- A tamer cannot force a beast to consume or handle a material that causes distress or injury.
+- Family breeding programmes must consider long-term health, not just resource tolerance.
+- Habitats and migration routes should be included in site assessments.
+- A bonded partnership does not merge the tamer's core with the beast's core.
+- Crystal access does not automatically improve bond compatibility or partnership progression.
+
+Resource specialists should work with qualified beast handlers and physicians before operating near sensitive habitats.
+
+## 31.30 Records, maps and strategic secrecy
+
+Maps of major mana veins may be commercially valuable and strategically sensitive. A public map can support safe development and community planning, while precise extraction data may expose a site to theft, sabotage or invasion.
+
+A tiered information model is proposed:
+
+- **Public:** General geology, safety warnings, protected areas and approved public facilities.
+- **Licensed professional:** Detailed survey data needed for legitimate work.
+- **Restricted operational:** Exact extraction plans, security arrangements and sensitive infrastructure.
+- **Confidential research:** Unpublished findings, unstable sites and protected biological data.
+- **Strategic:** Information whose disclosure could create a direct security threat, subject to oversight and review.
+
+Secrecy must not be used to conceal worker deaths, environmental damage or fraud. Independent auditors need access to records relevant to public safety. The Dark Family's specific secrets remain protected by their existing canon and should not be inferred from this general classification.
+
+## 31.31 Story and character opportunities
+
+This system creates conflicts that can affect ordinary people as well as powerful cultivators:
+
+- A village discovers that a new mine will cut through its only reliable water source.
+- An apprentice appraiser identifies a forged certificate that implicates a respected merchant house.
+- A survey team finds a vein junction beneath a protected beast breeding ground.
+- A public academy is forced to close its cultivation hall after a resource authority changes access fees.
+- A mining engineer refuses an unsafe order and is blamed for a production crisis.
+- A branch family discovers that the central leadership has concealed a site's declining stability.
+- A mercenary company escorts a crystal shipment while competing factions attempt to redirect it.
+- A supposedly worthless ore sample contains an unusual pattern that researchers cannot reproduce.
+- A neutral registry is pressured to certify a politically important discovery.
+- A family must choose between short-term military supply and long-term civilian infrastructure.
+- A poor but technically gifted character earns influence through accurate surveying rather than combat strength.
+- A beast's migration exposes a previously unknown connection between two mana-rich regions.
+
+These conflicts should be resolved through character choices, institutions, evidence and consequences—not by making every rare crystal a miraculous power-up.
+
+## 31.32 Terminology standard
+
+Use the following terms consistently:
+
+- **Ambient mana:** Mana present in the surrounding environment.
+- **Mana vein:** A persistent geographical concentration or pathway of mana.
+- **Mana vein site:** A mapped location associated with a confirmed or suspected vein.
+- **Mana crystal:** A solid mana-bearing formation.
+- **Mana-bearing ore:** Mineral material containing mana-bearing inclusions.
+- **Crystal batch:** A group of samples recorded and handled as one commercial lot.
+- **Mana appraisal:** A documented assessment of a sample's properties.
+- **Vein survey:** The mapping and measurement of a mana vein or suspected site.
+- **Extraction licence:** Legal permission to remove material under defined conditions.
+- **Cultivation facility:** A prepared environment intended to support cultivation or related training.
+- **Site recovery:** The monitored process by which a disturbed site is allowed to stabilise or recover.
+
+Do not use crystal grade as a synonym for Beast Rank, Core Realm, elemental affinity or a person's aptitude.
+
+## 31.33 Integration checklist for future development
+
+Before a mana resource appears in a major plot or technical explanation, establish:
+
+1. What kind of resource is it: ambient mana, vein, crystal, ore, facility or knowledge?
+2. Who discovered it, who controls it and who has legal access?
+3. What has actually been measured, and what remains uncertain?
+4. What practical use is established rather than merely rumoured?
+5. What are the extraction, transport, storage and safety requirements?
+6. What ecological or community effects does it have?
+7. Which institutions certify and inspect it?
+8. How does it affect the local economy and political balance?
+9. Does it change cultivation conditions without bypassing progression rules?
+10. What can go wrong, and who bears the cost?
+
+## 31.34 Decisions still required before the resource system becomes canon
+
+1. What is the underlying physical or metaphysical nature of mana veins?
+2. Are veins continuous pathways, local reservoirs, networks or several different phenomena?
+3. Do mana veins naturally renew, and what determines their recovery?
+4. Can a vein be permanently depleted or destroyed?
+5. What are the final crystal classifications and measurement units?
+6. Are crystal shapes merely geological forms, or do some shapes have consistent functional differences?
+7. Can crystals store mana outside their natural formation, and for how long?
+8. Can humans directly absorb mana from crystals? If so, under what strict limits and risks?
+9. Can crystals be used to power tools and infrastructure, and what is the conversion mechanism?
+10. Can crystals assist core rehabilitation without violating Section 30's damage limits?
+11. How do beasts of different species interact with crystals and mana veins?
+12. What is the relationship between mana veins, elemental composition and local ecology?
+13. Who owns underground resources when a vein crosses political borders?
+14. Which resource rights belong to residents, landholders, branches and central family authorities?
+15. What neutral institution certifies mana samples and vein surveys?
+16. What minimum safety and environmental standards are recognised across borders?
+17. Which resources are strategically restricted, and who reviews that classification?
+18. How are resource royalties, worker protections and community benefits enforced?
+19. How common are major vein junctions and exceptional crystal deposits?
+20. What are the exact consequences of over-extraction, contamination and failed site recovery?
+
+**Integration principle:** Mana resources shape opportunity, industry, geography and political power, but they do not replace cultivation. Crystals are materials with measurable properties, not automatic advancement tokens. Mana veins are ecological and strategic features whose use carries costs, responsibilities and competing claims. The resource economy should create believable interdependence between the seven families while preserving each family's political identity and the established limits of the cultivation and beast systems.
