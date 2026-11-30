@@ -19963,3 +19963,400 @@ Until the author confirms the open decisions:
 ## 47.35. Recommended next development
 
 The next useful step is **Section 48 — The Protagonist's First-Arc Supporting Cast, Local Rivals, Mentors, Allies and Institutional Relationships**. This should create only the recurring characters needed by the chosen first-arc structure, with independent goals, credible expertise, social positions and relationship trajectories. Before fixing the cast, the author should choose the protagonist's name, the two maternal siblings' identities, the opening cultivation baseline, the assessment route and whether the first arc includes a beast bond.
+
+
+# Section 48 — The Protagonist's First-Arc Supporting Cast, Local Rivals, Mentors, Allies and Institutional Relationships
+
+**Development status:** Proposed supporting-cast architecture. Character functions, pressures and relationship trajectories are established here as design guidance; personal names, genders, ages, exact family ties and final identities remain open unless already confirmed elsewhere. This section supports the eighteen-chapter first-arc blueprint in Section 47 without silently deciding the protagonist's name, the identities of the two maternal siblings, his exact cultivation baseline, the assessment route or whether he forms a beast bond during the first arc.
+
+## 48.1. Purpose and scope
+
+The first arc needs a small, memorable supporting cast whose members make the protagonist's local world feel inhabited and socially connected. They should not exist merely to praise him, obstruct him or deliver exposition. Each recurring character must want something independent of the protagonist, possess a credible reason to be present, and make choices that can change the direction of a scene.
+
+The cast should serve five connected purposes:
+- Make the household hierarchy and concubine-born prejudice visible through ordinary decisions, not only hostile speeches.
+- Make cultivation assessment and entry into beast-taming education feel like real institutions with procedures, limitations and human judgement.
+- Give the protagonist opportunities to learn from people whose expertise differs from his own.
+- Create rivalry based on competing goals, unequal access and differing values rather than cartoonish cruelty.
+- Give beasts and their caretakers meaningful roles without turning any beast into a convenient prize or plot device.
+
+The first arc should introduce only the characters needed to carry these functions. Wider political figures, legendary tamers and distant family leaders can remain offstage.
+
+## 48.2. Cast design principles
+
+Every recurring character should have:
+1. A personal objective that would still exist if the protagonist were absent.
+2. A practical competence or limitation grounded in their role.
+3. A social position that shapes what they can safely say or do.
+4. A private pressure, fear, obligation or contradiction.
+5. A reason to interact with the protagonist more than once.
+6. A relationship trajectory capable of changing through evidence and action.
+
+A character should not be defined by a single adjective such as kind, cruel, clever or cowardly. A strict instructor may be fair but emotionally distant; a helpful peer may also compete for scarce opportunities; a rival may recognise the protagonist's good judgement while still wanting to defeat him.
+
+## 48.3. Recommended core cast size
+
+For an eighteen-chapter opening arc, the recommended active supporting cast is six to eight recurring figures beyond the protagonist:
+- One household authority figure or representative who enforces practical access rules.
+- One assessment or academy-linked professional.
+- One beast-care practitioner or handler.
+- Two peer-level characters with contrasting relationships to competition.
+- One local contact who connects the household to ordinary village or market life.
+- Optionally, one additional family member or household attendant whose role is already supported by established canon.
+
+The father, mother and two maternal siblings are already part of the protagonist's family structure and should be counted as core relationship characters, not treated as new cast slots. Do not add several unrelated cousins, servants, academy prodigies and mysterious strangers simply to populate scenes.
+
+## 48.4. The household gatekeeper
+
+**Role:** A steward, household registrar, senior attendant or other authorised person who manages the practical process by which the protagonist requests access to instruction, assessment, transport, equipment or supervised beast-care work.
+
+**Narrative function:** This character makes the household's social hierarchy operational. They show how prejudice can appear through delays, incomplete notices, inconvenient schedules, selective interpretation of rules or the allocation of limited resources.
+
+**Independent objective:** Keep the household running without attracting blame from powerful relatives. They may value order, job security, family reputation or a long-standing relationship with the principal household.
+
+**Competence:** Understands household procedure, schedules, permissions, supply records and the difference between what a family member is promised and what staff are actually authorised to provide.
+
+**Limitations:** Is not an all-powerful conspirator. They cannot freely override the patriarch, invent resources or control every instructor. Their conduct should be specific enough to be challenged with evidence.
+
+**Relationship trajectory:** Initially procedural and guarded; later may become more respectful if the protagonist behaves responsibly and makes requests through proper channels. Respect need not become affection or active loyalty.
+
+## 48.5. The assessment professional
+
+**Role:** A qualified assessor, visiting instructor or academy-linked practitioner who evaluates the protagonist's current cultivation and readiness for supervised training.
+
+**Narrative function:** Establishes that aptitude is multidimensional and that one examination cannot determine a person's entire future. This character provides credible feedback without becoming a prophecy-giver.
+
+**Independent objective:** Maintain reliable standards, protect students and beasts, and avoid recommending candidates whose readiness has not been demonstrated. They may also be under pressure to process many candidates with limited time.
+
+**Competence:** Can distinguish observation from inference, identify gaps in an assessment and explain what additional evidence would be useful. They know the limits of their own specialty.
+
+**Limitations:** Cannot see the protagonist's hidden destiny, declare his ultimate potential, diagnose every core problem from one test or guarantee access to a rare beast.
+
+**Relationship trajectory:** Begins professionally neutral. The assessor may revise an initial impression when the protagonist provides consistent evidence, but should not become an unquestioning champion. A fair negative finding can be as important as a positive one.
+
+## 48.6. The beast-care practitioner
+
+**Role:** A handler, rehabilitation assistant, beast physician's apprentice or experienced caretaker responsible for a limited supervised care opportunity.
+
+**Narrative function:** Introduces the protagonist to beast needs as practical realities: feeding, rest, stress signals, safe distance, enclosure design, observation records and the difference between fear and aggression.
+
+**Independent objective:** Protect the assigned beast, complete care duties and prevent inexperienced people from causing harm. The practitioner may want to qualify for a better post or protect a fragile professional reputation.
+
+**Competence:** Notices behaviour, routine changes and signs of distress. Can teach safe procedures and explain why a task must be stopped.
+
+**Limitations:** Is not automatically a master tamer, healer or authority on every species. They may misread an unfamiliar condition and should be willing to consult a specialist.
+
+**Relationship trajectory:** Trust develops through reliability, accurate reporting and respect for boundaries. The practitioner should not reward recklessness simply because the protagonist meant well.
+
+## 48.7. The peer competitor
+
+**Role:** A candidate of similar age or training stage who competes for a limited place, assessment slot, equipment allocation or recommendation.
+
+**Narrative function:** Gives the protagonist a peer-level comparison without making the story's conflict depend entirely on aristocratic cruelty.
+
+**Independent objective:** Secure a credible training opportunity, meet family expectations, prove personal competence or avoid being sent into an unwanted occupation.
+
+**Competence:** May have stronger formal instruction, better equipment, more experience or a particular practical skill. Their advantage should be real rather than fraudulent by default.
+
+**Limitations:** Their privilege or preparation does not make them universally superior. They may lack the protagonist's observational habits or may be overly focused on visible performance.
+
+**Relationship trajectory:** Starts as a genuine competitor. They may become a respectful rival, uneasy collaborator or persistent opponent depending on how both behave. A single act of sportsmanship should not erase the competitive stakes.
+
+## 48.8. The peer ally or uncertain friend
+
+**Role:** A second candidate, junior worker or local youth who interacts with the protagonist through shared tasks and ordinary life.
+
+**Narrative function:** Provides a relationship not governed solely by rank or family politics. This character can show humour, ordinary concerns and the practical cost of pursuing a profession.
+
+**Independent objective:** Could seek a stable career, support a household, qualify for a scholarship, care for a family beast or avoid a dangerous path. Choose one grounded goal rather than giving them a secret grand destiny.
+
+**Competence:** Has a useful but bounded skill: recordkeeping, local geography, animal handling, basic repairs, market knowledge or calm communication.
+
+**Limitations:** Is not required to agree with the protagonist. They may withdraw when risk increases, misunderstand his motives or choose their own security.
+
+**Relationship trajectory:** Moves from cautious acquaintance toward conditional trust through shared work. Friendship should be earned in small scenes and may remain imperfect.
+
+## 48.9. The local civilian contact
+
+**Role:** A market worker, courier, village organiser, repairer, food seller, stable keeper or other resident who connects the protagonist's household to the surrounding community.
+
+**Narrative function:** Prevents the opening from becoming an isolated sequence of family rooms and assessment halls. This character makes the local economy, ordinary beast use and reputation visible.
+
+**Independent objective:** Maintain a livelihood, protect family members, fulfil a contract or preserve a local service on which others depend.
+
+**Competence:** Knows the local routes, prices, people, seasonal conditions or practical services relevant to their work.
+
+**Limitations:** Does not possess secret knowledge of every family conflict. Their information may be local, partial and shaped by hearsay.
+
+**Relationship trajectory:** Treats the protagonist according to what he does and how he treats others, while remaining aware of his household status. Their opinion may differ from the family's official view.
+
+## 48.10. Family relationships remain central
+
+The supporting cast must not displace the protagonist's established family relationships. The mother, father and two maternal siblings remain central emotional forces.
+
+The mother may offer insight, caution or practical knowledge while living with the consequences of her crippled cultivation. Do not make her an all-knowing mentor or decide the cause of her condition without author approval.
+
+The father remains publicly cold and ambitious but privately overprotective of each child. His influence should be expressed through choices, permissions, silence, resource allocation and conflicting duties—not through sudden personality reversal.
+
+One maternal sibling secretly resents the protagonist. The resentment should have a personal logic and may be mixed with affection, fear, envy, guilt or a sense of unfairness. Do not reveal the sibling's identity, gender, age or birth order here.
+
+The other maternal sibling should not automatically become the protagonist's unquestioning supporter. Their response can be protective, pragmatic, conflicted or distant, but must be decided consistently with the eventual character design.
+
+## 48.11. Optional household witness
+
+If the opening requires an additional recurring household figure, use one person who has observed the family for years: a tutor, physician, retired handler, attendant or old retainer.
+
+This person may remember earlier household events but must not become a convenient source of every missing fact. Their loyalty can be to a person, a duty, the household institution or their own survival; these are not interchangeable.
+
+Use this slot only if a specific scene requires it. Otherwise, let the household gatekeeper carry the procedural role.
+
+## 48.12. Local institutional relationships
+
+The protagonist's route into beast-taming work should involve recognisable institutional relationships:
+- The household provides permission, funding or a formal introduction where required.
+- The assessor evaluates a defined set of abilities and records uncertainty.
+- The training institution decides whether it can safely accommodate the candidate.
+- The beast-care practitioner controls access to the assigned animal and the work environment.
+- A guardian or authorised adult handles responsibilities that the protagonist cannot legally or practically assume alone.
+- The local community may provide references, rumours or evidence of conduct, but gossip is not a substitute for assessment.
+
+No single individual should be able to bypass all safeguards. Institutional access should be a chain of limited permissions, not a mysterious favour.
+
+## 48.13. How the cast intersects with the eighteen-chapter outline
+
+The cast should enter when the protagonist's immediate objective naturally brings them into the scene.
+
+| First-arc phase | Characters most relevant | Dramatic purpose |
+|---|---|---|
+| Chapters 1–3: household life | Parents, siblings, household gatekeeper, local contact | Establish status, needs and ordinary responsibilities |
+| Chapters 4–6: access and assessment | Gatekeeper, assessor, peer competitor | Show procedure, unequal access and competing goals |
+| Chapters 7–9: assessment result | Assessor, family, peer ally or competitor | Interpret incomplete evidence and establish next steps |
+| Chapters 10–12: beast-care opportunity | Practitioner, assigned beast, peer ally | Test observation, patience and responsibility |
+| Chapters 13–15: consequences | Practitioner, household, peers, family | Show that mistakes have real costs and repair takes work |
+| Chapters 16–18: consequential choice | Protagonist, relevant family members, assessor or practitioner | Resolve the local test and open the next stage |
+
+Do not force every supporting character into every phase. A character can remain absent for several chapters without losing narrative importance.
+
+## 48.14. Rivalry without a disposable villain
+
+The peer competitor should have a legitimate reason to want the same opportunity. Scarcity can produce conflict even when neither candidate is evil.
+
+Possible sources of friction include:
+- Different amounts of prior instruction.
+- Different family expectations and financial pressures.
+- Disagreement about whether caution or visible achievement matters more.
+- A limited number of supervised placements.
+- A misunderstanding caused by incomplete information.
+- A public comparison that neither candidate requested.
+
+If the rival behaves unfairly, give the behaviour a cause and a consequence. Do not excuse deliberate harm merely because the rival is under pressure. Conversely, do not make every disagreement proof of corruption.
+
+## 48.15. Mentorship must have boundaries
+
+A mentor can teach, assess, warn, recommend or provide access within their authority. They cannot solve the protagonist's family position, guarantee a beast bond, erase the consequences of a mistake or provide unlimited resources.
+
+A credible mentor:
+- Explains the reason behind a safety rule.
+- Admits when a question lies outside their expertise.
+- Requires practice and evidence.
+- Corrects mistakes without humiliating a learner for entertainment.
+- Maintains professional boundaries.
+- Can disagree with the protagonist and still act fairly.
+
+Mentorship should increase the protagonist's ability to make decisions, not make him dependent on a powerful adult's approval.
+
+## 48.16. The assigned beast is not a cast prop
+
+If the first arc includes a beast-care opportunity, the beast should be treated as an individual with a species-appropriate temperament, history, needs and boundaries.
+
+The beast may be recovering, stressed, young, unfamiliar with the protagonist or simply uninterested in him. None of these conditions implies that it is destined to bond with him.
+
+The beast-care practitioner remains responsible for safety and custody. The protagonist's access is supervised and limited. A successful task may earn further trust from the practitioner, but it does not create ownership, a bond or a guaranteed future partnership.
+
+If the beast rejects contact, the protagonist must respect that refusal. If the beast becomes distressed, the correct response may be to stop, report and seek qualified help.
+
+## 48.17. Character knowledge and information control
+
+Each character should know only what their position, experience and access plausibly allow.
+
+- Household staff may know routines, permissions and rumours but not necessarily private family motives.
+- The assessor knows the limits of the assessment and the candidate's observed performance, not hidden destiny.
+- The beast-care practitioner knows the assigned beast's records and behaviour, not every aspect of its species.
+- Peers know what they have witnessed or been told; they may repeat inaccurate rumours.
+- Local civilians know local reputation and practical affairs, not the full political history of the Seven Families.
+- Family members may conceal, misunderstand or reinterpret events, but their knowledge should remain consistent with Section 45.
+
+Do not use a supporting character as a mouthpiece for the full world bible. Reveal information when a character has a reason to explain it and the listener has a reason to care.
+
+## 48.18. Distinct dialogue voices
+
+Differentiate voices by priorities and habits rather than exaggerated accents.
+
+- The gatekeeper speaks in permissions, schedules, obligations and consequences.
+- The assessor uses precise distinctions, qualified conclusions and questions.
+- The practitioner refers to observable behaviour, routine and safety.
+- The peer competitor speaks in comparisons, goals and defensiveness.
+- The peer ally notices practical details and may use humour to manage uncertainty.
+- The local civilian speaks from experience with prices, routes, people and daily risk.
+- Family members use shared history, indirect meaning and emotional shorthand.
+
+Avoid giving every character the protagonist's vocabulary or the author's complete knowledge of the setting.
+
+## 48.19. Social position and unequal opportunity
+
+The cast should reveal that opportunity is distributed through several overlapping factors: family status, money, location, prior instruction, access to equipment, time, health, references and institutional capacity.
+
+A candidate from a respected branch may have better preparation without being personally malicious. A candidate from a modest household may be skilled but unable to afford repeated assessments. A professional may be fair yet constrained by limited places.
+
+The protagonist's concubine-born status matters, but it should not explain every setback. Some obstacles should arise from ordinary scarcity, his own inexperience or the legitimate needs of others.
+
+## 48.20. Relationship progression ledger
+
+Track each recurring relationship through observable changes:
+- **Initial position:** What does the character assume about the protagonist?
+- **First evidence:** What does the protagonist do that confirms or challenges the assumption?
+- **Pressure point:** What conflict tests the relationship?
+- **Choice:** What does each person decide when interests diverge?
+- **Consequence:** What changes in access, trust, reputation or behaviour?
+- **Unresolved tension:** What remains difficult after the scene?
+
+Do not move a relationship from hostility to loyalty in one conversation. A character can respect one action while retaining doubts about the protagonist's judgement or reliability.
+
+## 48.21. Recommended first-arc relationship map
+
+The recommended structure is a web of partial and sometimes conflicting loyalties:
+- The mother offers emotional understanding but cannot remove external barriers.
+- The father protects the protagonist while also participating in a household system that limits him.
+- The resentful sibling may interpret the protagonist's opportunity as another form of unequal attention.
+- The household gatekeeper values procedure and personal security.
+- The assessor values evidence and safety.
+- The practitioner values the beast's welfare and reliable work.
+- The peer competitor values achievement and scarce access.
+- The peer ally values a practical future and may hesitate when risks rise.
+- The local civilian values conduct and dependable relationships more than household prestige.
+
+This is a design map, not a requirement that every character appear or take a fixed side.
+
+## 48.22. Scene functions and cast economy
+
+Before adding a recurring character, identify at least two distinct scene functions they perform. For example, the practitioner can teach beast-care procedure and later enforce a consequence after a mistake. The assessor can explain the assessment and later revise a recommendation based on new evidence.
+
+If two characters perform exactly the same function, combine them or differentiate their authority, expertise and goals. Avoid creating a new named character for a single piece of information that an existing character could naturally provide.
+
+## 48.23. Supporting-character subplots
+
+Keep subplots proportionate to the first arc. Suitable small threads include:
+- A peer competitor balancing training with family obligations.
+- A practitioner trying to protect a neglected but recoverable beast-care programme.
+- A local civilian facing a seasonal supply or transport problem.
+- A household gatekeeper caught between a superior's instruction and a fair procedure.
+- A peer ally deciding whether a stable professional route is worth more than a prestigious but uncertain opportunity.
+
+These threads should intersect with the protagonist's choices without replacing the central story. Do not introduce a large conspiracy, hidden royal identity or ancient prophecy through a minor character.
+
+## 48.24. Character flaws and accountability
+
+Every important supporting character should be capable of error. The gatekeeper may overvalue procedure; the assessor may underestimate a candidate after a limited observation; the practitioner may be exhausted; the rival may misinterpret caution as weakness; the ally may avoid a difficult truth.
+
+An error should have a plausible cause and a proportionate consequence. Accountability can involve correction, apology, changed procedure, lost trust or professional review. Forgiveness is not automatic, and a character's good intention does not erase harm.
+
+## 48.25. First-arc cast continuity rules
+
+Maintain a compact record for each recurring figure:
+- Name and confirmed identity.
+- Age and family or social position, once decided.
+- Occupation, authority and limits.
+- Independent objective and immediate pressure.
+- Knowledge available at the current chapter.
+- Skills, resources and blind spots.
+- Initial view of the protagonist.
+- Relationship changes and unresolved conflict.
+- Beast-care responsibilities, if any.
+- Last appearance and next plausible reason to reappear.
+
+Do not invent missing fields during drafting. Mark them as undecided until the author confirms them.
+
+## 48.26. Recommended provisional cast roster
+
+For planning, use role labels rather than permanent names:
+1. **Household Gatekeeper** — controls practical requests and access procedures.
+2. **Assessment Professional** — evaluates current readiness and explains limitations.
+3. **Beast-Care Practitioner** — supervises the limited care opportunity.
+4. **Peer Competitor** — seeks the same scarce training opportunity.
+5. **Peer Ally** — shares practical work and a different view of success.
+6. **Local Civilian Contact** — connects household events to the surrounding settlement.
+7. **Optional Household Witness** — included only if a specific scene requires their history or authority.
+
+The first six roles are the recommended working roster, not mandatory final characters. The optional seventh role should be omitted unless it solves a clear narrative need.
+
+## 48.27. What this section deliberately does not decide
+
+This section does not establish:
+- The protagonist's name.
+- The names, genders, ages, birth order or exact personalities of the two maternal siblings.
+- The names, genders or ages of new supporting characters.
+- The protagonist's exact opening cultivation realm, aptitude or affinity.
+- The exact assessment route or institution.
+- Whether the first arc ends with a beast bond.
+- The identity, species, rank, lineage or eventual bond status of any beast encountered.
+- The definitive names or political status of Blackstone Vale, Hollowbridge Village or other proposed local places.
+- A hidden conspiracy behind the assessment or the household.
+- Any new fact about the Light Family's knowledge of the ancient betrayal.
+
+These remain author decisions or future development tasks.
+
+## 48.28. Integration with existing world systems
+
+The supporting cast must follow the established systems:
+- Human cultivation and aptitude remain multidimensional as described in Sections 22 and 28–30.
+- Beast development and classification remain distinct from human realms as described in Sections 23–27.
+- Beast welfare, contracts, custody and legal rights follow Sections 33 and 36.
+- Academy access and certification follow Section 34 without copying the Dark Family's unique academy structure into every institution.
+- Social status and professional life follow Section 35.
+- Medicine, injury, rehabilitation and recovery follow Section 38; healing is limited and does not erase trauma or guarantee restoration.
+- Local transport, communication and public services follow Section 39.
+- The protagonist's family psychology and first-arc plot remain consistent with Sections 45–47.
+
+## 48.29. Common supporting-cast mistakes to avoid
+
+Avoid:
+- Introducing too many named characters before readers understand the protagonist's immediate problem.
+- Making every adult either secretly kind or secretly corrupt.
+- Making every peer a bully, genius or future best friend.
+- Giving a mentor authority over systems they do not control.
+- Making a beast's trust a reward for one dramatic act.
+- Using a local civilian as an implausibly complete source of political history.
+- Solving prejudice through one public speech.
+- Resolving family resentment through a single apology.
+- Making the protagonist uniquely competent at every task.
+- Giving supporting characters unexplained knowledge of the ancient betrayal.
+- Allowing a character's social rank to replace evidence of skill or professional qualification.
+
+## 48.30. Open author decisions
+
+The following should be decided gradually, not all at once:
+1. Which supporting roles should receive permanent names in the first draft?
+2. Who is the first peer competitor, and what concrete opportunity do they risk losing?
+3. Who is the peer ally, and what independent career or family goal shapes their choices?
+4. What institution or professional body conducts the protagonist's assessment?
+5. Is the beast-care practitioner attached to the household, a local clinic, a market facility or an academy?
+6. What local civilian contact best connects the protagonist to Blackstone Vale or the eventual confirmed starting settlement?
+7. Does the optional household witness add necessary evidence or merely repeat information?
+8. Which supporting character first recognises the protagonist's good judgement, and what observable action earns that recognition?
+9. Which character misjudges him for a reason that is understandable but not justified?
+10. Which relationship remains unresolved at the end of the first arc?
+
+## 48.31. Canon protection and recommendation
+
+Until the author confirms otherwise:
+- Treat all new supporting-character roles and relationship maps as proposed design, not fixed canon.
+- Preserve the protagonist's established age, family position and maternal background.
+- Preserve the father's public ambition and private overprotectiveness without simplifying either.
+- Preserve the two maternal siblings and the fact that one secretly resents the protagonist; do not assign identities prematurely.
+- Do not fix the protagonist's name, exact cultivation level, aptitude or first beast.
+- Do not guarantee a first-arc bond.
+- Keep the beast's agency, welfare and legal status intact.
+- Keep assessment outcomes evidence-based and limited.
+- Keep the first arc local, character-driven and proportionate.
+
+**Recommended next development:** Section 49 — The Protagonist's First-Arc Chapter-by-Chapter Scene Plan and Drafting Continuity Ledger. It should convert the eighteen-chapter outline into scene-level objectives, point-of-view limits, emotional turns, worldbuilding reveals and chapter-end hooks while leaving unresolved author decisions visibly open.
