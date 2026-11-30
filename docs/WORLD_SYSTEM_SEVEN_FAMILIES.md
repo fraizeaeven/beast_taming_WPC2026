@@ -17138,3 +17138,671 @@ Until the author resolves the open decisions:
 - Preserve local residents' rights when family branches or external powers operate within their territories.
 
 **Recommended next development:** Section 43 — Global History, Chronology and the Seven Families' Ancient Betrayal. Once the political geography is established as a framework, the next major need is a coherent historical timeline: how mana cultivation, beast taming, kingdoms, the Seven Families, the ancient promise, the Sixfold coalition and the betrayal of Dark developed over time. This should carefully separate confirmed events, disputed histories and secrets that the author has not yet revealed.
+
+
+---
+
+# Section 43 — Global History, Chronology, Ancient Promises and the Seven Families' Betrayal
+
+**Development status:** Proposed historical framework with protected established facts. This section organises the world's past into eras, distinguishes evidence from tradition and propaganda, and develops folklore that inspires children to become beast tamers. It does not invent a definitive date system, reveal the full secret of the ancient promise or settle every hidden motive behind the betrayal.
+
+## 43.1. Purpose and Historical Method
+
+The world needs a history that explains how its present institutions came to exist. The history must connect mana, beast populations, human cultivation, beast partnerships, kingdoms, the Seven Families, trade, warfare and cultural memory.
+
+Historical writing must distinguish:
+- **Established premise:** facts already decided by the author.
+- **Proposed reconstruction:** a coherent explanation offered for later approval.
+- **Contemporary evidence:** records, artefacts, ruins, inscriptions, biological evidence and surviving testimony.
+- **Official history:** an account promoted by a government, family or institution.
+- **Oral tradition:** stories preserved through families and communities.
+- **Myth and legend:** culturally meaningful stories that may contain symbolic, distorted or partial historical material.
+- **Disputed interpretation:** competing explanations of the same evidence.
+- **Concealed truth:** information deliberately hidden by people or institutions.
+- **Unknown:** a question for which the author has not yet decided the answer.
+
+A compelling history does not require every mystery to be solved. Characters should be able to encounter reliable facts, mistaken traditions, deliberate lies and evidence whose meaning remains uncertain.
+
+## 43.2. Protected Historical Facts
+
+The following points must remain consistent:
+1. The world contains mana, mana veins, mana crystals and living beings capable of developing mana cores.
+2. Beast taming and cultivation developed into distinct but connected practices.
+3. The Seven Families emerged as major elemental powers: Fire, Water, Earth, Wind, Lightning, Light and Dark.
+4. The six families other than Dark formed a loose alliance against Dark in the historical conflict.
+5. Light masterminded the betrayal of Dark.
+6. The Dark Family was betrayed after an ancient promise and was forced into a position of severe political and existential vulnerability.
+7. The present-day extent of knowledge about Light's role remains unresolved. Do not assume all Light descendants or institutions know the truth.
+8. Dark possesses an ancient secret connected to its ability to cultivate beasts of the other six elements, a capability that helped motivate fear and betrayal.
+9. Dark's independent ancestral territory and its established political institutions remain intact.
+10. The current political status of the Sixfold Accord is not yet fixed.
+
+The detailed chronology below is a proposed structure. It must not quietly change these facts.
+
+## 43.3. Historical Scale and Dating
+
+Use relative eras until a global calendar and exact dates are approved. Dates can later be assigned through a consistent calendar without changing the order of events.
+
+Recommended historical notation:
+- **Pre-Record Era:** before reliable written chronology.
+- **Early Record Era:** the emergence of durable records, settlements and institutions.
+- **Family Formation Era:** the consolidation of the Seven Families.
+- **Promise Era:** the period in which the ancient promise was made and maintained.
+- **Sixfold Conflict Era:** the alliance, betrayal and collapse of Dark's former position.
+- **Fragmentation and Recovery Era:** the aftermath, reconstruction and political realignment.
+- **Present Era:** the period in which the protagonist's story begins.
+
+These are working labels, not established official names. Different cultures may divide or name the eras differently.
+
+## 43.4. Era One — The Pre-Record Age
+
+**Proposed reconstruction:** In the earliest period, people lived in small communities shaped by local ecology, dangerous beasts and uneven access to mana-rich environments.
+
+Mana was not yet understood through the later language of realms, cores, scripts or elemental paths. People may have recognised unusual places, seasonal phenomena and creatures with extraordinary abilities without understanding the mechanisms.
+
+Early relationships with beasts were likely practical and local:
+- Avoiding dangerous territories.
+- Learning migration and feeding patterns.
+- Protecting livestock and settlements.
+- Observing unusually cooperative creatures.
+- Using knowledge of tracks, calls, weather and habitat.
+- Forming tentative partnerships with individual beasts where trust and compatibility emerged.
+
+The earliest communities should not be portrayed as foolish or helpless. Their knowledge was empirical, specialised and adapted to survival, even if they lacked later cultivation theory.
+
+## 43.5. The First Understanding of Mana
+
+The first systematic understanding of mana may have emerged through repeated observation:
+- Certain environments affected living organisms differently.
+- Some beasts displayed abilities beyond ordinary biological expectations.
+- Particular stones and crystals held or released unusual energy.
+- Some people developed heightened sensitivity after long exposure or disciplined practice.
+- Injuries and exhaustion behaved differently in mana-rich environments.
+
+Different communities could have reached these observations independently. There need not be one universally accepted inventor or one civilisation that discovered everything.
+
+The exact origin of mana remains an open metaphysical question. The existence of mana does not by itself establish whether it was created, has always existed or is part of the world's natural structure.
+
+## 43.6. Early Beast Partnerships
+
+The earliest partnerships should emerge gradually from repeated cooperation rather than from a single universal taming technique.
+
+Possible early forms include:
+- A settlement and a territorial beast developing mutual tolerance.
+- A traveller repeatedly aided by one individual beast.
+- A hunter and a beast cooperating against a shared danger.
+- A healer caring for an injured creature that later chooses to remain nearby.
+- A community protecting a beast habitat and receiving warning or assistance in return.
+
+These relationships were likely diverse and sometimes temporary. Not every cooperative beast became bonded, and not every human could form a lasting partnership.
+
+The later distinction between ownership, custody, working service and a genuine tamer–beast bond developed as societies became more organised.
+
+## 43.7. The First Cultivators and the Growth of Human Methods
+
+As observations accumulated, communities began developing deliberate methods to improve mana awareness, core development and physical control.
+
+The proposed progression is:
+1. Informal breathing, attention and environmental observation.
+2. Repeated exercises that helped people recognise mana.
+3. Early scripts, chants or recitations used as concentration catalysts.
+4. Methods for accumulating and stabilising mana.
+5. Recognition of differences in aptitude, capacity and cultivation speed.
+6. Shared instruction and specialist teachers.
+7. Formal cultivation disciplines and the eventual development of comparable realm frameworks.
+
+These methods were refined over generations. Do not attribute the entire modern cultivation system to one legendary master unless that is deliberately chosen later.
+
+The established broad estimate of approximately seventy years for natural unassisted human core maturation remains a baseline, not a claim that early people immediately understood or measured it precisely.
+
+## 43.8. The Age of Early Settlements and Local Powers
+
+Reliable agriculture, safer routes, craft specialisation and improved beast partnerships allowed larger settlements to develop.
+
+Mana-rich areas attracted researchers, healers, craftspeople, cultivators and competing authorities. Communities began to regulate access to resources and dangerous habitats.
+
+Early political institutions may have included:
+- Village councils and clan assemblies.
+- River and irrigation authorities.
+- Market and craft associations.
+- Watch groups and frontier guards.
+- Local beast-care traditions.
+- Agreements for shared routes and seasonal resources.
+
+These institutions laid foundations for later kingdoms, but they did not all develop in the same way or under the influence of the future Seven Families.
+
+## 43.9. The Rise of Kingdoms, Trade and Written History
+
+As settlements expanded, states emerged around fertile land, river systems, ports, strategic passes, trade corridors and resource regions.
+
+Written records became more important for:
+- Land and water rights.
+- Trade agreements and debts.
+- Mana deposits and extraction.
+- Beast lineages and breeding records.
+- Cultivation instruction.
+- Military organisation.
+- Treaties and political succession.
+- Historical memory and legal claims.
+
+The spread of literacy and record keeping was uneven. Some communities relied on oral custodians, memory specialists and ceremonial recitation. Written records could be lost, destroyed, altered or controlled by elites.
+
+The existence of an archive does not guarantee that its contents are complete or truthful.
+
+## 43.10. The Emergence of the Seven Elemental Traditions
+
+**Proposed reconstruction:** Over a long period, communities with recurring elemental affinities, shared training methods, compatible beast lineages and specialised institutions began forming durable traditions.
+
+These traditions eventually became the foundations of the Seven Families:
+- Fire.
+- Water.
+- Earth.
+- Wind.
+- Lightning.
+- Light.
+- Dark.
+
+The families should not necessarily have appeared at the same moment or through identical political processes. Some may have grown from regional alliances, others from specialist institutions, old lineages or communities that gradually centralised authority.
+
+Elemental identity became a framework for cultivation, education, breeding, military organisation, cultural memory and political legitimacy. It did not mean that every member had identical aptitude or that all people outside the family lacked the relevant affinity.
+
+## 43.11. The Seven Families Before the Betrayal
+
+Before the betrayal, the Seven Families should have had histories more complex than a permanent alliance of six against one.
+
+Their relationships may have included:
+- Shared research and cultivation instruction.
+- Trade in beasts, crystals, medicines and crafted goods.
+- Inter-family marriages or household ties.
+- Military cooperation against common threats.
+- Disputes over resources, routes and political influence.
+- Competing theories about mana and beast evolution.
+- Rival claims to historical prestige.
+- Unequal access to institutions and strategic knowledge.
+
+The world should not imply that the six families were always morally united or that Dark was always isolated. The betrayal becomes more meaningful if earlier cooperation and mutual dependence existed.
+
+## 43.12. The Ancient Promise — Its Existence and Unresolved Terms
+
+An ancient promise existed between the powers relevant to the later betrayal. Its exact wording, signatories, witnesses, purpose, obligations and enforcement remain author-controlled mysteries.
+
+The promise may have addressed one or more issues:
+- The distribution or restraint of dangerous knowledge.
+- The treatment of cross-element beast cultivation.
+- Mutual defence or non-aggression.
+- Access to mana resources or ancient sites.
+- The recognition of family sovereignty.
+- Limits on the use of a particular capability.
+- A shared responsibility arising from an earlier crisis.
+
+These are possible subject areas, not established terms. Do not select one as fact without author approval.
+
+The promise should have had a real political and historical function. It should not be merely a vague magical oath that exists only to justify betrayal.
+
+## 43.13. Dark's Ancient Secret and the Fear of Cross-Element Cultivation
+
+The established Dark secret is that its people can cultivate beasts aligned with all six other elements, rather than being limited to Dark-aligned beasts.
+
+This capability has major implications:
+- Dark can potentially understand and work across elemental traditions.
+- Its knowledge may challenge assumptions about elemental exclusivity.
+- Its beast partnerships may create unusual tactical and research possibilities.
+- Its institutions may preserve records or techniques unavailable elsewhere.
+- Other families may fear losing political, military or ideological control over elemental knowledge.
+
+However, this secret must not be exaggerated into automatic mastery of every element. Compatibility, training, resources, individual aptitude, beast agency and practical limitations still apply.
+
+The precise mechanism, inheritance rules, limits and full historical origin of this capability remain open.
+
+## 43.14. The Period of Growing Suspicion
+
+**Proposed reconstruction:** As the Seven Families grew in influence, disagreements over the promise and the Dark secret became more politically consequential.
+
+Possible developments include:
+- Increased scrutiny of Dark's cultivation practices.
+- Restrictions on knowledge exchange.
+- Disputes over the interpretation of the promise.
+- Suspicion surrounding unusual beast lineages.
+- Competing accounts of historical events.
+- Pressure on Dark branches outside the ancestral territory.
+- Diplomatic attempts to limit Dark's autonomy.
+- Political factions within other families arguing over how to respond.
+
+Suspicion should not appear overnight. It should grow through identifiable decisions, incentives, propaganda and institutional interests.
+
+The author may later decide which of these developments actually occurred.
+
+## 43.15. The Formation of the Sixfold Coalition
+
+The six families other than Dark formed a loose alliance against Dark during the historical conflict. Its exact founding date, formal name, charter, public justification and internal command structure remain unresolved.
+
+The alliance may have used:
+- Diplomatic coordination.
+- Shared intelligence.
+- Trade and resource pressure.
+- Military planning.
+- Agreements among family leaders.
+- Support from selected kingdoms or branches.
+- Control over routes, archives or mana resources.
+
+A loose alliance need not mean all six had equal influence, identical objectives or complete knowledge of the plan. Different participants may have joined for different reasons.
+
+Do not automatically treat every citizen, branch or military unit of the six families as equally responsible.
+
+## 43.16. Light's Role as the Mastermind
+
+**Protected fact:** Light masterminded the betrayal of Dark.
+
+This fact must remain stable. The precise motive, method, leadership circle, timeline, accomplices, false evidence, promises made to other families and intended end state remain open.
+
+The mastermind's role should be developed with political sophistication:
+- Why was Light positioned to coordinate the betrayal?
+- What leverage did it hold over the other families?
+- What justification did it present?
+- Which participants knew they were betraying Dark?
+- Which participants believed they were preventing a threat?
+- Which records were created, altered or destroyed?
+- What did Light expect to gain?
+- What consequences did it fail to anticipate?
+
+Do not reveal all these answers automatically. They are author decisions and potential long-term plot revelations.
+
+## 43.17. The Betrayal and the Collapse of Dark's Former Position
+
+The betrayal transformed Dark's political and historical position. The established outcome is that Dark was betrayed by the other six and forced to follow their demands until its ability to survive as a major power was severely threatened.
+
+The exact sequence of military campaigns, treaties, purges, territorial losses, restrictions and resource seizures remains undecided.
+
+The event should be represented through multiple dimensions:
+- Political betrayal and broken obligations.
+- Military pressure and strategic isolation.
+- Economic restrictions and loss of trade access.
+- Damage to institutions, archives and knowledge networks.
+- Pressure on family branches outside the ancestral territory.
+- Civilian suffering and displacement.
+- Changes in how other societies viewed Dark.
+- Internal Dark debates about survival, secrecy and resistance.
+
+Do not reduce the betrayal to one battle. A long-term dismantling of power is more plausible and offers richer historical consequences.
+
+## 43.18. The Aftermath and Dark's Survival
+
+**Proposed reconstruction:** Dark survived through a combination of internal organisation, adaptation, protected knowledge, territorial resilience and the choices of individuals who refused to abandon the family.
+
+The established independent ancestral territory and the later Abyssal Council system should remain consistent with this survival.
+
+Potential historical developments include:
+- Consolidation of the ancestral territory.
+- Preservation or reconstruction of essential records.
+- Reorganisation of military and civilian institutions.
+- New safeguards against external political control.
+- Changes in trade routes and economic dependence.
+- Stronger scrutiny of family branch authority.
+- Cultural traditions centred on remembrance and mutual obligation.
+- Disagreements over whether secrecy protects the family or limits its future.
+
+The exact date and circumstances of the current constitutional arrangements remain open unless already fixed elsewhere.
+
+## 43.19. The Six Families After the Betrayal
+
+The six families should not be treated as a permanently unified civilisation after the conflict.
+
+Their later histories may include:
+- Competition over influence and territory.
+- Disputes over the distribution of gains.
+- Different public accounts of the betrayal.
+- Political factions questioning the original decision.
+- Institutional reforms and leadership changes.
+- Continued trade despite political distrust.
+- Attempts to suppress or reinterpret historical evidence.
+- Unequal knowledge of Light's central role.
+
+The present-day status of the Sixfold Accord remains unresolved. It may have dissolved, weakened, transformed or survived in limited forms, but none of these possibilities should be declared canon without a decision.
+
+## 43.20. Historical Evidence and Source Reliability
+
+Every major historical claim should be linked to an evidence category.
+
+Potential evidence includes:
+- Original treaties and copies.
+- Family genealogies and branch records.
+- Military orders and campaign reports.
+- Trade ledgers and confiscation records.
+- Ruins, fortifications and damaged infrastructure.
+- Beast lineage evidence and preserved specimens.
+- Mana-core research and old cultivation scripts.
+- Oral testimony and inherited songs.
+- Religious texts and memorial inscriptions.
+- Diplomatic correspondence.
+- Records preserved by neutral institutions.
+
+Evidence can be authentic but incomplete, copied inaccurately, misinterpreted or selectively published. A document's age does not make it truthful, and a politically inconvenient source is not automatically false.
+
+## 43.21. Official Histories, Propaganda and Competing Narratives
+
+Different societies may teach different versions of the same event.
+
+A state may describe the coalition as a defensive necessity. A family archive may describe it as a betrayal. A local community may remember only the loss of a trade route or the destruction of its settlement. A neutral scholar may conclude that available evidence is insufficient to confirm the official chronology.
+
+Propaganda can operate through:
+- School curricula.
+- Public monuments.
+- Religious or civic ceremonies.
+- Edited archives.
+- Selective publication.
+- Heroic biographies.
+- Public trials and official declarations.
+- Songs, theatre and children's stories.
+
+Not every person repeating a false account is knowingly lying. Many may have inherited it in good faith.
+
+## 43.22. Historical Memory in Ordinary Families
+
+The past reaches ordinary people through household stories, local memorials, professions, migration, inherited objects and community customs.
+
+A child may learn about the betrayal through a bedtime story without understanding its political details. A merchant may remember the event through a family business that lost access to a route. A healer may inherit an old record of displaced patients. A beast breeder may preserve a lineage whose original home was destroyed.
+
+This gives history emotional and practical consequences beyond royal chronicles.
+
+## 43.23. The Mythic Tradition: Why Children Dream of Becoming Beast Tamers
+
+**Proposed cultural framework:** In many communities, children grow up hearing heroic tales about people who formed meaningful partnerships with extraordinary beasts. These stories help make beast taming an aspiration, not merely a profession.
+
+Children may dream of becoming tamers because they want to:
+- Explore places beyond the known roads.
+- Protect their village or family.
+- Discover a rare beast species.
+- Become a respected healer, rescuer, scout or guardian.
+- Travel with a loyal companion.
+- Join an academy or earn a professional licence.
+- Understand the mysteries of mana.
+- Prove that a person from an ordinary background can achieve something remarkable.
+- Continue a family tradition.
+- Build a partnership based on trust rather than ownership.
+- Find a place in the world where their abilities matter.
+
+The stories should inspire courage and curiosity while teaching that a beast is an individual, not a prize. A child may begin by dreaming of a legendary battle and later discover that care, patience, responsibility and professional knowledge are equally heroic.
+
+## 43.24. Children's Heroic Story One — The Child Who Waited for the Stormbird
+
+**Folktale status:** Proposed cross-regional story with many possible local versions.
+
+A child living near a storm-battered ridge hears that a great stormbird appears only when the mountain winds become dangerous. Older villagers tell the child that whoever catches the bird will become the strongest tamer in the valley.
+
+One night, a storm damages the settlement's warning tower. The child finds the stormbird injured beneath a broken tree. Instead of trying to capture it, the child shelters nearby, brings water and alerts an experienced handler. The bird refuses food at first. The child returns patiently over several days, learning when to approach and when to leave.
+
+When the next storm arrives, the recovered bird flies above the ridge and gives warning calls that help the village evacuate. It does not become the child's property or immediately accept a bond. Years later, the child becomes a trained scout and eventually forms a partnership with a different beast that chooses to travel with them.
+
+**Common lesson:** Great tamers are not those who seize the rarest beast. They are those who learn to understand another living creature.
+
+**Possible variations:** Wind communities tell the tale as a story of observation and rescue; Lightning communities emphasise the warning system; Dark storytellers may emphasise patience and the refusal to confuse power with possession.
+
+## 43.25. Children's Heroic Story Two — The Smallest Flame and the Long Night
+
+**Folktale status:** Proposed Fire-family and industrial-region story.
+
+A young apprentice lives in a settlement where a furnace provides warmth and keeps the workshops operating. During a winter emergency, the furnace fails and a dangerous fire spreads through the storage district.
+
+The child wants to become a famous Flame Wolf tamer after hearing stories of heroic beasts. But the child discovers that the settlement is saved not by a spectacular attack, but by a group: a trained beast handler guides residents to safety, a craft worker closes a damaged fuel gate, a healer treats the injured and a young ember-aligned beast helps locate trapped people.
+
+The child grows up to become a beast-care specialist and later partners with a modest working beast. The partnership becomes famous locally because it prevents accidents, not because it wins a tournament.
+
+**Common lesson:** Courage is not measured by how much destruction one can command. It is measured by what one protects.
+
+## 43.26. Children's Heroic Story Three — The Turtle That Carried No One
+
+**Folktale status:** Proposed Earth-family story.
+
+A village child dreams of riding an enormous Ironback Turtle across the mountains. The child imagines the beast carrying a whole rescue team through landslides.
+
+When a real landslide blocks the village road, the child finds a young turtle trapped near a stream. The child wants to use it to pull a cart, but an elder explains that it is too young and injured. The child helps bring trained rescuers and learns how to read the ground, identify unstable rock and mark a safe route.
+
+Years later, the child becomes a mountain surveyor and works with trained beasts in rescue operations. The legendary turtle in the story never becomes a mount; it returns to its habitat.
+
+**Common lesson:** A true guardian knows when not to ask another creature to carry a burden.
+
+## 43.27. Children's Heroic Story Four — The Courier Who Delivered an Empty Letter
+
+**Folktale status:** Proposed Wind-family story.
+
+A young courier dreams of flying across the world on a Gale Falcon. One day, a sealed letter must reach a remote settlement before a flood. During the journey, the courier discovers that the message has been damaged by rain and its writing is unreadable.
+
+The courier could pretend to have delivered it, but instead seeks help from local signal keepers, learns the warning through observation and carries the information by relay. The settlement evacuates in time.
+
+The courier later becomes a route specialist and forms a partnership with a small flying beast. The famous story remembers the empty letter because the courier understood that delivering truth mattered more than delivering an object.
+
+**Common lesson:** Speed is useless when the message is wrong. A responsible tamer protects people through judgement as well as power.
+
+## 43.28. Children's Heroic Story Five — The Bell Beneath the River
+
+**Folktale status:** Proposed Water-family story.
+
+A child hears a legend that a great river serpent guards a bell beneath the water. Whoever finds the bell will be granted the ability to command every river beast.
+
+During a drought, the child searches for the bell and discovers an old water channel blocked by debris. The river serpent is not guarding treasure; it is avoiding the damaged channel where water quality has become dangerous.
+
+With help from local fishers, engineers and beast handlers, the child helps clear the channel safely. The river returns to the village. The bell is eventually revealed as an old warning bell used by waterway workers.
+
+**Common lesson:** Understanding a river is more valuable than commanding it. The strongest partnership respects the life of the whole watershed.
+
+## 43.29. Children's Heroic Story Six — The Spark That Would Not Obey
+
+**Folktale status:** Proposed Lightning-family story.
+
+A young student dreams of taming a Thunder Lynx after hearing that it can move faster than lightning. During an academy visit, the child watches an experienced tamer attempt to train a young lynx through forceful commands. The beast becomes frightened and refuses to cooperate.
+
+A junior technician notices that the training equipment is producing an irregular signal. The child helps alert the instructors. The equipment is repaired, the beast receives care and the training method is changed.
+
+Years later, the child becomes a respected instrument maker and works with a Thunder Lynx partner whose trust develops over time.
+
+**Common lesson:** A beast that refuses an unsafe command may be showing wisdom. A tamer must learn to listen before expecting to be followed.
+
+## 43.30. Children's Heroic Story Seven — The Lantern at the Closed Gate
+
+**Folktale status:** Proposed Light-family story.
+
+A child dreams of becoming a famous healer with a Radiant Hound. In a popular story, the hound is said to find every lost person and heal every wound. One evening, a traveller arrives at a sanctuary with an injury that cannot be fully healed.
+
+The child expects the healer to perform a miracle. Instead, the healer explains the limits of treatment, asks the traveller's consent and arranges long-term care. The Radiant Hound remains beside the patient as a calm companion.
+
+The child grows up to become a healer who tells the truth even when the truth is difficult.
+
+**Common lesson:** Hope is not the promise that every wound can be erased. It is the commitment not to abandon someone who is suffering.
+
+## 43.31. Children's Heroic Story Eight — The Beast Beneath the Black Hill
+
+**Folktale status:** Proposed Dark-family story.
+
+A child hears that a dangerous beast lives beneath a dark hill and that only the bravest tamer can defeat it. During a period of heavy rain, the hill begins to collapse and the child hears calls from an underground passage.
+
+The child discovers that the beast is protecting its young in a chamber threatened by flooding. Rather than attack, the child alerts the settlement, helps guide people away and works with experienced rescuers to open a safe passage.
+
+The beast leaves with its young. Years later, the child becomes a frontier guardian who knows that some dangers must be contained, some creatures must be left alone and some truths are discovered only by refusing the first explanation.
+
+**Common lesson:** Darkness does not prove evil. Fear does not prove guilt. A guardian must learn what is actually happening before deciding whom to fight.
+
+## 43.32. The Shared Children's Legend — The Seven Who Crossed the First Wild
+
+**Folktale status:** Proposed widespread myth; not confirmed historical evidence.
+
+In one widely told version, seven young travellers from different communities enter a dangerous wilderness. Each meets a beast that cannot be defeated by strength alone. The travellers survive by learning different skills: patience, endurance, observation, measurement, care, courage and memory.
+
+They discover that the beasts are not enemies waiting to be conquered. Each has its own territory, needs and reasons for acting. The travellers cooperate, protect one another and eventually guide their communities through the wilderness.
+
+Some versions say the seven travellers founded the Seven Families. Other versions say they were ordinary people whose story was later claimed by powerful institutions. Some versions include a missing eighth figure; others say there were never seven people at all.
+
+The story's value lies in its message, not in proving the historical origin of the families.
+
+**Common lesson:** No single person or element can master the world alone. Understanding and cooperation make survival possible.
+
+The different versions can reveal regional values and political influence. A family may emphasise the traveller associated with its element, while a local community may preserve a version in which the least powerful traveller saves the others.
+
+## 43.33. The Children's Dark Legend — The Beast That Chose Its Own Name
+
+**Folktale status:** Proposed Dark cultural story.
+
+A young beast is found alone after a storm. Several people attempt to name it, claim it or decide what role it should serve. The beast refuses every name and leaves whenever someone approaches with a chain.
+
+A child begins visiting without asking anything from it. Over time, the beast returns and begins responding to a sound the child makes while repairing a broken gate. The child does not decide that the sound is its name; the beast begins using it as a signal of recognition.
+
+When the beast eventually chooses to remain near the settlement, the child asks an elder how to record the partnership. The elder says that the record should begin with what the beast accepts, not what the child wants.
+
+**Common lesson:** A partnership begins when both sides can choose. The right to name, command or claim another being is not the same as earning its trust.
+
+## 43.34. How Children's Myths Shape the Dream of Becoming a Tamer
+
+These stories influence children in different ways:
+- Some dream of becoming combat tamers and defending their communities.
+- Some want to explore distant regions and discover unknown species.
+- Some aspire to become healers, rescuers or beast physicians.
+- Some want to breed and protect healthy lineages.
+- Some dream of joining a family academy.
+- Some hope to become independent tamers outside the Seven Families.
+- Some wish to work with beasts without forming a combat bond.
+- Some become researchers, appraisers, cartographers, handlers or teachers.
+
+A child's first dream may be unrealistic or based on an exaggerated legend. That is natural. Education and experience should gradually teach the difference between heroic fiction and professional responsibility.
+
+## 43.35. Myths, Family Propaganda and Local Versions
+
+Children's stories can be used for good or manipulated for political purposes.
+
+A family may promote stories that:
+- Glorify its founders.
+- Make its elemental path appear superior.
+- Encourage service to its institutions.
+- Portray rivals as dangerous or inferior.
+- Hide historical failures.
+- Teach legitimate safety and welfare principles.
+- Inspire children to pursue education and public service.
+
+The same folktale may have multiple versions. A story about a Dark beast might be told as a warning in one kingdom, a rescue tale in another and a symbol of resilience in Dark communities.
+
+Do not assume that every children's story is propaganda. Many are created by parents, storytellers, teachers and local communities without political direction.
+
+## 43.36. The Difference Between Legendary Tamers and Real Professional Pathways
+
+Stories often compress years of training into a single moment. The real path to becoming a tamer should remain consistent with Sections 22–35.
+
+A credible progression may include:
+1. Childhood exposure to stories, animals, ecology and safe beast behaviour.
+2. Basic education in mana awareness and public safety where accessible.
+3. Study of beast biology, welfare and local species.
+4. Entry into an academy, apprenticeship or recognised training route.
+5. Practical assessments and supervised handling.
+6. Compatibility evaluation and mutual bonding, if both parties choose.
+7. Continued cultivation, professional education and partnership development.
+8. Specialisation in combat, rescue, medicine, research, transport, breeding, exploration or another field.
+9. Ongoing welfare, legal and professional responsibilities.
+
+Not every child has access to a prestigious academy. Local teachers, public institutions, apprenticeships and independent routes should remain possible.
+
+## 43.37. Historical Figures, Heroes and the Problem of Perfect Legends
+
+The world may remember famous tamers, healers, explorers, scholars, rescuers, military leaders and reformers. Their reputations should be examined through evidence.
+
+A legendary hero may have:
+- Achieved something genuinely extraordinary.
+- Benefited from a team whose members were forgotten.
+- Made serious mistakes later concealed by official history.
+- Been credited with an achievement performed by someone else.
+- Become a symbol whose later followers changed the original message.
+
+A beast partner should not disappear from the story of a famous tamer. The partnership, the beast's agency and the contributions of support personnel matter.
+
+## 43.38. Historical Chronology Template
+
+Use this record for every major historical event:
+
+| Field | Required information |
+|---|---|
+| Event name | Canonical name and alternate names |
+| Relative era | Pre-Record, Early Record, Family Formation, Promise, Sixfold Conflict, Recovery or Present |
+| Approximate date | Exact date only when established |
+| Location | Region, state, settlement or route |
+| Participants | Individuals, families, states and institutions |
+| Public explanation | What contemporary people were told |
+| Actual event | Confirmed facts, if known |
+| Evidence | Records, artefacts, testimony or other sources |
+| Consequences | Political, cultural, economic, ecological and personal effects |
+| Competing accounts | Disputed or propagandised interpretations |
+| Knowledge distribution | Who knows, suspects, denies or is unaware |
+| Canon status | Confirmed, proposed, disputed or concealed |
+
+## 43.39. Historical Mystery and Revelation Design
+
+Historical revelations should be planned in layers:
+- **Public layer:** what ordinary people are taught.
+- **Local layer:** what regional families and communities remember.
+- **Institutional layer:** what archives, academies and governments preserve.
+- **Restricted layer:** what selected officials or researchers can access.
+- **Personal layer:** what witnesses, descendants or survivors know.
+- **Hidden layer:** what the author intends to reveal later.
+
+A revelation should change the reader's understanding of earlier events without making every previous character irrational. People act on the information available to them, the incentives they face and the beliefs they trust.
+
+## 43.40. Integration with Existing World Systems
+
+Historical development must remain consistent with:
+- **Sections 12 and 15–20:** The Seven Families' identities, territories, institutions, beasts and political structures.
+- **Section 21:** Their transnational relationships and unresolved integration decisions.
+- **Section 22:** The shared mana-core cultivation framework and its provisional status.
+- **Sections 23–30:** Beast development, taxonomy, abilities, bonding, aptitude, techniques and breakthroughs.
+- **Sections 31–33:** Mana resources, professions, markets and beast legal rights.
+- **Sections 34–36:** Education, social life, citizenship and law.
+- **Section 37:** Warfare, the Sixfold conflict and military doctrine.
+- **Section 38:** Medicine, injury, rehabilitation and bereavement.
+- **Section 39:** Transport, communications and infrastructure.
+- **Section 40:** Trade, industry, labour and economic relationships.
+- **Section 41:** Culture, religion, festivals, oral traditions and memory.
+- **Section 42:** Kingdoms, borders, political geography and international relations.
+
+Children's myths must not override the technical rules for cultivation, beast rank, bonding consent, healing limits or legal protections.
+
+## 43.41. Open Decisions for Future Development
+
+1. What are the exact names and dates of the historical eras?
+2. What is the world's calendar and dating convention?
+3. How did mana first become understood, and is its ultimate origin knowable?
+4. Did beast partnerships emerge independently in different regions?
+5. Which historical developments led to the first formal cultivation scripts?
+6. How and when did each of the Seven Families emerge?
+7. Were the families founded by individuals, institutions, communities or gradual political consolidation?
+8. What were the exact terms and signatories of the ancient promise?
+9. What earlier crisis or political need made the promise necessary?
+10. What is the exact mechanism and limitation of Dark's cross-element beast cultivation secret?
+11. What were the concrete stages of growing suspicion toward Dark?
+12. What was the official justification for the Sixfold coalition?
+13. Which leaders and institutions knew Light was masterminding the betrayal?
+14. What did each of the other five participating families believe it was gaining or preventing?
+15. What were the principal political, military and economic stages of the betrayal?
+16. Which kingdoms and ordinary communities participated, resisted or suffered?
+17. What territories, records, routes and institutions did Dark lose?
+18. How did Dark preserve its independent ancestral territory?
+19. What is the present-day legal and political status of the Sixfold Accord?
+20. Which historical documents survive, and who controls access to them?
+21. What do ordinary children in each family learn about the betrayal?
+22. Which children's myths should become widely shared canon?
+23. Which famous historical tamers and beast partners should be created?
+24. How old is the protagonist's present era relative to the betrayal?
+25. Which historical revelation should drive the protagonist's first major arc?
+
+## 43.42. Canon Protection and Development Rules
+
+Until the author resolves the open decisions:
+- Preserve all established historical facts listed in Section 43.2.
+- Treat the proposed era structure as a framework, not a final dated chronology.
+- Do not invent exact dates, founders, treaty wording or battle sequences as confirmed canon.
+- Preserve Light's role as mastermind of the betrayal.
+- Do not assume all Light citizens, descendants or institutions know the truth.
+- Do not make every participant in the Sixfold coalition equally informed or equally culpable.
+- Do not assume the Sixfold Accord remains intact in the present.
+- Preserve Dark's cross-element beast cultivation secret without making it effortless or unlimited.
+- Do not make myths and children's stories reliable historical evidence by default.
+- Keep the proposed children's tales as folklore concepts until selected or adapted by the author.
+- Preserve beast agency, welfare and the distinction between partnership and ownership.
+- Do not make becoming a tamer the only respectable or meaningful future for a child.
+- Allow heroic stories to inspire children while showing the real work, education, care and responsibility behind the profession.
+- Keep historical mysteries available for future narrative revelation.
+
+**Recommended next development:** Section 44 — The Protagonist's Home Region, Family Estate, Local Society and First-Arc Geography. With the global history and political map now structured, the next practical step is to design the exact local environment where the protagonist grows up: nearby settlements, family lands, academy access, markets, beast habitats, local authorities, rival households and the first conflicts that can launch the novel. This should preserve the protagonist's established age, family position, mother, father and siblings.
