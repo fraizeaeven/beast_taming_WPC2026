@@ -14720,3 +14720,499 @@ Until these decisions are resolved:
 - Keep unresolved medicine, disease, lifespan and core-repair mechanics open for deliberate author decisions.
 
 **Recommended next development:** Section 39 — Beast Taming Transportation, Communication, Infrastructure and Public Services. This would establish how people, beasts, goods and information move through the world, and how roads, waterways, aerial routes, mana infrastructure and public facilities support a civilisation where beasts are part of everyday life.
+
+---
+
+## 39. Beast Taming Transportation, Communication, Infrastructure and Public Services
+
+**Development status:** Proposed shared-world framework. This section establishes the infrastructure required by a civilisation in which humans and magical beasts live, work, travel and trade together. It does not make every proposed transport method, institution or technology universal canon. Family-specific capabilities, regional geography, affordability and access remain variable.
+
+### 39.1. Purpose and Foundational Principles
+
+Transportation and public infrastructure must make the world function beyond family territories, battlefields and elite academies. People need to reach farms, markets, schools, clinics, workplaces and neighbouring settlements. Beasts need suitable routes, habitats, loading areas, rest, water, food and medical support. Goods need secure storage and predictable movement. Information must travel through systems that can survive distance, weather, political tension and infrastructure failure.
+
+The system follows these principles:
+
+- Infrastructure serves civilians as well as military and commercial organisations.
+- Beast transport is not automatically faster, cheaper or safer than ordinary transport.
+- Different species require different facilities, handling standards and journey conditions.
+- A family's elemental affinity does not grant universal control over every route or public service.
+- Local geography and public investment matter as much as cultivation strength.
+- Routes, bridges, ports, relay stations and mana facilities require maintenance and skilled workers.
+- Public access, safety, environmental protection and emergency response are essential services.
+- No transport network should make distance, weather, terrain, cost or political borders irrelevant.
+
+### 39.2. A Layered Transportation Network
+
+The world may use several overlapping transport layers rather than one universal network:
+
+1. **Local movement:** Footpaths, village roads, carts, riding beasts, small ferries and short-distance carriers.
+2. **Regional movement:** Paved roads, maintained trails, riverboats, caravan routes and scheduled beast couriers.
+3. **Long-distance movement:** Major trade roads, navigable waterways, coastal shipping, mountain passes and established aerial corridors.
+4. **Specialist movement:** Medical evacuation, fragile cargo, dangerous materials, rare beasts, diplomatic travel and high-value courier services.
+5. **Military movement:** Supply roads, controlled crossings, field routes, fortified depots and campaign-specific transport.
+
+The layers intersect at towns, markets, ports, route stations and regional hubs. A traveller may use several modes during one journey. The availability of a fast specialist route does not mean every resident can afford or legally use it.
+
+### 39.3. Roads, Trails and Land Routes
+
+Land routes remain the foundation of everyday movement. They range from village tracks to engineered highways maintained by states, cities, guilds or family institutions.
+
+Road classes may include:
+- **Village paths:** Local access for pedestrians, pack animals and small carts.
+- **Trade roads:** Maintained routes connecting settlements, farms, workshops and markets.
+- **Caravan roads:** Wider routes designed for freight trains, wagons, pack beasts and rest stops.
+- **Mountain passes:** Engineered or naturally accessible corridors through difficult terrain.
+- **Frontier tracks:** Less reliable routes requiring local guides, scouts and seasonal knowledge.
+- **Emergency roads:** Protected access routes to hospitals, evacuation grounds, granaries and disaster shelters.
+
+Road standards should account for slope, drainage, surface, turning space, load limits, visibility, beast movement and maintenance. A road suitable for a small courier beast may be unsafe for a large armoured species or a heavily loaded caravan.
+
+### 39.4. Bridges, Tunnels, Passes and Crossing Infrastructure
+
+Crossings are strategic infrastructure. Bridges, tunnels, ferries, causeways, mountain galleries and reinforced fords connect regions that would otherwise be isolated.
+
+Each crossing needs an appropriate load rating, inspection schedule, traffic rules and emergency closure procedure. Large beasts may require separate lanes, stronger foundations or controlled crossing times. Aquatic beasts may use dedicated channels rather than ordinary bridges.
+
+Crossings can become political pressure points. A government or family may collect tolls, restrict military passage, inspect cargo or close a route during a genuine emergency. Such authority should be subject to law and review; control of a bridge does not automatically confer sovereignty over every traveller using it.
+
+### 39.5. Caravans, Wagons and Ground Freight
+
+Caravans move food, tools, ore, medicine, textiles, construction materials, beast feed and manufactured goods. Wagons may be pulled by ordinary draft animals, trained beasts or mechanical systems where the setting's technology supports them.
+
+Freight operators must consider:
+- Weight, dimensions and load distribution.
+- Cargo fragility, temperature and moisture.
+- Dangerous, toxic or mana-sensitive materials.
+- Animal and beast welfare during loading and travel.
+- Security, insurance, manifests and delivery records.
+- Rest intervals, feed, water and veterinary access.
+- Delays caused by weather, road damage, inspection or conflict.
+
+A high-rank beast should not automatically be treated as a suitable freight animal. Temperament, health, training, willingness, species needs and safe workload are more relevant than combat strength.
+
+### 39.6. Riding Beasts and Personal Mobility
+
+Some species may be suitable for riding, but riding is a specialised partnership or professional service, not a universal ability of all beasts. A beast must be physically suited, trained through humane methods and comfortable with the task.
+
+Public systems may distinguish:
+- Personal bonded travel.
+- Licensed riding services.
+- Pack and freight services.
+- Mounted patrols.
+- Guided wilderness travel.
+- Specialist rescue and evacuation.
+
+Riding equipment must fit the species and avoid restricting breathing, movement, balance, wings, fins, sensory organs or mana circulation. A beast's willingness and health must be considered. A bonded beast is not a vehicle that its tamer can use without regard for its condition.
+
+### 39.7. Aquatic Transport and Waterway Networks
+
+Rivers, canals, lakes and coastal waters form major transport corridors. Water transport may include ferries, cargo barges, fishing vessels, passenger ships, river convoys and specialised aquatic-beast services.
+
+Waterway infrastructure may include:
+- Docks, harbours and landing stages.
+- Locks, canals and channel markers.
+- Safe mooring and anchorage.
+- Flood barriers and drainage systems.
+- Aquatic-beast access channels and resting pools.
+- Rescue stations and navigational beacons.
+- Quarantine and inspection facilities for live cargo.
+
+Water routes are affected by currents, tides, floods, drought, sediment, storms, water quality and seasonal changes. The Azure Tide Clan may possess exceptional expertise in waterway management, but it cannot control every river or claim ownership of every body of water.
+
+### 39.8. Aerial Transport and Flight Corridors
+
+Flying beasts can carry couriers, scouts, passengers and selected cargo. Aerial travel is valuable where terrain makes ground travel slow, but it has significant limits: weather, altitude, fatigue, payload, flight range, landing access, species biology and the need for trained handlers.
+
+Proposed aerial infrastructure includes:
+- Landing terraces and elevated platforms.
+- Weather observation towers.
+- Flight corridors and altitude separation.
+- Resting roosts and feeding stations.
+- Emergency landing grounds.
+- Rescue and recovery posts.
+- Secure courier handover stations.
+
+Not every flying beast can carry a human or cargo. Some are scouts, some are messengers, some are combat specialists and others cannot safely support riders at all. The Heavenly Sky Clan's route expertise should not erase these biological distinctions.
+
+### 39.9. Beast Transport Safety and Welfare Standards
+
+Transport can cause injury, exhaustion, stress, disorientation, heat exposure, mana strain and behavioural distress. Every licensed operator should follow species-appropriate standards.
+
+Core requirements may include:
+- Fitness-to-travel assessment for long or demanding journeys.
+- Suitable containment or restraint that does not cause harm.
+- Appropriate temperature, ventilation, space and habitat conditions.
+- Regular rest, food and water.
+- Safe loading, unloading and emergency release procedures.
+- Trained handlers and access to medical support.
+- Limits on journey duration, payload and environmental exposure.
+- Records of incidents, injuries and welfare complaints.
+
+A beast that refuses, becomes distressed or shows signs of injury must not simply be forced to continue for commercial convenience. Emergency exceptions should be narrow, documented and reviewed.
+
+### 39.10. Public Transport and Passenger Services
+
+Cities and larger settlements may operate scheduled passenger services. These could include carts, coaches, ferries, passenger vessels, public riding services and limited aerial transport where practical.
+
+Public transport should serve people who do not own bonded beasts. Fares, accessibility, safety, operating hours and route coverage affect whether residents can reach work, schools, clinics and markets.
+
+Passenger systems should provide:
+- Published routes and schedules where services are regular.
+- Clear fares and lawful concessions.
+- Safe boarding and disembarking.
+- Accessible alternatives for injured, elderly or disabled passengers.
+- Rules for accompanying small companion beasts.
+- Separate arrangements for large or dangerous animals.
+- Procedures for lost property, delays, accidents and complaints.
+
+A society where every journey requires a personal beast would exclude ordinary residents and weaken the setting's social realism.
+
+### 39.11. Courier Services and Parcel Networks
+
+Courier networks move letters, contracts, medicines, small goods, samples, official documents and urgent messages. Delivery may use human couriers, riding beasts, flying beasts, boats, relay stations or secure commercial services.
+
+Services may be divided into:
+- Ordinary post and local delivery.
+- Scheduled regional courier routes.
+- Express or urgent delivery.
+- Registered legal and commercial documents.
+- Secure diplomatic dispatches.
+- Specialist live-specimen and medical deliveries.
+
+A courier's speed does not guarantee confidentiality or authenticity. Important documents may require seals, witness records, coded identifiers or confirmation by a second channel. Live beasts and biological materials require special welfare and legal controls.
+
+### 39.12. Communication Systems: Local to Long Distance
+
+Communication should use several technologies and institutions, each with its own reach, cost, reliability and vulnerabilities. Possible methods include physical messengers, signal flags, bells, horns, lanterns, coded lights, written post, relay towers, mana instruments and trained communication beasts.
+
+No single system should provide effortless, instant, global communication unless the author deliberately establishes its costs and limits. Long-distance communication may be delayed, expensive, weather-sensitive, vulnerable to interception or dependent on a chain of staffed stations.
+
+Communication access is a form of political and economic power. Whoever maintains a relay network may influence which messages arrive first, which regions receive warnings and whose account of an event becomes widely known.
+
+### 39.13. Signal Towers, Beacons and Relay Stations
+
+Signal infrastructure transmits limited information over distance. Towers may use flags, smoke, lamps, mirrors, bells, horns or mana-assisted devices. Each method has operating conditions and a limited vocabulary.
+
+A relay chain can pass urgent warnings across a region, but every station introduces possible delay, error, sabotage or misunderstanding. Signals should use standard codes, authentication procedures and clear rules for false alarms.
+
+Public warning systems may announce floods, fires, road closures, dangerous beasts, disease outbreaks, military incursions and infrastructure failures. Civilian access to emergency warnings should not depend entirely on family membership.
+
+### 39.14. Mana Communication Instruments and Technical Networks
+
+Advanced mana instruments may transmit short signals, coded pulses or structured messages between compatible devices. Their operation may depend on crystals, tuned components, relay infrastructure, trained operators and regular maintenance.
+
+Proposed limitations:
+- Range is finite and depends on device design and infrastructure.
+- Dense terrain, interference, damaged mana veins or storms may disrupt transmission.
+- Devices require power, calibration and skilled repair.
+- Encryption and authentication are not automatically perfect.
+- Equipment can be expensive and unevenly distributed.
+- A damaged relay may isolate an entire district.
+- A communication instrument does not grant its operator authority over the recipient.
+
+Lightning expertise may support instrument development, while Wind expertise may support relay routes and signal logistics. Neither family owns all communication knowledge or can guarantee universal coverage.
+
+### 39.15. Communication Beasts and Biological Relay Services
+
+Certain beasts may carry messages, recognise routes, detect signals or transmit limited information through species-specific abilities. These services are useful but must remain grounded in the beast's actual capabilities.
+
+A communication beast may be vulnerable to fatigue, injury, predation, weather, capture, confusion or deliberate interception. It cannot be assumed to understand complex human language or legal instructions. Training should use humane conditioning, clear cues and appropriate rest.
+
+Beasts used for communication remain living individuals with welfare needs. They should not be treated as disposable message containers or forced into routes that exceed their abilities.
+
+### 39.16. Information Security, Privacy and Message Authentication
+
+Communication networks create risks of interception, forgery, surveillance, misinformation and coercion. Public and private systems need proportionate safeguards.
+
+Possible practices include:
+- Registered seals and recognised sender marks.
+- Witnessed delivery for legal documents.
+- Encrypted or coded dispatches for sensitive information.
+- Restricted access to medical, personal and commercial records.
+- Audit trails for official relay stations.
+- Procedures for reporting forged messages.
+- Independent review of unlawful surveillance.
+- Clear distinction between public warnings and confidential correspondence.
+
+Security measures should not become a blanket justification for monitoring every citizen. The right to privacy and the need for emergency communication must be balanced through law.
+
+### 39.17. Towns, Cities and Settlement Infrastructure
+
+Settlements require interconnected services: streets, drainage, clean water, sanitation, lighting, markets, storage, clinics, schools, fire response, public spaces and waste management.
+
+Where beasts are common, urban design must also consider:
+- Species-appropriate shelters and resting areas.
+- Safe lanes for large beasts and freight.
+- Aquatic facilities where relevant.
+- Roosts and landing zones for flying species.
+- Waste and feed management.
+- Separation of incompatible habitats where necessary.
+- Emergency access for rescue and medical teams.
+- Public spaces where non-tamers can move safely.
+
+A city should not be designed solely around the largest or most powerful beasts. Small companions, working beasts, retired partners, wild visitors and people who fear or cannot approach certain species all need consideration.
+
+### 39.18. Water Supply, Sanitation and Waste Services
+
+Reliable water and sanitation are essential to public health, agriculture, beast care and industry. Systems may include wells, reservoirs, aqueducts, pipes, public fountains, drainage channels, sewage treatment and waste collection.
+
+Water infrastructure needs inspection and protection against contamination, sabotage, drought and flooding. Different species may require different water quality and access conditions. Industrial and mana-related waste must not be released into rivers or habitats without assessment.
+
+Public authorities should publish contamination warnings, provide emergency supplies and investigate outbreaks. Water access should not be arbitrarily denied to political opponents or vulnerable settlements.
+
+### 39.19. Energy, Lighting and Mana Infrastructure
+
+Settlements may use ordinary fuels, mechanical power, water power, wind systems, geothermal sources and mana-powered equipment. The mix depends on technology, geography, resources and local expertise.
+
+Mana infrastructure may support lighting, pumps, workshops, communication devices, public instruments, protective systems and specialist facilities. It should not be treated as limitless energy.
+
+Every installation requires:
+- A known power source and operating envelope.
+- Qualified installation and maintenance.
+- Safety isolation and emergency shutdown.
+- Inspection for leakage, instability or contamination.
+- Replacement parts and trained repair workers.
+- Clear ownership and public accountability.
+- A backup plan for outages.
+
+Mana veins are valuable natural systems, not inexhaustible public batteries. Extraction and infrastructure development must account for ecological effects and long-term stability.
+
+### 39.20. Public Buildings and Essential Services
+
+A functioning civilisation needs institutions that people can reach without belonging to an elemental family. Public facilities may include clinics, schools, libraries, markets, courts, fire stations, rescue depots, granaries, shelters, registry offices and transport terminals.
+
+Facilities should be distributed according to population, risk, travel time and local need. Remote communities may rely on travelling professionals, mobile clinics, scheduled services and regional hubs.
+
+Family-funded institutions can provide valuable services, but their presence should not erase the responsibility of territorial governments to protect residents and maintain essential access.
+
+### 39.21. Emergency Services, Disaster Response and Evacuation
+
+Disasters may include fires, floods, storms, landslides, earthquakes, mana-vein instability, disease outbreaks, infrastructure collapse, dangerous beast incidents and armed conflict.
+
+Emergency systems should define:
+1. Who can issue a warning.
+2. Which authority coordinates the response.
+3. How residents receive instructions.
+4. Which routes and shelters are available.
+5. How vulnerable people and beasts are evacuated.
+6. Where medical triage and temporary care are provided.
+7. How supplies and rescue teams are deployed.
+8. How decisions and losses are recorded and reviewed.
+
+Evacuation plans must account for people without beasts, people with disabilities, children, older residents, bonded partners, unbonded domestic beasts and large species that cannot use ordinary roads. An emergency order does not automatically transfer ownership of a beast or permanently suspend legal rights.
+
+### 39.22. Fire, Rescue and Infrastructure Maintenance Services
+
+Routine maintenance prevents small failures from becoming disasters. Public works teams may inspect roads, bridges, tunnels, drainage, ports, towers, mana conduits, public buildings and beast facilities.
+
+Specialist services may include fire brigades, flood-response crews, structural engineers, route surveyors, beast rescue handlers, mana safety technicians and emergency medical teams.
+
+Fire response should not rely solely on Fire-family cultivators; ordinary equipment, trained workers, water access, evacuation planning and building standards remain important. Likewise, Earth engineers, Wind rescuers, Water responders and Lightning technicians should work within professional standards rather than being assumed capable of every task through elemental affinity alone.
+
+### 39.23. Warehouses, Granaries, Depots and Supply Hubs
+
+Supply hubs connect transport networks with production and consumption. They store food, medicine, tools, fuel, construction materials, beast feed, spare parts and emergency equipment.
+
+Facilities should use appropriate storage conditions, stock rotation, pest control, fire protection, security, inventory records and contingency reserves. Live-beast holding facilities require species-specific space, care and inspection; they are not ordinary warehouses.
+
+A region's resilience depends on distributed reserves and alternative routes, not merely one enormous central depot. Concentrated storage can be efficient but creates vulnerabilities to fire, sabotage, political capture and natural disaster.
+
+### 39.24. Standards, Registries, Licences and Interoperability
+
+Networks that cross borders need compatible standards. Independent institutions and governments may establish shared rules for road signs, cargo manifests, weight measures, beast transport certification, courier seals, signal codes, navigation charts, safety inspections and emergency warnings.
+
+A licence issued in one territory may be recognised elsewhere through treaty or professional agreement, but recognition should specify its scope and limitations. A transport operator's qualification does not automatically authorise medical treatment, beast appraisal or military activity.
+
+Registries should collect only information necessary for their purpose, protect private data and provide correction and appeal procedures. No family should be able to impose its internal administrative system on every country.
+
+### 39.25. Costs, Fares, Tolls and Economic Access
+
+Transport costs include labour, animals and beast care, feed, fuel, equipment, repairs, tolls, port fees, insurance, storage, security and delays. Fast, secure or specialist services usually cost more.
+
+Public policy may use:
+- Standard fares for passenger routes.
+- Published toll schedules.
+- Reduced rates for essential goods or emergency travel.
+- Subsidies for remote settlements.
+- Commercial freight contracts.
+- Public maintenance budgets.
+- Transparent emergency requisition and compensation rules.
+
+A transport network can create inequality when remote communities pay more for food, medicine and education. Infrastructure decisions therefore shape social mobility, trade power and political legitimacy.
+
+### 39.26. Smuggling, Blockades, Route Control and Political Pressure
+
+Routes can be exploited for smuggling, illicit beast trade, counterfeit medicines, weapons, restricted research, tax evasion and intelligence operations. Authorities may respond with inspections, customs posts, patrols and legal investigations.
+
+Blockades and route closures can be used as political pressure. Their effects extend beyond elites: food, medicine, civilian travel, beast feed and emergency services may be disrupted. A blockade should therefore carry political, legal and humanitarian consequences.
+
+Control of a route does not prove rightful ownership of the surrounding territory. Disputes over access should be resolved through recognised law, treaties, arbitration or openly contested political action rather than assumed family entitlement.
+
+### 39.27. Environmental Impact and Habitat Connectivity
+
+Infrastructure changes landscapes. Roads fragment habitats; ports alter waterways; towers and aerial corridors disturb nesting sites; mines and mana conduits can affect local ecology. The world should treat these as practical planning concerns.
+
+Environmental review may consider:
+- Migration and breeding routes.
+- Water quality and aquatic habitats.
+- Nesting and roosting locations.
+- Noise, light and mana disturbance.
+- Soil stability and erosion.
+- Waste and pollution.
+- Wildlife crossings and protected corridors.
+- Restoration obligations after construction.
+
+Beast habitats should not be treated as empty land simply because they are outside a family's settlement. Development should balance public need, ecological evidence, local communities and the interests of affected species.
+
+### 39.28. The Seven Families' Infrastructure Strengths
+
+Each family may develop characteristic expertise while relying on shared engineering, public institutions and cross-family cooperation.
+
+| Family | Proposed infrastructure strength | Limitation or political tension |
+|---|---|---|
+| Eternal Abyss / Dark | Complex mana safety, defensive infrastructure, controlled mixed-mana facilities and secure routes through difficult terrain | Restricted knowledge, reduced resources and distrust from neighbouring powers |
+| Mountain Throne / Earth | Roads through mountains, tunnels, bridges, retaining walls, foundations, mines and durable public works | High construction costs, slow approvals and tension between extraction and preservation |
+| Heavenly Sky / Wind | Aerial routes, courier networks, weather observation, navigation, rescue and remote communications | Weather exposure, route congestion and disputes over information control |
+| Thunder Sovereign / Lightning | Mana instruments, precision controls, signal relays, monitoring equipment and technical maintenance | High costs, specialist dependence, equipment failure and concerns over surveillance |
+| Sacred Dawn / Light | Hospitals, schools, public shelters, pilgrimage roads, relief networks and civic institutions | Unequal access, institutional influence and the risk of using public trust for political control |
+| Crimson Flame / Fire | Industrial power, foundries, heat systems, heavy transport equipment, emergency fire response and reconstruction | Pollution, workplace hazards, resource demand and pressure to prioritise production |
+| Azure Tide / Water | Ports, canals, flood management, water supply, sanitation, shipping and aquatic transport | Water-right disputes, ecological pressure and vulnerability of dispersed coastal communities |
+
+These strengths are tendencies, not exclusive monopolies. A Water engineer may work on an Earth bridge; a Fire foundry may manufacture Wind courier equipment; a neutral city may operate its own public services.
+
+### 39.29. Cross-Family Infrastructure Projects
+
+Large projects can create cooperation without requiring political reconciliation. Examples include a transnational trade road, a flood-control basin, a neutral courier relay, a shared rescue corridor, a cross-border hospital route or a standardised mana communication network.
+
+Every joint project should define:
+- Ownership of land and facilities.
+- Funding and maintenance obligations.
+- Public access and toll policy.
+- Emergency command authority.
+- Data and privacy rules.
+- Inspection and safety standards.
+- Dispute resolution.
+- Procedures for withdrawal or transfer.
+- Protection against military or political misuse.
+
+A project can be technically successful while politically fragile. Different families may disagree over who pays, who controls the route, whose standards apply and whether military access is permitted.
+
+### 39.30. Neutral Organisations and Independent Operators
+
+Independent operators are essential to a world with multiple kingdoms and transnational families. They may include road and bridge guilds, shipping associations, courier leagues, cartographers, surveyors, relay technicians, rescue companies, public transport cooperatives, freight insurers and infrastructure inspectors.
+
+Neutral organisations can establish professional standards and offer services across political borders. Their neutrality should be demonstrated through transparent governance, diversified funding, independent audits and enforceable rules, not merely claimed in their name.
+
+Some organisations may be compromised, politically divided or commercially self-interested. Their independence is a source of both stability and story conflict.
+
+### 39.31. Infrastructure in Rural, Frontier and Remote Settlements
+
+Not every settlement has paved roads, permanent clinics, mana-powered lighting or reliable communication. Rural and frontier communities may depend on seasonal routes, local knowledge, travelling merchants, shared beasts, community wells, relay posts and periodic medical visits.
+
+A realistic infrastructure map should distinguish:
+- Fully serviced cities.
+- Regional market towns.
+- Agricultural and mining settlements.
+- River and coastal villages.
+- Mountain communities.
+- Frontier outposts.
+- Isolated research or cultivation sites.
+
+Distance to essential services affects health, education, safety, prices and political loyalty. Remote residents may develop local expertise and mutual-aid systems that urban institutions underestimate.
+
+### 39.32. Travel Documents, Border Controls and Customs
+
+Cross-border movement may require identity documents, travel permits, cargo manifests, beast health records, transport licences or diplomatic credentials. Requirements differ by kingdom, treaty and risk category.
+
+Border authorities may inspect dangerous cargo, verify ownership or custody, check disease-control documents and enforce lawful restrictions. A bonded beast's status must be distinguished from ordinary freight ownership. Inspection must not become an excuse for unlawful seizure, cruelty or discrimination against a family.
+
+The family name alone does not guarantee entry, immunity or diplomatic status. Branch members remain subject to applicable local law unless a valid treaty provides a defined exception.
+
+### 39.33. Transport Accidents, Liability and Compensation
+
+Accidents may result from poor maintenance, operator negligence, unsafe loading, unsuitable beast assignments, weather, sabotage, defective mana equipment or unforeseeable events.
+
+A fair investigation should preserve evidence, identify responsible parties, consider the actions of operators and authorities, and distinguish negligence from unavoidable risk. Compensation may cover injury, death, lost cargo, damaged property, rescue expenses and long-term care.
+
+A beast involved in an accident should receive medical assessment and welfare protection. It should not automatically be punished or destroyed because an operator or owner failed to manage the journey safely. Liability should follow evidence and the law, not the beast's rank or market value.
+
+### 39.34. Integration with Existing World Systems
+
+This section must remain consistent with:
+- **Section 21:** Seven-family integration, transnational branches and shared institutions.
+- **Section 22:** Mana-core progression; infrastructure does not grant cultivation realms.
+- **Section 23:** Beast biology, development and species-specific needs.
+- **Section 24:** Beast Rank measures capability, not legal status or transport suitability.
+- **Section 25:** Taxonomy and lineage inform handling but do not replace individual assessment.
+- **Section 26:** Beast abilities and techniques have conditions, costs and counterplay.
+- **Section 27:** Bonding, consent and partnership agency remain distinct from ownership or transport service.
+- **Section 28:** Human aptitude does not determine access to public infrastructure.
+- **Section 29:** Training and cultivation methods require safe facilities and recovery time.
+- **Section 30:** Core damage and breakthrough risks matter during demanding travel and technical work.
+- **Section 31:** Mana crystals and veins are finite resources requiring safe management.
+- **Section 32:** Infrastructure professions require training, credentials and scope of practice.
+- **Section 33:** Beast custody, contracts and market rights do not erase welfare or legal protections.
+- **Section 34:** Academies need safe access, transport and emergency procedures.
+- **Section 35:** Daily life and careers depend on public mobility and essential services.
+- **Section 36:** Jurisdiction, privacy, liability, rights and cross-border legal recognition apply.
+- **Section 37:** Military mobility must account for logistics, civilian protection and rules of engagement.
+- **Section 38:** Transport, rescue and infrastructure services must support medical triage, evacuation and long-term care.
+
+### 39.35. Story and Character Applications
+
+Infrastructure creates everyday stakes and large-scale conflicts:
+- A remote village loses its only bridge and must negotiate access with a neighbouring family.
+- A courier beast arrives without its message, revealing a gap in the relay network.
+- A city expands an aerial landing zone into a protected nesting ground.
+- A flood exposes an old route and a sealed facility beneath a riverbank.
+- A mana relay fails during a crisis, forcing rival settlements to cooperate through ordinary messengers.
+- A transport company hides beast injuries to protect its commercial licence.
+- A caravan carrying medicine is delayed by a border dispute.
+- A public hospital cannot receive a critically injured aquatic beast because the nearest waterway is blocked.
+- A neutral cartographer discovers that official maps deliberately omit a usable mountain pass.
+- A wealthy district receives reliable mana lighting while poorer neighbourhoods endure unsafe infrastructure.
+- A military authority requisitions civilian wagons, provoking a legal challenge over compensation.
+- A family offers to repair a bridge in exchange for long-term control of its tolls.
+- A storm destroys the main aerial corridor, revealing how dependent a region has become on one transport method.
+- A beast refuses a dangerous route it has previously survived, forcing the operator to reconsider the schedule.
+
+Infrastructure scenes should show planning, labour, maintenance, cost, negotiation and consequences. They should not become effortless background conveniences.
+
+### 39.36. Open Decisions for Future Development
+
+1. What is the world's general level of non-magical technology: medieval, early industrial, mixed or another model?
+2. Which transport technologies are common, rare, experimental or restricted?
+3. How fast can ordinary travellers, caravans, ships and specialist beast couriers move?
+4. What are typical travel distances and journey times between major territories?
+5. Which regions have reliable roads, navigable rivers, ports or aerial corridors?
+6. Are mana communication instruments rare luxury devices or established infrastructure in major cities?
+7. What is the practical range, cost and reliability of long-distance mana communication?
+8. Which neutral organisation, if any, standardises maps, signals and transport safety?
+9. How are public roads and essential services funded across kingdoms and family territories?
+10. Which rules govern passenger travel with bonded beasts?
+11. What are the recognised standards for beast freight, riding and aerial transport?
+12. How do border authorities verify beast identity, custody, health and travel permissions?
+13. Which public services are guaranteed by law, and which depend on local wealth?
+14. What emergency powers allow route closure, requisition or evacuation?
+15. How are infrastructure disputes between families and kingdoms arbitrated?
+16. What environmental protections apply to roads, ports, relay towers and mana installations?
+17. Which forms of communication can be intercepted, forged or disrupted, and how common is this?
+18. How much infrastructure is available in the protagonist's home region and nearby settlements?
+
+### 39.37. Canon Protection and Development Rules
+
+Until the author resolves the open decisions:
+- Treat this section as a proposed shared framework, not a final technology bible.
+- Do not assume instant, unlimited or universally accessible transportation or communication.
+- Do not make every beast suitable for riding, freight, aerial travel or message delivery.
+- Do not treat bonded beasts as equipment or ordinary transport property.
+- Do not let Beast Rank alone determine carrying capacity, speed, reliability or suitability.
+- Do not assume elemental affinity grants exclusive control over public infrastructure.
+- Do not make mana crystals or mana veins limitless sources of power.
+- Do not assume every settlement has the same public services or technical sophistication.
+- Preserve geography, weather, maintenance, labour, cost, law and political borders as meaningful constraints.
+- Preserve privacy, public access, safety, environmental protection and beast welfare.
+- Keep unresolved technology levels, travel speeds, communication ranges and institutional charters open for deliberate author decisions.
+
+**Recommended next development:** Section 40 — Beast Taming Trade, Industry, Craftsmanship and the Global Economy. This would connect the world's transport networks and professional institutions to production, employment, finance, inter-family commerce, supply chains and the everyday economics of living alongside beasts.
