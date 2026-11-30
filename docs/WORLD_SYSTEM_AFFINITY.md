@@ -227,3 +227,9 @@ See [WORLD_ELEMENTAL_BOUNDARIES_AND_CROSS_ELEMENT_INTERACTION_PROPOSAL.md](WORLD
 The reusable ability-design framework and seven narrow mechanism prototypes are documented in [WORLD_ELEMENTAL_ABILITY_ARCHITECTURE_PROPOSAL.md](WORLD_ELEMENTAL_ABILITY_ARCHITECTURE_PROPOSAL.md). It separates elemental resonance, species expression, individual aptitude, ability, mastery and present condition; defines activation, preconditions, reach, area, duration, cost, control, failure, counterplay and development; and provides one prototype per element for overlap testing.
 
 The framework and prototypes remain proposals pending author approval. They do not establish numerical costs, formal ranks, named-species abilities, or the mechanics of contracts and evolution.
+
+## 16. Beast combat and ability interaction
+
+The encounter-level working framework is documented in [WORLD_BEAST_COMBAT_AND_ABILITY_INTERACTION_PROPOSAL.md](WORLD_BEAST_COMBAT_AND_ABILITY_INTERACTION_PROPOSAL.md). It treats combat as an interaction between actual ability mechanisms, physical anatomy, position, environment, information, present condition, decisions and objectives—not as a fixed elemental weakness chart or a single power score.
+
+The proposal distinguishes direct physical interaction, environmental interaction, tactical interaction and specialised direct mana-level disruption. It also provides encounter stress tests for same-element opponents, cross-element matchups, weaker-beast victories, unfavourable environments and cooperation. These rules and examples remain proposals pending author approval.
