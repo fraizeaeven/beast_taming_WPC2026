@@ -7613,3 +7613,389 @@ The proposed framework establishes a consistent foundation, but the following au
 15. How should beast evolution interact with the known beast ranks and any existing species-rank terminology in the repository?
 
 **Final integration principle:** A beast should be understood through its species, lineage, physical maturity, core development, individual capabilities, health and relationship with its tamer. Evolution is a biological and mana transformation, not a simple level-up. A powerful beast remains a living individual with needs, limits and agency.
+
+
+# 24. Beast Rank and Classification System
+
+**Status: Proposed shared framework for author review.** This section establishes a common way to identify, compare and record beasts across the seven families, independent breeders, markets, academies, military organisations and neutral institutions. It builds on Sections 22 and 23. It does not silently confirm the proposed human cultivation realms or the proposed beast-development framework as final canon.
+
+The central rule is that **Beast Rank, Core Realm, Species Classification, Evolutionary Status and Threat Rating are different measurements**. They may influence one another, but none should be used as a substitute for the others.
+
+## 24.1 Why the world needs a shared classification system
+
+Beasts move across political borders through trade, migration, rescue, military service, research and independent expeditions. Without common terminology, a beast described as "high rank" by one family might be interpreted very differently by another.
+
+A shared system should allow people to:
+- Identify a creature and distinguish it from similar species.
+- Record an individual's demonstrated capability.
+- Compare core development without confusing it with physical strength.
+- Describe lineage and evolutionary changes.
+- Communicate danger and handling requirements.
+- Evaluate a beast fairly in trade, medicine, breeding and military service.
+- Record uncertainty instead of pretending every assessment is exact.
+
+The system should be understandable to ordinary citizens while allowing specialists to record detailed information. A market notice, a physician's report and a military deployment record may use the same basic classification but require different levels of detail.
+
+## 24.2 The five separate classification dimensions
+
+Every formal beast record should distinguish at least five dimensions.
+
+| Dimension | Main question | Example of what it records |
+|---|---|---|
+| Species classification | What kind of creature is this? | Ironback Turtle |
+| Beast Rank | What overall capability has this individual demonstrated? | Rank IV |
+| Core Realm | How developed is its mana structure? | Core Tempering, if the proposed realm framework is adopted |
+| Evolutionary status | What is its current biological or lineage state? | Adult; recognised regional lineage |
+| Threat rating | How dangerous is it in this situation? | Severe threat near a nesting site |
+
+Additional fields should record health, age estimate, temperament, habitat, experience, abilities, partnership status and assessment confidence.
+
+These dimensions must not be collapsed into one score. A beast can have a high core realm but a modest Beast Rank because it lacks physical maturity or practical control. Another may have a lower core realm but a high Beast Rank through exceptional anatomy, experience, defensive traits or specialised abilities.
+
+Threat rating is contextual. A normally manageable herbivore may become extremely dangerous when injured, cornered or protecting offspring. A powerful but calm captive may present a lower immediate threat than a weaker, panicked creature.
+
+## 24.3 Proposed universal Beast Rank ladder
+
+**Recommendation:** Use a universal nine-rank ladder, written as Beast Rank I through Beast Rank IX. The numbered format is deliberately neutral. It avoids making a beast rank sound like a cultivation realm, royal title or species name, and it can be recognised across all seven families.
+
+The ranks describe the demonstrated capability envelope of an individual beast under stated conditions. They do not describe its maximum theoretical potential or guarantee victory against another creature of a given rank.
+
+| Beast Rank | General capability description | Typical implications |
+|---|---|---|
+| **Rank I** | Minor | Limited mana expression or physical capability beyond ordinary animal-level functions; generally manageable with appropriate basic handling |
+| **Rank II** | Developed | Reliable species abilities and modest mana use; can pose a serious risk to an unprepared person |
+| **Rank III** | Advanced | Consistent specialised abilities, meaningful combat or professional utility, and a need for trained handling |
+| **Rank IV** | Veteran | Strong, repeatable capability; can challenge trained individuals or perform demanding professional roles |
+| **Rank V** | Superior | High capability within its species or lineage; requires experienced handlers and suitable facilities |
+| **Rank VI** | High | Exceptional individual performance; can influence a major engagement, expedition or local security situation |
+| **Rank VII** | Apex | Rare, highly developed capability; may dominate its natural environment or become a strategic concern |
+| **Rank VIII** | Sovereign | Extraordinary individual whose presence can reshape regional security, ecology or political decisions |
+| **Rank IX** | Transcendent | Exceptionally rare capability beyond ordinary institutional expectations; requires special assessment and should not be treated as invincible |
+
+These descriptions are broad reference points. They do not mean every Rank IV beast is equally dangerous, or that a Rank VII creature can always defeat a Rank VI creature.
+
+The ladder is intended to describe the overall demonstrated capability of an individual, not merely the strongest attack it can produce once.
+
+## 24.4 What determines a Beast Rank
+
+An assessment should consider a balanced profile rather than one impressive feat.
+
+Recommended assessment dimensions:
+
+1. **Physical capability:** Strength, speed, mobility, durability, endurance and species-specific movement.
+2. **Mana capability:** Output, control, efficiency, range, stability and recovery.
+3. **Ability complexity:** Number, reliability and versatility of abilities the beast can use safely.
+4. **Practical proficiency:** Accuracy, timing, adaptation, experience and performance under pressure.
+5. **Defensive capacity:** Resistance, evasion, protection, concealment, regeneration where applicable and survival adaptations.
+6. **Environmental capability:** How effectively the beast operates in its natural habitat and in unfamiliar conditions.
+7. **Sustained performance:** Whether it can maintain useful performance or only produce a brief burst.
+8. **Limitations and vulnerabilities:** Conditions that significantly restrict its abilities or create predictable failure points.
+
+A high score in one dimension cannot automatically compensate for severe weaknesses in every other dimension. A creature with an enormous single attack but poor control, very limited endurance and fragile health should not be assigned a high overall rank solely because of that attack.
+
+Assessors should also record the beast's role. A defensive guardian, long-distance scout, healer, transport beast and direct combatant may demonstrate very different capability profiles.
+
+## 24.5 Rank is not the same as Core Realm
+
+The proposed nine universal Core Realms in Section 22 are a measure of mana-core development. Beast Rank is a broader assessment of demonstrated capability.
+
+The relationship is influential but not fixed:
+
+- A more developed core may increase capacity, output or control.
+- Species anatomy may allow powerful physical performance without an unusually advanced core.
+- A beast with a high core realm may lack maturity, technique, health or experience.
+- A lower-core beast may have exceptional defensive traits, specialised senses, mobility or environmental advantages.
+- A damaged or exhausted beast may perform below its usual rank without permanently losing its underlying development.
+
+**Example:** Two beasts may both be assessed at Core Expansion. One is an agile aerial species with excellent range and speed; the other is a heavily armoured subterranean species with exceptional endurance. Their Beast Ranks and practical roles may differ because core realm alone does not describe their complete capabilities.
+
+A rank assessment should therefore display the core realm as a separate field. It must never translate automatically into a Beast Rank.
+
+## 24.6 Rank is not the same as age, maturity or evolution
+
+A beast does not rise in rank simply because it grows older or evolves.
+
+- **Age** is an estimate of time lived.
+- **Physical maturity** is the creature's biological stage.
+- **Evolutionary status** describes a lasting biological or lineage transformation.
+- **Beast Rank** describes demonstrated capability at the time of assessment.
+
+An evolution may make a beast capable of a higher rank, but it does not guarantee that result. The transformed creature may need time to control new organs, abilities or mana patterns. A transformation may even reduce performance temporarily while the body adapts.
+
+Likewise, an elder beast may remain at a modest rank because it has not developed high-output abilities. A young adult may receive a higher rank if its demonstrated capability genuinely warrants it, although its assessment should disclose its limited experience and developmental uncertainty.
+
+## 24.7 Species classification and taxonomic identity
+
+Species classification answers what a beast is, not how powerful it is.
+
+A shared record should use the following hierarchy where the world's scholars have enough evidence:
+
+1. **Broad group:** A high-level biological grouping used for general study, such as mammalian, avian, reptilian, aquatic, insectoid, plant-like or other recognised forms.
+2. **Species family / genus group:** A closer group of related species with shared structural or biological traits.
+3. **Species:** The recognised species name.
+4. **Subspecies or regional population:** A stable population with distinguishing inherited or ecological characteristics.
+5. **Lineage:** A documented inherited branch, specialised breeding line or historically recognised ancestry.
+6. **Individual designation:** The identifier used for a particular beast in a registry, medical record or bonded partnership.
+
+These are practical record categories, not a claim that every beast fits familiar real-world biological taxonomy. Mana-bearing life may require additional classifications, and scholars may disagree about boundaries.
+
+The common name should be retained for ordinary communication. Specialist records may include a formal classification name, local names, known synonyms and disputed identifications.
+
+## 24.8 Species capability profile and natural potential
+
+A species profile should describe typical traits and observed variation without assigning every member a fixed Beast Rank.
+
+A profile may include:
+- Typical adult size and physical structure.
+- Natural habitat and geographical range.
+- Diet and nutritional requirements.
+- Reproductive cycle and population constraints.
+- Common mana affinities or natural mana processes.
+- Typical physical and mana abilities.
+- Known defensive and sensory adaptations.
+- Behaviour, social organisation and temperament range.
+- Common illnesses, injuries and care requirements.
+- Known lineages, regional variants and evolutionary records.
+- Observed range of Beast Ranks among assessed individuals.
+
+A species' **documented capability range** is not a guarantee that every individual can reach its highest recorded rank. Exceptional individuals may exceed the documented range, and incomplete records may underestimate a species.
+
+The registry should avoid simplistic labels such as "weak species" or "strong species". A small species that excels in reconnaissance may be strategically more valuable than a much larger combat beast in the right circumstances.
+
+## 24.9 Evolutionary status and lineage notation
+
+Evolutionary status should be recorded separately from Beast Rank and species identity.
+
+Recommended status terms:
+
+- **Unclassified:** Evidence is insufficient to determine whether the individual has a recognised lineage or transformation.
+- **Standard Form:** The individual fits the recognised ordinary form of its species.
+- **Regional Variant:** The individual belongs to a documented population adapted to a particular region.
+- **Recognised Lineage:** The individual has verifiable traits associated with a documented inherited branch.
+- **Individual Adaptation:** The individual has a lasting unusual trait that is not yet recognised as an inheritable lineage.
+- **Transformed Form:** The individual has undergone a major biological and mana transformation that is documented but may still be under study.
+- **Disputed Classification:** Experts disagree about the species, lineage or evolutionary status.
+
+These terms are not a ladder of superiority. A regional variant is not automatically weaker than a transformed form, and an individual adaptation does not automatically pass to offspring.
+
+A transformed form may eventually be recognised as a distinct species, subspecies or lineage if evidence supports that classification. A single dramatic transformation is not enough to establish an entirely new species.
+
+## 24.10 Threat rating: a separate safety scale
+
+Threat rating is an operational safety assessment, not a measure of rank, moral character or species worth.
+
+**Recommendation:** Use five contextual threat levels, plus an unassessed status.
+
+| Threat level | Description | Typical response |
+|---|---|---|
+| **Unassessed** | Insufficient information or conditions too uncertain | Maintain distance; gather information; do not assume safety |
+| **Level 1 — Routine** | Low immediate risk under ordinary conditions | Standard precautions and appropriate handling |
+| **Level 2 — Caution** | Can injure people or damage property if mishandled, startled or provoked | Trained handler, controlled environment and clear safety procedures |
+| **Level 3 — Serious** | Can cause severe injury, defeat ordinary containment or threaten a small group | Specialist response, secure perimeter and suitable equipment |
+| **Level 4 — Critical** | Can threaten a settlement, facility or organised unit under relevant conditions | Coordinated response, evacuation or containment planning |
+| **Level 5 — Catastrophic** | May cause widespread loss or destabilise a region if uncontrolled | Multi-agency response, strategic planning and exceptional safeguards |
+
+Threat level must state the context and assumptions. It should consider:
+- Current behaviour and apparent distress.
+- Proximity to people, settlements or vulnerable infrastructure.
+- Habitat and environmental conditions.
+- Whether the beast is defending young, territory or a bonded partner.
+- Injury, illness, hunger, exhaustion or panic.
+- Known abilities and the reliability of containment.
+- Whether the creature is alone or part of a group.
+- Whether a trained tamer is present and able to communicate with it.
+
+A Level 5 threat does not mean the beast is evil or should automatically be killed. Containment, retreat, rescue, habitat protection and de-escalation should be considered where feasible.
+
+## 24.11 Rank modifiers, confidence and temporary condition
+
+A Beast Rank record should include the assessment date and confidence level.
+
+Recommended confidence terms:
+- **Confirmed:** Multiple appropriate tests and independent evidence support the result.
+- **Probable:** Evidence is strong but one or more important dimensions remain uncertain.
+- **Provisional:** Limited observation, recent transformation or incomplete health information prevents a firm result.
+- **Disputed:** Credible assessors have reached materially different conclusions.
+- **Outdated:** The individual has changed significantly since the last assessment.
+
+Temporary conditions should be recorded as modifiers rather than silently changing the beast's permanent identity:
+- Injured.
+- Recovering.
+- Mana-depleted.
+- Under environmental stress.
+- Newly evolved / adapting.
+- Unfamiliar with the test environment.
+- Restrained or voluntarily suppressing abilities.
+- Pregnant, nesting or otherwise in a biologically sensitive period, where relevant.
+
+A rank may be revised when new evidence warrants it. A temporary decline in performance should not automatically erase a previously demonstrated capability, but an old rank should not be treated as proof of current fitness for duty.
+
+## 24.12 Assessment procedures and anti-fraud standards
+
+A fair assessment should use several kinds of evidence:
+1. Identity and species verification.
+2. Health and physical maturity review.
+3. Core examination using a method suitable for the species.
+4. Controlled capability tests.
+5. Sustained performance and recovery observation.
+6. Environmental or role-specific assessment.
+7. Review of known injuries, training and previous records.
+8. Independent confirmation for high-rank or disputed cases.
+
+Tests must not force a beast into unnecessary danger. A creature should not be injured simply to demonstrate durability, pushed into exhaustion to measure its limit or exposed to an incompatible environment for spectacle.
+
+Fraud risks include:
+- Temporary mana stimulants used to inflate output.
+- Concealed injuries or exhaustion.
+- False lineage papers.
+- Staged demonstrations with hidden support.
+- Bribed assessors.
+- Misleading claims about evolutionary potential.
+- Using a single extreme feat as proof of overall rank.
+
+A trustworthy report identifies the test conditions, equipment, assessors, limitations and uncertainty. High-value transactions and high-consequence deployments should require stronger independent verification.
+
+## 24.13 Rank reassessment and changes over time
+
+Beast Rank is a current capability classification, not a permanent social identity.
+
+Reassessment may be appropriate after:
+- A significant breakthrough in core development.
+- A major evolution or lasting adaptation.
+- Recovery from a serious injury.
+- Long-term training or a major change in role.
+- Discovery of a previously unknown ability.
+- Evidence that an earlier assessment was fraudulent or inaccurate.
+- A substantial change in health or physical condition.
+
+A rank may increase, remain unchanged or decrease. A decrease is not a moral failure. It may reflect age, injury, illness, environmental change or a decision to stop performing dangerous techniques.
+
+The record should preserve prior assessments with dates rather than deleting history. This helps physicians understand previous injuries, buyers detect fraud and military commanders avoid deploying a beast based on obsolete information.
+
+## 24.14 Cross-family recognition and neutral standards
+
+The seven families may maintain specialist assessment traditions, but a shared minimum standard is necessary for trade, diplomacy and joint operations.
+
+Recommended structure:
+- A neutral standards council maintains definitions and minimum assessment procedures.
+- Accredited regional appraisers conduct ordinary evaluations.
+- Specialist panels review rare species, unusual mana anatomy and Rank VIII–IX cases.
+- Independent physicians can challenge unsafe or medically unsound testing.
+- Family academies may add specialist tests but should disclose when their results are not directly comparable.
+- Disputes may be referred to an independent review body.
+
+A family should not be able to raise the rank of its own breeding stock by changing definitions without transparent review. Nor should a rival family be able to suppress a beast's classification merely to reduce its market value or strategic significance.
+
+Neutral recognition does not require political neutrality from every assessor. It requires transparent methods, disclosed conflicts of interest, review rights and evidence that can be independently examined.
+
+## 24.15 Uses in daily life, markets and professional services
+
+The classification system should serve more than combat.
+
+- **Beast markets:** Buyers can compare verified identity, current capability, health, care costs and assessment confidence.
+- **Breeding:** Species and lineage records help manage genetic diversity and identify inherited conditions; Beast Rank alone should not determine breeding value.
+- **Medicine:** Physicians use species, anatomy, core development and health history to choose safe treatment.
+- **Transport:** Operators match a beast's demonstrated capabilities and welfare needs to cargo, route and environmental conditions.
+- **Agriculture and construction:** Employers assess suitability, training, endurance and safety rather than choosing solely by rank.
+- **Academies:** Students learn to read full profiles and avoid assuming that a higher rank always means a better partner.
+- **Expeditions:** Teams plan around species, habitat, threat level, abilities and uncertainty.
+- **Conservation:** Population rarity and ecological role matter more than market rank.
+- **Military:** Commanders use rank as one planning input alongside role, health, partnership coordination, terrain, logistics and rules of engagement.
+
+A lower-ranked beast may be more suitable, affordable and humane for a particular task. The classification should improve decisions, not create a universal prestige hierarchy.
+
+## 24.16 Military and tactical use
+
+Military organisations may use Beast Rank to estimate capability, but should never use it as a substitute for tactical assessment.
+
+A deployment record should also state:
+- Operational role.
+- Current health and readiness.
+- Core realm and known techniques.
+- Relevant terrain and environmental suitability.
+- Handler or tamer identity and partnership condition.
+- Communication reliability.
+- Recovery requirements and maximum safe operating duration.
+- Threats or counters known to affect the beast.
+- Evacuation and medical recovery plan.
+
+A Rank VI scout may be more valuable to a mission than a Rank VIII heavy combat beast. A high-rank beast may be unsuitable for a narrow urban operation, fragile infrastructure or a mission requiring discretion.
+
+Commanders must not assume that a beast's high rank makes it expendable. Welfare, consent, recovery and the tamer–beast partnership remain relevant to deployment decisions.
+
+## 24.17 Illustrative classification examples
+
+These examples demonstrate how the dimensions work together. They are illustrative proposals, not fixed rank assignments for every member of a named species.
+
+| Example individual | Species / form | Beast Rank | Core Realm field | Threat rating in stated context |
+|---|---|---:|---|---|
+| Adult Rock Boar | Standard form | III | Core Formation | Level 2 near a settlement if startled |
+| Veteran Ironback Turtle | Regional stone-shelled lineage | IV | Core Tempering | Level 1 when calm; Level 3 if defending a nesting ground |
+| Mature Gale Falcon | Standard form | III | Core Tempering | Level 2 near an aerial route |
+| Evolved Flame Wolf | Documented transformed form | V, provisional during adaptation | Core Expansion | Level 3 while unstable after transformation |
+| Ancient aquatic guardian | Disputed lineage | VIII, provisional | Core Manifestation or species-equivalent structure | Level 4 near a major harbour |
+
+The examples intentionally show that threat can change with context and that a rank can remain provisional after evolution. A high rank does not automatically imply a high immediate threat, and a modest rank does not guarantee harmlessness.
+
+## 24.18 Recommended standard record format
+
+A concise public record may use this order:
+
+**Identity**
+- Common name:
+- Formal species classification:
+- Individual identifier:
+- Region of origin:
+
+**Development**
+- Beast Rank:
+- Core Realm / species-equivalent assessment:
+- Physical life stage:
+- Evolutionary status:
+- Lineage:
+- Age estimate:
+
+**Capability**
+- Primary role:
+- Confirmed abilities:
+- Known limitations:
+- Environmental suitability:
+- Sustained performance:
+
+**Welfare and safety**
+- Health and recovery status:
+- Care and habitat requirements:
+- Temperament and handling notes:
+- Contextual threat rating:
+- Assessment confidence:
+- Date, assessors and method:
+
+**Partnership**
+- Bond status, if applicable:
+- Tamer or responsible handler:
+- Partnership assessment, where recognised:
+- Consent, communication and safety notes:
+
+Public records should not expose sensitive bonding information, private medical details or the location of protected rare populations without a lawful and justified reason.
+
+## 24.19 Open decisions before the rank system becomes canon
+
+The framework provides a consistent starting point, but these author decisions remain open:
+
+1. Should the proposed nine Beast Ranks (I–IX) be accepted, or should the ladder have fewer or more ranks?
+2. Should Beast Rank measure overall capability as proposed, or should it primarily measure combat power?
+3. Should the neutral numbered format remain, or should each rank receive a formal name?
+4. Should Rank IX be called Transcendent, or should it use a neutral designation to avoid confusion with the proposed Transcendent Core realm?
+5. Should every family and neutral institution be required to recognise the same Beast Rank standard?
+6. Should the five-level threat scale be accepted, and should it be used by civilians as well as authorities?
+7. Should species taxonomy use the proposed hierarchy, or should mana-bearing species require a different formal structure?
+8. Should species capability ranges be published openly, restricted for protected species or decided case by case?
+9. Should high-rank assessments require independent witnesses or multiple institutions?
+10. Should a beast's rank be publicly accessible, privately held or dependent on the purpose of the record?
+11. Should a beast be allowed to refuse a capability test, and what alternative evidence should be accepted?
+12. How should rank be recorded for species that cannot safely demonstrate their abilities under controlled conditions?
+13. Should Beast Rank affect breeding eligibility at all, or should breeding decisions rely on health, lineage diversity and compatibility instead?
+14. Should Rank VIII–IX individuals be subject to special legal protections, or would that create an unfair hierarchy between beasts?
+15. Should the existing term "beast rank" be reserved for this capability ladder, with other historical or local ranking terms documented as synonyms?
+
+**Final integration principle:** Species tells us what a beast is; lineage tells us where its inherited traits come from; physical maturity tells us where it is in life; Core Realm describes mana development; Beast Rank describes demonstrated overall capability; evolutionary status records biological transformation; and threat rating describes danger in a particular situation. These measurements must remain distinct so the world's ecology, markets, medicine, military and personal partnerships can all use the same language without reducing every beast to a single number.
