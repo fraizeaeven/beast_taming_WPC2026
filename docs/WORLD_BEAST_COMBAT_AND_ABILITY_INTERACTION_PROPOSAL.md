@@ -444,3 +444,9 @@ Do not invent numbers, universal combat laws or institutional rules to fill thes
 **Unresolved:** numerical combat scales, formal ranks, injury/healing rules, contract effects, training rules, direct mana disruption and institutional combat conventions.
 
 Do not silently promote a working proposal or illustrative encounter into approved canon.
+
+---
+
+## 17. Cultivation and evolution context
+
+For the beast-development model that informs combat capability, see [WORLD_BEAST_CULTIVATION_EVOLUTION_AND_GROWTH_ARCHITECTURE_PROPOSAL.md](WORLD_BEAST_CULTIVATION_EVOLUTION_AND_GROWTH_ARCHITECTURE_PROPOSAL.md). Combat assessment should distinguish core cultivation, physical maturity, ability mastery, evolutionary adaptations and present condition. Evolution does not guarantee victory or immediate mastery of unfamiliar abilities. The development model remains a working proposal.
