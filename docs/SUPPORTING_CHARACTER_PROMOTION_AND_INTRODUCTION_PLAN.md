@@ -329,3 +329,13 @@ The following is the current editorial recommendation. It is not an approval rec
 - A character should not be delayed merely to preserve this suggested order when the actual plot creates a stronger reason for their presence.
 
 **Final editorial position:** Keep the four concepts available, invest first in the family and peer relationships, and let beast expertise and clan organisation enter when the plot has earned the need for them. The next manuscript-facing step is not to write four introductions in isolation; it is to map the protagonist's actual opening situation and identify which supporting character has a credible reason to intersect with it.
+
+---
+
+## 9. Actual opening-story integration — next development phase
+
+The cast promotion decision has now been followed by a concrete opening-story proposal. See **[Opening Story Integration Proposal](OPENING_STORY_INTEGRATION_PROPOSAL.md)** for the recommended beast-yard opening, the protagonist's immediate want, Mira's conditional role, the independent-objective collision, the proposed scene beats, the psychological response map and the consequence chain into later chapters.
+
+**Current editorial recommendation:** Begin with one ordinary beast-related household responsibility and a small handling setback. The protagonist wants a meaningful chance to demonstrate competence; the proposed sibling wants the task completed without avoidable consequences for their branch. Keep Joren, Master Eryn and Dalen out of the opening unless the eventual plot establishes a separate, credible reason for their presence.
+
+This is a proposal, not an approved opening or canon event. The beast, task, sibling identity, household procedure and consequences remain subject to author review. Do not assign a chapter number or draft a finished scene until the author approves or revises the direction.
