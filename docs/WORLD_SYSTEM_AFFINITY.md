@@ -207,3 +207,12 @@ These are plot directions, not confirmed historical facts. Preserve the intended
 The seven elements and the Dark Family's ancestral ability to cultivate beasts of all seven elemental types are established by the author's original premise. The author's selected direction for this system is that humans are born with dormant innate affinity, revealed as the Mana Core develops.
 
 The classification tiers, hereditary tendencies, awakening stages, testing methods, compatibility model and suggested plot mechanisms are working proposals. They must remain adjustable until explicitly confirmed by the author.
+
+
+## 13. Seven elemental expression profiles
+
+The detailed working profiles for Dark, Light, Fire, Water, Earth, Wind and Lightning are documented in [WORLD_SEVEN_ELEMENTAL_EXPRESSION_PROFILES_PROPOSAL.md](WORLD_SEVEN_ELEMENTAL_EXPRESSION_PROFILES_PROPOSAL.md). The document proposes a distinct operating principle, manifestation examples, capabilities, boundaries, strengths, weaknesses and species-level variation for each element.
+
+These profiles are a working proposal, not approved canon. Their purpose is to prevent elemental abilities from becoming interchangeable visual effects. The document also identifies unresolved boundaries, including elemental creation, Dark–Light interaction, cross-element disruption and possible restorative, material or environmental effects.
+
+Do not use the proposed profiles to silently settle those open questions or to assign an individual beast an ability without supporting species nature, aptitude and development.
