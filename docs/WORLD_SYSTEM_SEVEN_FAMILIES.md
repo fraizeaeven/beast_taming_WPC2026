@@ -18867,3 +18867,548 @@ Until the author confirms the open decisions:
 ## 45.38. Recommended next development
 
 With the immediate family framework established, the next useful step is **Section 46 — The Protagonist's Personal Cultivation Starting Point, Aptitude Assessment and First Beast-Taming Opportunity**. That section should connect his age, education, current ability and household resources to a believable opening progression. It should not decide his first bonded beast by convenience: the opportunity must involve species behaviour, compatibility, consent, risk, cost and a meaningful choice. Before fixing those details, the author can also choose the family members' names and the siblings' exact order from the open decisions above.
+
+
+# Section 46 — The Protagonist's Personal Cultivation Starting Point, Aptitude Assessment and First Beast-Taming Opportunity
+
+**Development status:** Proposed progression framework for author review. This section translates the established protagonist and world systems into a credible opening position at age sixteen. It does not silently establish his final cultivation realm, numerical aptitude, hidden bloodline, first bonded beast or the cause of any family member's condition. The recommended opening is deliberately modest: the protagonist has meaningful preparation and potential, but has not yet earned an exceptional partnership or an effortless breakthrough.
+
+## 46.1. Purpose and progression principle
+
+The protagonist's first cultivation and beast-taming opportunity must connect personal ability, education, household status, local institutions, family relationships and the ecology of living beasts.
+
+The opening should answer:
+- What can he genuinely do at sixteen?
+- What has he been taught, and what has he had to learn indirectly?
+- How is his ability assessed, and who controls access to that assessment?
+- What does he misunderstand about cultivation and partnership?
+- What opportunity places him in contact with a suitable beast?
+- What does he have to risk, sacrifice, learn or refuse?
+- Why does the opportunity matter emotionally beyond gaining power?
+
+The central principle is **potential creates an opportunity; preparation and choices determine what happens next**. Talent should open some doors, not complete the journey.
+
+## 46.2. Protected facts and unresolved starting conditions
+
+Established facts:
+- The protagonist is sixteen years old.
+- He is the third son of a concubine and the eleventh child of the patriarch.
+- His mother was a talented beast tamer whose cultivation has been crippled.
+- His father is a cold, ambitious patriarch who values strength over family in public decisions but is secretly overprotective of each child.
+- Two other siblings from the same mother exist, and one secretly resents the protagonist.
+- The protagonist experiences prejudice and bullying connected to his mother's concubine status.
+- The universal human cultivation framework has nine proposed realms, from Mana Gathering to Transcendent Core, with Mana Awareness as a preparatory condition rather than a realm.
+- Natural unassisted core maturation has an approximate seventy-year baseline; a cultivation script acts as a catalyst but does not create mana or guarantee talent or breakthroughs.
+- Human and beast cores remain separate. A partnership does not merge their cores or automatically equalise their cultivation.
+- A bonded beast is an individual partner, not an item or status accessory. Consent, welfare and compatibility matter.
+
+Still unresolved:
+- His current realm and exact cultivation history.
+- His mana sensitivity, core condition, affinity and learning profile.
+- Whether he has previously attempted a formal assessment.
+- Whether he has an existing beast bond.
+- The family's rules for children of concubines entering training.
+- His exact first-arc objective and the final identity of the first beast he may bond.
+
+Do not fill these gaps with invented canon. Use the options and recommended baseline below as a coherent starting proposal.
+
+## 46.3. Recommended opening baseline
+
+**Recommended, not yet confirmed canon:** At the opening, the protagonist has completed basic instruction and has begun structured cultivation, but his progress is modest and uneven. He has no publicly recognised bonded combat beast yet.
+
+A useful default is:
+- He has achieved Mana Awareness or is at the earliest stage of Mana Gathering, depending on how quickly the author wants the opening to move.
+- His core is not mature enough to support advanced techniques or a high-demand partnership.
+- He has practical familiarity with household beasts through observation and supervised tasks, but limited formal field experience.
+- His understanding of beast behaviour is stronger than his ability to overpower or command a beast.
+- He has not yet received a definitive aptitude classification that settles his future.
+- He wants a legitimate opportunity to prove competence, not simply a rare beast handed to him by fate.
+
+This baseline gives the story room for progress while respecting the long cultivation horizon. If the author wants a more advanced sixteen-year-old, the explanation must include sustained instruction, access to scripts and resources, aptitude, recovery and years of disciplined practice. It must not imply that the seventy-year natural baseline applies unchanged to a trained child using a cultivation catalyst.
+
+## 46.4. What Mana Awareness means at sixteen
+
+Mana Awareness is a preparatory condition, not a numbered cultivation realm. It involves learning to notice environmental mana, distinguish bodily sensations from external flows and avoid forcing mana into an unprepared core.
+
+At this stage, the protagonist may:
+- Recognise broad differences in mana density under guidance.
+- Notice fatigue or discomfort associated with poor breathing and posture.
+- Follow a basic cultivation script with supervision.
+- Identify some unsafe conditions around mana-rich sites.
+- Understand that sensing mana does not mean controlling it.
+
+He should not automatically:
+- See every mana vein or hidden crystal.
+- Read a beast's complete condition by looking at it.
+- Identify every element or lineage accurately.
+- Resist all environmental mana hazards.
+- Perform combat techniques simply because he can sense mana.
+
+Awareness should be imperfect and affected by concentration, health, experience, environment and instruction.
+
+## 46.5. Mana Gathering as the possible first realm
+
+If the author chooses to begin him in the first realm, Mana Gathering should mean that he has begun accumulating and regulating mana toward the formation of a stable Core Seed.
+
+It does not mean that he has a mature core, abundant reserves or reliable combat power.
+
+Possible early capabilities:
+- Maintaining a basic breathing and script routine.
+- Detecting when a session is becoming unsafe.
+- Gathering a small amount of mana under suitable conditions.
+- Recovering from ordinary training fatigue with proper rest.
+- Demonstrating consistency over repeated sessions.
+
+Limitations:
+- A poor environment may reduce the quality of practice.
+- Emotional stress can disrupt concentration.
+- Overtraining can cause fatigue and instability.
+- His gathered mana may be insufficient for demanding techniques.
+- A realm label does not prove practical skill, judgement or beast compatibility.
+
+Do not use a realm name as a substitute for describing what he can actually do.
+
+## 46.6. Why his progress may be uneven
+
+The protagonist's household position can affect his training without requiring an implausible conspiracy.
+
+Possible contributing factors:
+- Access to a tutor is irregular or less consistent than that of favoured maternal branches.
+- His mother can teach observation and practical knowledge but cannot safely demonstrate every cultivation exercise.
+- Household training facilities are available at restricted hours or under unequal supervision.
+- He has had to learn by watching others, reading notes or practising basic routines alone.
+- Stress caused by bullying and family comparison affects concentration.
+- He has spent time helping his mother or household rather than attending every optional lesson.
+- His own perfectionism leads him to repeat familiar exercises instead of testing weaknesses.
+
+Select a few factors. Do not make every disadvantage apply simultaneously. He should have had some genuine education and access to basic resources; otherwise his age and prior experience become difficult to reconcile.
+
+## 46.7. The protagonist's aptitude is multidimensional
+
+Do not give him one numerical "talent score" that determines his entire future. Use the six independent dimensions already established in Section 28:
+
+1. Mana sensitivity.
+2. Core development and capacity.
+3. Elemental affinity.
+4. Learning and technique acquisition.
+5. Partnership compatibility and communication.
+6. Development speed, consistency and plateau behaviour.
+
+His profile should include strengths, limitations and uncertainty. A person can have excellent mana sensitivity but poor recovery, or modest core capacity but exceptional learning discipline. Aptitude is a guide to training, not a prophecy.
+
+## 46.8. Recommended aptitude profile options
+
+Choose a profile that supports the intended protagonist without making him unbeatable.
+
+**Option A — Balanced but overlooked**
+- No extraordinary score in any single dimension.
+- Good observation and learning habits.
+- Average or uncertain mana sensitivity.
+- Progress is steady when he has proper instruction.
+- His disadvantage is primarily access, confidence and social judgement.
+
+**Option B — High sensitivity, weak control**
+- Notices mana changes more readily than many peers.
+- Initially struggles to regulate gathering and avoid waste.
+- Can be overwhelmed by noisy or dense mana environments.
+- Requires patient instruction and disciplined practice.
+
+**Option C — Modest core, exceptional learning**
+- Core development is ordinary or slow.
+- Learns procedures, beast behaviour and technical principles quickly.
+- Gains an advantage through preparation rather than raw output.
+- Risks being dismissed by institutions that overvalue immediate demonstrations.
+
+**Option D — Strong compatibility, uncertain cultivation**
+- Shows promising communication or behavioural compatibility with certain beasts.
+- Has no guarantee of a successful bond.
+- Must still develop his own core and demonstrate responsibility.
+- Risks attracting attention before he is ready.
+
+**Recommended blend:** Option A with one carefully limited feature from B or C. Avoid combining every exceptional trait into one character. The author should decide which dimension becomes his long-term signature only after the first arc reveals it through evidence.
+
+## 46.9. Assessment is evidence, not destiny
+
+A formal aptitude assessment should be conducted by qualified personnel using more than one method. No single crystal, instrument, beast reaction or family elder should be able to declare the protagonist's entire future.
+
+An assessment may include:
+- Basic health and recovery screening.
+- Mana awareness exercises in controlled conditions.
+- Script consistency and safe gathering practice.
+- Core condition examination, if a core has begun forming.
+- Learning assessment using a new, low-risk technique.
+- Behavioural observation around familiar, non-aggressive beasts.
+- A record of prior training, injuries and environmental exposure.
+
+The assessment should state what was tested, what was observed, the conditions, uncertainty and recommended next steps. It should not pretend to measure future greatness.
+
+## 46.10. Who conducts and controls the assessment
+
+Possible assessors:
+- A family cultivation instructor.
+- A neutral academy evaluator.
+- A licensed core physician or mana examiner.
+- A beast behaviour specialist for the animal-observation portion.
+
+A credible assessment separates professional judgement from household politics. The patriarch may authorise resources or request a report, but he should not be able to alter a physician's findings without consequences.
+
+Potential conflict:
+- The protagonist receives a technically accurate but incomplete assessment because he has not been tested under suitable conditions.
+- A household official interprets a cautious report as proof of low potential.
+- His mother recognises that the report does not account for his practical learning.
+- A neutral assessor refuses to exaggerate his ability merely to please the family.
+
+Do not make every assessor corrupt. At least one competent professional should care about evidence and safety.
+
+## 46.11. Assessment outcomes and language
+
+Prefer descriptive categories over a single rank that becomes a permanent social label.
+
+Possible report language:
+- **Observed:** Directly demonstrated under stated conditions.
+- **Promising:** Early evidence supports further supervised training.
+- **Undetermined:** Insufficient evidence or unsuitable test conditions.
+- **Restricted:** A safety concern requires limits or medical review.
+- **Recommended:** A specific training path is suitable for the next stage.
+
+An "undetermined" result can create a believable opening conflict. It is not proof of hidden supreme talent. It means the evidence is incomplete.
+
+## 46.12. The mother's role in his first assessment
+
+Her former experience should matter in a grounded way.
+
+She may:
+- Help him prepare a truthful training history.
+- Teach him to describe symptoms accurately rather than hide discomfort.
+- Notice when an evaluator confuses obedience with compatibility.
+- Warn him not to exaggerate his mana sensitivity.
+- Explain how a beast's stress response can be misread as a sign of affinity.
+- Challenge a result that exceeds the assessor's evidence.
+
+She should not be able to diagnose every core condition or overrule licensed specialists solely because she was once talented. Her knowledge is valuable, but the story should respect the distinction between experience, current capability and professional scope.
+
+## 46.13. The father's role in access and opportunity
+
+The patriarch can influence access without personally arranging every step.
+
+Possible actions:
+- Authorise a standard assessment but refuse special treatment.
+- Require the protagonist to qualify through the same practical safety rules as other candidates.
+- Quietly ensure that the assessment is not sabotaged.
+- Decline to grant a rare beast or expensive training resource before evidence supports it.
+- Place conditions on access to a restricted habitat.
+- Intervene only when a credible threat exceeds the household's ordinary safeguards.
+
+His overprotectiveness should create both protection and restriction. If he withholds an opportunity, the story should show the practical reason or the cost of his decision, not rely on a vague claim that he knows best.
+
+## 46.14. The first beast-taming opportunity is not necessarily the first bond
+
+Separate these events:
+1. First meaningful encounter with a beast.
+2. First supervised observation or care responsibility.
+3. First demonstration of safe communication.
+4. First compatibility evaluation.
+5. First invitation or possibility of partnership.
+6. The beast's own response.
+7. A mutual decision to attempt a bond.
+8. Bond formation and the long period of trust-building that follows.
+
+The protagonist may experience the first seven steps across multiple chapters. Do not compress them into one dramatic scene unless the story has carefully established the conditions.
+
+A beast may reject him, remain indifferent, choose another person, need medical care or simply not be ready. These outcomes should be treated as valid, not as failures of the animal.
+
+## 46.15. Criteria for a suitable first beast
+
+The first beast should be selected for narrative and ecological fit, not because it is the rarest available species.
+
+Consider:
+- Species behaviour and natural habitat.
+- Age and maturity.
+- Health and prior handling.
+- Individual temperament.
+- Core condition and current Beast Rank, if known.
+- The beast's own willingness to approach or cooperate.
+- The protagonist's physical and cultivation limitations.
+- Training and care costs.
+- Legal status, ownership or stewardship.
+- Whether the beast can thrive in the environment available to it.
+- What the partnership teaches the protagonist.
+
+The best first partner may be common, overlooked, injured but recoverable, misunderstood or simply difficult to assess. Its value should emerge through character and compatibility, not through a secret label that makes every other concern irrelevant.
+
+## 46.16. First-beast opportunity models
+
+These are alternative structures. Choose one rather than combining them all.
+
+**Model A — Supervised academy or estate programme**
+The protagonist is assigned a limited observation and care task involving a known, non-bonded beast. This offers safety, institutional oversight and opportunities to demonstrate patience. It risks feeling too controlled unless a genuine choice emerges.
+
+**Model B — Local habitat encounter**
+He encounters a wild individual during a supervised visit or a legitimate local task. He must observe, maintain distance and seek help rather than capture it. This creates a strong connection to the local geography and ecology, but the risk must remain credible.
+
+**Model C — Recovery and rehabilitation**
+He assists a qualified beast physician or handler with a recovering beast. Trust develops through routine care rather than combat. This strongly connects to his mother's practical teaching and the world's welfare principles. It should not imply that every injured beast becomes bondable.
+
+**Model D — Breeding and temperament evaluation**
+He helps compare the behaviour of several family-bred young beasts under ethical conditions. He learns that lineage and family reputation do not determine individual compatibility. This introduces family breeding systems and market pressures.
+
+**Recommended model:** Model C or a carefully supervised version of Model A. They make the first opportunity about responsibility and observation, allow the mother’s expertise to matter, and avoid giving the protagonist an implausibly powerful beast at the beginning.
+
+## 46.17. Family-bred beasts and the protagonist's social position
+
+Most family members commonly use compatible family-bred lineages. The protagonist's first opportunity can expose the difference between normal access and privileged access.
+
+Possible barriers:
+- The best training candidates are allocated to higher-priority households.
+- The maternal household can access ordinary training beasts but not rare lineage stock.
+- A family-bred beast is offered only after a candidate demonstrates care and safe handling.
+- The protagonist is expected to accept a poor match because others assume his options are limited.
+- An independent professional warns that a prestigious lineage is not necessarily suitable for him.
+
+Do not make every family-bred beast a prize reserved for the elite. Breeding programmes should include varied individuals, purposes and care needs. A family can have strong lineages without every individual being exceptional.
+
+## 46.18. Wild beasts, capture and consent
+
+A wild beast is not an unclaimed object waiting for the protagonist.
+
+Any encounter should account for:
+- Habitat and territory.
+- Parental or group protection.
+- Seasonal behaviour and migration.
+- Injury, disease and stress.
+- Local protection rules.
+- The risk to nearby residents and other beasts.
+- The difference between rescue, temporary care, lawful custody and bonding.
+
+The protagonist should not capture a wild beast merely because he feels a connection. A rescue may create a duty to protect and release it, not a right to keep it. The beast's later choice remains independent.
+
+## 46.19. A compatibility assessment cannot guarantee a bond
+
+Compatibility is a developing relationship, not a one-time score.
+
+A responsible process may examine:
+- Whether the protagonist can remain calm near the individual.
+- Whether he recognises and respects signs of stress or refusal.
+- Whether their temperaments can coexist.
+- Whether his training capacity can meet the beast's needs.
+- Whether the beast has reason to trust humans.
+- Whether both can safely begin a gradual partnership.
+
+A positive assessment means that a supervised introduction may be reasonable. It does not mean the beast must accept him. A negative or uncertain assessment may protect both parties from an unsuitable match.
+
+## 46.20. The first opportunity's real cost
+
+Give the opportunity a meaningful cost, but avoid making every cost financial or catastrophic.
+
+Possible costs:
+- Time spent on care instead of formal cultivation.
+- Loss of an easier training slot.
+- A public misunderstanding that damages his reputation.
+- A sibling's resentment becoming more intense.
+- A requirement to disclose an embarrassing weakness during assessment.
+- A duty to return a beast to its habitat even after attachment forms.
+- The need to accept professional supervision instead of acting independently.
+- A limited resource that must be shared with another candidate.
+
+The cost should reveal his values. He may choose the responsible path even when it does not produce immediate status.
+
+## 46.21. The protagonist's first practical skill
+
+Before a major technique or combat victory, give him one small skill that demonstrates his way of thinking.
+
+Options:
+- Recognising a subtle sign of fear in a beast.
+- Keeping a consistent observation record.
+- Noticing that a feeding routine is causing distress.
+- Identifying when an environment is too mana-dense for a young beast.
+- Remembering a handler's safety instruction under pressure.
+- Admitting that he cannot safely handle an animal alone.
+
+This skill should be useful but limited. It must not become an all-purpose ability that lets him solve every beast-related problem.
+
+## 46.22. First technique and combat limitations
+
+If the protagonist knows a cultivation technique at the opening, it should be basic, safe and consistent with his realm.
+
+Potential early disciplines:
+- Breathing and script practice.
+- Basic mana regulation.
+- Safe movement and balance.
+- Defensive positioning and retreat.
+- Observation and communication signals.
+- Simple first-aid awareness, without replacing a physician.
+- Understanding how to call for help or use a safety signal.
+
+He should not begin with a high-tier family technique, a domain, an advanced partnership technique or an ability that bypasses his core limitations. Combat competence should be earned separately from cultivation realm.
+
+## 46.23. How the first opportunity tests his character
+
+The key test should not be whether he can overpower a beast. It should test whether he can make a good decision when pride, pressure and uncertainty are present.
+
+Possible dilemma:
+- A beast approaches but shows signs of fear. A public audience expects him to act. Does he retreat and preserve safety, even if others call him timid?
+- A candidate beast appears to be a prestigious match, but a qualified handler warns that its needs exceed his current capacity. Does he accept the limitation?
+- A sibling creates an opening for him but expects repayment or recognition. Does he accept help honestly?
+- The father offers protection that would prevent the opportunity. Does the protagonist explain the actual risk and propose safeguards rather than simply defy him?
+- The mother advises patience, but the protagonist believes waiting will cost him his only chance. Can they discuss the disagreement without either becoming a caricature?
+
+Choose one central dilemma and let its consequences shape the first arc.
+
+## 46.24. Suggested first-arc progression
+
+A possible progression across the opening arc:
+
+1. **Baseline:** Establish the protagonist's ordinary training, household position and practical limitations.
+2. **Assessment notice:** A scheduled evaluation or programme creates a concrete goal.
+3. **Preparation:** The mother helps him prepare; a sibling or household official complicates access.
+4. **Assessment:** The result is specific, evidence-based and incomplete rather than a prophecy.
+5. **Opportunity:** A supervised beast-care or observation task becomes available.
+6. **Misjudgement:** The protagonist makes an understandable mistake due to pride, fear or inexperience.
+7. **Consequence:** The beast's welfare or a human relationship is affected; a professional intervenes appropriately.
+8. **Correction:** He accepts instruction, changes his approach and demonstrates a small practical skill.
+9. **Choice:** He chooses responsibility over an easy status gain, or learns the cost of choosing otherwise.
+10. **Next step:** A possible partnership is left open or begins under careful supervision; the arc closes with a tangible earned advance.
+
+The sequence may be rearranged, but the protagonist should not jump from a first encounter to mastery.
+
+## 46.25. Relationship consequences of the first opportunity
+
+The opportunity should change family dynamics in specific ways:
+- **Mother:** She sees whether he can use her knowledge without merely copying her past.
+- **Father:** He receives evidence of the protagonist's judgement, not just his raw potential.
+- **Resentful sibling:** The sibling may interpret the opportunity as favouritism, or may reveal a genuine grievance about unequal access.
+- **Other sibling:** Their response should follow their own goals and boundaries.
+- **Protagonist:** He discovers that being recognised and being trusted are different things.
+
+Do not make the event instantly settle the family's hierarchy. One assessment or beast encounter cannot repair years of social prejudice.
+
+## 46.26. Failure and rejection are valid outcomes
+
+The first opportunity may end without a bond. Possible outcomes:
+- The beast declines contact.
+- The assessment is inconclusive.
+- The protagonist is judged not yet ready.
+- The beast requires a different environment or specialist care.
+- The protagonist withdraws because the risk is unacceptable.
+- A partnership is postponed until both have developed further.
+
+A failed attempt can still produce meaningful progress if he learns something specific and changes his behaviour. Do not punish the beast for refusing, and do not frame its refusal as betrayal.
+
+## 46.27. Resources, cost and household access
+
+Track the actual resources needed for the protagonist's next stage:
+- Instruction time.
+- Safe training space.
+- Cultivation script access and supervision.
+- Food, rest and recovery.
+- Medical assessment.
+- Equipment appropriate to his age and ability.
+- Beast care supplies, if he receives a care responsibility.
+- Travel permission and a qualified escort for field activities.
+- Registration, legal authorisation or guardian consent where required.
+
+The family may be wealthy or influential overall while the protagonist's household access remains restricted. Distinguish the estate's total resources from what a particular child can legitimately use.
+
+## 46.28. Safety and guardianship at age sixteen
+
+At sixteen, he is still a minor in many plausible legal and social arrangements. The author must decide the world's age-of-majority rules, but the story should not treat him as an adult only when convenient.
+
+Possible safeguards:
+- Guardian consent for dangerous field work.
+- Qualified supervision around high-risk beasts.
+- Restrictions on entering protected habitats.
+- Medical clearance after core symptoms or injury.
+- Clear rules for temporary beast custody.
+- Emergency contact and extraction procedures.
+- Limits on signing binding market or bonding contracts.
+
+These safeguards can create plot friction without making the world feel artificially restrictive. If the setting recognises sixteen-year-olds as legally independent, specify what duties and protections still apply.
+
+## 46.29. Avoiding a chosen-one shortcut
+
+Do not use the first assessment or beast encounter to reveal that the protagonist:
+- Has limitless mana capacity.
+- Can cultivate all six elements immediately.
+- Is secretly the strongest child in the family.
+- Can bond with any beast.
+- Possesses an ancient beast that automatically obeys him.
+- Can bypass the universal cultivation system.
+- Is immune to core damage, rejection or training consequences.
+
+The Dark Family's ancient cross-element cultivation secret is a family-level historical truth, not permission to give the protagonist instant mastery. If his story eventually intersects with that secret, it should be discovered, taught and earned through a credible chain of evidence and decisions.
+
+## 46.30. Continuity with the universal systems
+
+Every future chapter should respect:
+- Human and beast cores are separate.
+- Human cultivation uses the established realm ladder; Mana Awareness is preparatory, not a realm.
+- The cultivation script accelerates accumulation but does not create mana or guarantee advancement.
+- Breakthroughs require accumulation, refinement, adaptation, stabilisation and practical testing.
+- Realm, aptitude, technique mastery, combat experience and partnership quality are separate.
+- Beast Rank measures demonstrated capability and is not identical to age, rarity, lineage or core realm.
+- Compatibility is not guaranteed by elemental affinity or family breeding.
+- A bonded beast remains an individual partner with agency.
+- A bond does not automatically grant a beast's abilities or merge cultivation cores.
+- Healing, recovery and core repair have limits.
+- Beast care, legal custody and bonding are distinct.
+
+## 46.31. Chapter-level evidence of progression
+
+For every meaningful advancement, record:
+- What the protagonist could do before.
+- What new evidence or training enabled the change.
+- What effort, resource or help was required.
+- What limitation remains.
+- What the beast, if involved, chose or communicated.
+- What the advancement changes in practical situations.
+- What it does not allow him to do.
+
+This keeps growth measurable without reducing the novel to numerical status screens.
+
+## 46.32. Open author decisions
+
+1. Does the protagonist begin at Mana Awareness or in early Mana Gathering?
+2. What prior cultivation instruction has he received by age sixteen?
+3. How many years has he followed a cultivation script, and how regularly?
+4. What are his current strengths and weaknesses across the six aptitude dimensions?
+5. Which aptitude dimension, if any, becomes his distinctive long-term strength?
+6. Has he undergone a formal assessment before the opening?
+7. Who conducts his first on-page assessment?
+8. Does the family recognise a standard assessment for all children?
+9. What practical goal does he want to achieve in the first arc?
+10. Does he have any prior relationship with a non-bonded beast?
+11. Does he already have a bonded beast at the opening? The recommended default is no.
+12. Which first-opportunity model is chosen: supervised programme, habitat encounter, rehabilitation or breeding evaluation?
+13. What species and individual beast are involved, if already decided?
+14. Is the beast family-bred, independently bred, rescued or wild?
+15. What are its age, maturity, health, temperament and known capabilities?
+16. What does the beast want or need at the time of the encounter?
+17. What legal and welfare rules govern the encounter?
+18. What does the protagonist risk or give up to pursue the opportunity?
+19. What specific mistake does he make, and what does he learn?
+20. Does the first arc end before a bond, during a mutual bonding process or after an early bond?
+21. What is the protagonist's first practical skill that readers can observe?
+22. How do the mother, father and siblings react differently?
+23. What resources can his maternal household realistically provide?
+24. What age-of-majority and guardian-consent rules apply to a sixteen-year-old?
+
+## 46.33. Canon protection and integration rules
+
+Until the author confirms the open decisions:
+- Preserve the protagonist's age and family position from Sections 44–45.
+- Treat the recommended Mana Awareness / early Mana Gathering baseline as a proposal, not fixed canon.
+- Do not assign exact aptitude scores, realm, affinity or core capacity without approval.
+- Do not assume the protagonist already has a bonded beast.
+- Do not select a first beast solely for rarity, combat power or plot convenience.
+- Do not guarantee that an assessment predicts future success.
+- Do not make a beast's approach, rescue or temporary care an automatic consent to bond.
+- Preserve separate human and beast cultivation cores and all established welfare principles.
+- Keep the mother's expertise useful but respect her current limitations and the need for qualified care.
+- Do not make the father's protection erase the protagonist's right to understand and challenge decisions.
+- Do not resolve sibling resentment through one achievement or one confrontation.
+- Keep the Dark Family's cross-element secret distinct from the protagonist's initial aptitude.
+- Treat all proposed assessment procedures, opportunities, scenes and progression stages as design options until accepted.
+
+## 46.34. Recommended next development
+
+The next logical development is **Section 47 — The Protagonist's First-Arc Plot Blueprint, Opening Chapters, Inciting Incident and Early Progression Milestones**. It should convert the established home region, family psychology and cultivation starting framework into a chapter-by-chapter story plan with clear scene goals, conflict escalation, character choices and continuity checkpoints. Before drafting chapters, the author should decide the protagonist's name, the two maternal siblings' identities, the opening cultivation baseline and whether the first arc ends before or after a first beast bond.
