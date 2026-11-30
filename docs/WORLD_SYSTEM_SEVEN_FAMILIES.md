@@ -11625,3 +11625,549 @@ This professional framework must remain consistent with established sections:
 20. How should the world distinguish respected master practitioners from powerful political patrons?
 
 **Integration principle:** The civilisation is sustained by a skilled workforce whose knowledge, practical competence and ethical responsibilities are distinct from cultivation power. Professional institutions create trust, mobility and public safety, but can also become monopolies or political instruments. Their legitimacy depends on evidence, fair access, independent oversight and accountability across all seven families.
+
+
+# 33. Beast Taming Markets, Contracts, Ownership and Legal Rights
+
+**Development status:** Proposed shared framework. This section establishes the commercial, legal and ethical systems surrounding the acquisition, sale, custody, breeding, transport, employment and partnership of beasts. It integrates Sections 23–27 and 31–32. It does not treat beasts as ordinary commodities, and it does not make a purchase contract equivalent to a successful bond.
+
+## 33.1 Core principle: a beast is a living individual, not merely an asset
+
+Beasts have species-specific needs, behaviour, development, capabilities and individual agency. They can be bred, traded, transported, cared for and placed under lawful human custody, but their status as living beings imposes duties that do not apply to ordinary goods.
+
+The market may assign a price to a beast, but price does not measure its full value, guarantee its compatibility or determine whether it will accept a tamer.
+
+**Shared rule:** Commercial acquisition, legal custody, care responsibility, breeding rights, training authority and bonded partnership are separate legal and practical relationships.
+
+## 33.2 Six distinct relationships involving a beast
+
+Every formal arrangement should identify which relationship it creates:
+
+1. **Sale or transfer:** A transaction changes the legally recognised holder of specified commercial or custody rights.
+2. **Custody:** A person or institution is responsible for the beast's daily care, security and welfare.
+3. **Guardianship or stewardship:** A legally accountable party makes limited decisions for a beast that cannot safely manage its own circumstances, subject to welfare duties.
+4. **Breeding rights:** A person or institution has permission to arrange or participate in breeding under defined conditions.
+5. **Professional service:** A handler, physician, trainer or carrier is contracted to provide a service without becoming the beast's owner or bonded partner.
+6. **Tamer–beast partnership:** A relationship formed through the bonding process described in Section 27, requiring compatibility, acceptance and development.
+
+One person may hold several roles, but one role does not automatically grant the others. A merchant who sells a beast does not become its permanent guardian. A buyer does not automatically become its bonded partner. A bonded tamer does not automatically gain unrestricted breeding rights over the beast.
+
+## 33.3 Legal status: protected living property or a distinct legal category?
+
+The world needs a coherent legal model for beasts. This section proposes a tiered approach rather than declaring every beast either ordinary property or a human-equivalent legal person.
+
+A beast may have:
+
+- A legally recorded custodian or responsible institution.
+- Protected interests in food, shelter, medical care and freedom from unnecessary suffering.
+- Protection against abandonment, deliberate cruelty and dangerous exploitation.
+- Species-appropriate handling and transport rights.
+- Recognition of bonded partnership and the limits it places on unilateral commercial transfer.
+- Special safeguards where the beast is rare, endangered, unusually intelligent or capable of complex communication.
+
+The exact legal personality of beasts remains an open decision. However, even if the law permits custody or commercial transfer, it must impose enforceable welfare duties. Legal ownership must not mean unlimited control.
+
+## 33.4 Market categories
+
+Beast markets should not be a single auction floor where every living creature is treated the same way. Different categories require different inspection, documentation and safeguards.
+
+Possible market categories:
+
+- **Domestic and companion beasts:** Species commonly kept for household, social or non-combat purposes.
+- **Cultivation-compatible beasts:** Beasts bred or assessed for potential tamer partnerships.
+- **Working beasts:** Beasts trained for transport, agriculture, construction, rescue or other defined tasks.
+- **Specialist service beasts:** Beasts with unusual sensory, medical, communication or environmental functions.
+- **Military-contract beasts:** Beasts supplied under regulated military procurement, with welfare and suitability review.
+- **Breeding stock:** Individuals considered for responsible breeding programmes.
+- **Rescued or rehomed beasts:** Beasts transferred through welfare organisations or rehabilitation institutions.
+- **Wild-caught or expedition-recovered beasts:** Individuals whose capture history and adaptation to captivity require particular scrutiny.
+- **Research or conservation placements:** Beasts placed under restricted, supervised arrangements rather than ordinary sale.
+
+The category describes the intended arrangement, not the individual's guaranteed future. A beast sold as cultivation-compatible may reject a prospective tamer; a working beast may later retire; a breeding candidate may be unsuitable after medical assessment.
+
+## 33.5 The principal market channels
+
+A developed economy may include several parallel channels:
+
+1. **Family breeding estates:** Produce and place family-associated species and lineages.
+2. **Independent breeders:** Operate outside major family breeding institutions, subject to local law.
+3. **Licensed beast markets:** Provide inspected spaces for legal sales, transfers and matching services.
+4. **Specialist brokers:** Connect buyers and sellers for rare species or unusual requirements.
+5. **Mercenary and expedition companies:** Recover, escort or transfer beasts encountered in the wild, under applicable capture and welfare rules.
+6. **Rescue and rehabilitation centres:** Receive abandoned, injured, confiscated or displaced beasts.
+7. **Public or neutral registries:** Maintain records and recognise certificates across participating jurisdictions.
+8. **Private arrangements:** Allow direct transfers between parties, provided mandatory documentation and welfare rules are met.
+
+Not every transaction must pass through a major market. However, high-risk, protected, rare or cross-border transfers should require stronger documentation.
+
+## 33.6 Family-bred beasts and the normal route to acquisition
+
+The established worldbuilding principle is that each family has particular beast species and lineages with strong compatibility with its cultivation traditions. Most family members use family-associated beasts rather than undertaking expensive and dangerous wild expeditions.
+
+Family breeding institutions may provide:
+
+- Known lineage and parentage records.
+- Health and developmental histories.
+- Familiarity with the family's cultivation environment.
+- Species-specific husbandry knowledge.
+- Early socialisation and appropriate handling.
+- Historical compatibility data, without promising individual acceptance.
+- Follow-up support and responsible rehoming.
+
+Family breeding must not become a guarantee that every offspring is suitable for every member. Individual temperament, health, affinity, experience and mutual acceptance remain relevant. The family should not label a beast defective merely because it does not fit the preferred role.
+
+## 33.7 Independent breeders and market competition
+
+Independent breeders create alternatives to family-controlled supply. They may specialise in uncommon lineages, regional populations, working traits, rescue placements or species not maintained by major family institutions.
+
+A fair market should permit independent breeders to:
+
+- Register legitimate breeding operations.
+- Access veterinary and husbandry services.
+- Verify lineage and health claims.
+- Sell or place beasts through recognised channels.
+- Challenge false claims made by larger competitors.
+- Protect legitimate trade secrets without hiding material welfare information.
+
+Risks include poor breeding conditions, false lineage claims, excessive inbreeding, deliberate misclassification and pressure to produce rare traits for high prices. Licensing should focus on welfare and verifiable practice rather than forcing all breeders into family monopolies.
+
+## 33.8 Wild-beast capture and expedition recovery
+
+Wild-beast acquisition is costly and risky because it requires exploration, suitable equipment, specialist knowledge, transport and often a substantial team. The market value of a recovered beast must not erase the legal and ethical questions surrounding its capture.
+
+A lawful expedition should establish:
+
+- Whether the species or individual is protected.
+- Whether capture is permitted in the relevant territory.
+- Whether the expedition has the required licences.
+- Whether the animal can be safely separated from its habitat or group.
+- Whether capture methods cause avoidable injury or distress.
+- Whether offspring, nesting sites or migration routes are affected.
+- Who assumes responsibility during transport and recovery.
+- Whether the beast can be rehabilitated or rehomed.
+- Whether the expedition may lawfully sell or transfer the individual.
+
+A successful capture is not automatically a successful taming. A beast may never accept a tamer, and a wild individual may be better suited to release, sanctuary or supervised observation.
+
+## 33.9 Capture, rescue and the difference between them
+
+The law should distinguish commercial capture from rescue.
+
+**Commercial capture** seeks to obtain an individual for a lawful market, working or specialist purpose. It requires permits, ecological review and welfare safeguards.
+
+**Rescue** responds to injury, danger, abandonment, displacement or an immediate threat. Its purpose is to protect the individual, not to create a sale opportunity.
+
+A rescuer should not automatically gain permanent ownership. Temporary custody may be granted while the animal receives care and its origin, legal status and appropriate future are assessed. If a rescue organisation later places the beast with a new custodian, the transfer should follow a documented welfare review.
+
+## 33.10 Market inspection and disclosure
+
+Before a beast is offered for sale or transfer, the responsible seller or institution should provide a standard disclosure record.
+
+A proposed record includes:
+
+- Species and best-supported taxonomic identification.
+- Subspecies, lineage or breeding strain, where verified.
+- Individual identifier and distinguishing marks.
+- Age estimate and developmental stage, with uncertainty noted.
+- Health history and current medical findings.
+- Known injuries, disabilities or chronic conditions.
+- Behavioural observations and handling history.
+- Known stress triggers or environmental needs.
+- Diet, habitat and care requirements.
+- Previous custody and transfer history where lawfully recorded.
+- Training history and limits of demonstrated skills.
+- Any relevant legal restriction or conservation status.
+- Whether the beast is bonded, and any restrictions on transfer arising from that bond.
+- Appraisal basis and price components, if sold.
+
+The seller must distinguish verified facts from claims, estimates and unknowns. A certificate is not proof of future compatibility or performance.
+
+## 33.11 Health examination and suitability assessment
+
+A pre-transfer examination should be performed by a qualified beast physician or other authorised professional within their scope.
+
+The assessment may cover:
+
+- General physical condition.
+- Species-specific health indicators.
+- Injuries and recovery needs.
+- Nutrition and developmental status.
+- Mana-related condition, where relevant and measurable.
+- Behavioural stress and handling tolerance.
+- Suitability for the proposed environment.
+- Risks associated with transport or transition.
+
+A suitability assessment should not reduce an individual to a single score. It should state which proposed uses are supported, which are uncertain and which are unsafe. A beast with a disability may still live a healthy and valuable life, even if it is not suitable for the buyer's intended role.
+
+## 33.12 Compatibility claims and prohibited guarantees
+
+A seller may provide documented observations about species compatibility, family cultivation traditions or prior successful partnerships. However, the seller must not guarantee that a specific buyer will form a bond.
+
+Prohibited or misleading claims include:
+
+- Guaranteed bonding with a named buyer.
+- Guaranteed Core Realm advancement.
+- Guaranteed Beast Rank increase.
+- Guaranteed evolution or inherited ability.
+- Guaranteed obedience or combat performance.
+- Claims that a beast's lineage removes the need for consent.
+- Claims that a high price proves rare compatibility.
+- Claims that a failed bond means the beast is defective.
+
+Compatibility remains multidimensional as described in Section 27. A market may facilitate introductions and assessments, but it cannot manufacture trust or mutual acceptance.
+
+## 33.13 Sale contracts and mandatory terms
+
+A beast transfer contract should identify the parties, the individual beast and the rights being transferred. It should not use vague language such as "all rights" to override welfare safeguards.
+
+A proposed contract should include:
+
+1. Seller and buyer identities and legal capacity.
+2. Beast identification and verified records.
+3. Exact rights transferred and rights retained.
+4. Price, payment schedule and any escrow conditions.
+5. Health disclosures and examination findings.
+6. Care requirements and transport arrangements.
+7. Delivery, custody and risk-transfer conditions.
+8. Restrictions arising from conservation or prior bond status.
+9. Return, cancellation or dispute procedures.
+10. Responsibility for undisclosed defects or fraud.
+11. Post-transfer support, where promised.
+12. Applicable law and dispute forum.
+
+The contract should state clearly that purchase does not guarantee a tamer–beast bond. Any trial or introduction period must protect the beast from repeated stressful handling or being passed between buyers.
+
+## 33.14 Trial periods and compatibility introductions
+
+Some markets may offer supervised introductions before a final transfer. These should be structured as welfare-centred assessments rather than auditions in which the beast is pressured to perform.
+
+A safe introduction may include:
+
+- Review of the beast's health and handling limits.
+- Explanation of the prospective tamer's experience and intended environment.
+- Observation in a familiar, low-stress setting.
+- Gradual interaction under qualified supervision.
+- Opportunity for the beast to withdraw.
+- No forced cultivation script or coercive bonding attempt.
+- A written record of observations and concerns.
+- A clear end point and recovery period if the introduction causes stress.
+
+An introduction is not a bonding ceremony. It can reveal incompatibility or interest, but it cannot predict the future of a partnership with certainty.
+
+## 33.15 Deposits, reservations and waiting lists
+
+Rare lineages and family-bred litters may involve deposits or waiting lists. These arrangements should specify whether the payment reserves a place, a particular individual or a future opportunity to be considered.
+
+A reservation should not entitle a buyer to demand a specific beast regardless of health, development or welfare. If a breeder determines that a planned placement is unsafe, the contract should provide a refund, alternative placement or another agreed remedy.
+
+Waiting lists should disclose relevant selection criteria. Preferential treatment based on family rank, wealth or political favour may be lawful in some private programmes, but it should not be misrepresented as neutral or merit-based.
+
+## 33.16 Custody, care and ongoing responsibility
+
+After a transfer, the new custodian assumes responsibility for appropriate care. Minimum obligations should include:
+
+- Suitable habitat and environmental conditions.
+- Species-appropriate nutrition and clean water.
+- Medical care and timely treatment.
+- Safe handling and transport.
+- Adequate rest, activity and social conditions.
+- Protection from deliberate cruelty and avoidable injury.
+- Respect for individual behavioural needs.
+- Qualified support for training or specialised work.
+- Recordkeeping for significant medical and custody events.
+
+A custodian who cannot continue care should seek lawful transfer, professional assistance or a recognised rehoming service. Abandonment is not a legitimate way to terminate responsibility.
+
+## 33.17 Bonded beasts and restrictions on sale or transfer
+
+A bonded partnership creates obligations beyond ordinary custody. A seller cannot treat a bonded beast as freely transferable stock merely because a prior commercial owner wishes to sell it.
+
+Proposed safeguards:
+
+- A verified bond record must be disclosed to the relevant authority.
+- Commercial transfer must not be used to forcibly dissolve a partnership.
+- The bonded tamer's rights and responsibilities must be considered.
+- The beast's welfare and agency remain central.
+- Temporary separation for treatment, rescue or safety does not automatically terminate the bond.
+- A disputed or abandoned bond requires a defined review process.
+- Any transfer of custody must preserve appropriate contact or care arrangements where safe and lawful.
+
+The exact legal consequences of a bond require further decisions. However, a market contract cannot override Section 27's core principle that a bond is a relationship, not ownership.
+
+## 33.18 Partnership, custody and the tamer's legal duties
+
+A bonded tamer is not merely a buyer. The partnership creates ongoing responsibilities, including health, training, rest, safety and respect for the beast's limits.
+
+A tamer should not:
+
+- Force a beast to perform an unsafe technique.
+- Use a bond as a justification for cruelty.
+- Conceal a serious injury to preserve status.
+- Sell or abandon a bonded partner without lawful review.
+- Use the beast's breeding potential without appropriate rights and welfare safeguards.
+- Treat the beast's refusal as proof of disobedience or defect.
+
+A beast's acceptance of a bond does not mean unlimited consent to every future task. Partnership requires continuing attention to health, behaviour and willingness.
+
+## 33.19 Breeding rights and reproductive stewardship
+
+Ownership or custody of a beast should not automatically confer unlimited breeding rights. Breeding requires a separate authorisation and welfare assessment.
+
+A responsible breeding agreement should specify:
+
+- Which individuals may be paired.
+- Who owns or maintains lineage records.
+- Health screening and known hereditary risks.
+- Conditions for mating, pregnancy, birth and early development.
+- Limits on repeated breeding.
+- Care responsibility for offspring.
+- Placement and rehoming plans.
+- Rights to use or publish lineage data.
+- Financial obligations and dispute resolution.
+
+The beast's health and welfare take priority over commercial targets. A rare lineage does not justify harmful breeding practices or the forced reproduction of an individual.
+
+## 33.20 Co-ownership, syndicates and breeding partnerships
+
+Some expensive or rare breeding programmes may involve multiple parties. The legal arrangement must distinguish financial participation from custody and direct control.
+
+A co-ownership or syndicate agreement should identify:
+
+- Each party's financial contribution.
+- The custodian responsible for daily care.
+- Who approves medical decisions.
+- Who may authorise breeding.
+- How costs and revenue are shared.
+- How disputes are resolved.
+- What happens if a party withdraws or becomes insolvent.
+- How the beast is protected if the arrangement collapses.
+
+A financial investor should not be permitted to demand unsafe breeding, excessive work or transfer against the welfare interests of the animal. A beast must not become trapped in a dispute between investors.
+
+## 33.21 Working beasts and service contracts
+
+Beasts may provide transport, agriculture, construction, rescue, detection, communication or other services. A service contract should define the work, limits, care and accountability.
+
+It should include:
+
+- The beast's role and demonstrated competence.
+- Work duration and rest requirements.
+- Environmental and weather restrictions.
+- Handler qualifications.
+- Safety equipment and emergency procedures.
+- Medical care and injury reporting.
+- Compensation or service fees.
+- Responsibility for harm or property damage.
+- Retirement and rehoming arrangements.
+
+A working beast must not be treated as an endlessly replaceable machine. Service should be limited by species biology, individual condition and welfare assessment.
+
+## 33.22 Military procurement and state use
+
+Military institutions may acquire, lease or contract for beasts, but military demand must not erase welfare standards or partnership rights.
+
+Procurement should distinguish:
+
+- Unbonded beasts placed into a suitable institutional programme.
+- Bonded beasts serving alongside their tamers.
+- Working and transport beasts.
+- Specialist rescue, detection or communication beasts.
+- Breeding contracts for approved military lines.
+- Emergency requisition or temporary support arrangements.
+
+A bonded beast should not be separated from its tamer merely to fill a military quota. Institutional custody requires qualified handlers, medical support, rest, retirement plans and a documented chain of responsibility.
+
+Military rank or family prestige does not prove that an individual is suitable for a particular beast. Assessment must follow the relevant partnership and professional standards.
+
+## 33.23 Rescue, confiscation and rehoming
+
+A beast may enter a rescue or rehoming system after abandonment, illegal trade, neglect, injury, disaster or the collapse of a previous custodian's circumstances.
+
+A proposed process:
+
+1. Secure immediate safety and provide necessary treatment.
+2. Identify the individual and check available records.
+3. Determine whether a prior custodian or bonded partner can be located.
+4. Assess whether return is safe and lawful.
+5. Investigate abuse, neglect or illegal transfer where evidence supports it.
+6. Provide rehabilitation and appropriate social or environmental conditions.
+7. Identify suitable long-term placements.
+8. Record the decision and provide an appeal route where rights are disputed.
+9. Monitor high-risk placements where required.
+
+Confiscation should follow lawful authority and evidence, not political hostility or commercial rivalry. Emergency seizure may be necessary to prevent immediate harm, but must receive timely independent review.
+
+## 33.24 Inheritance, death and incapacity of a custodian
+
+A beast should not automatically be treated as an ordinary item in an estate when its custodian dies or becomes incapable of care.
+
+A will or care plan may name a preferred guardian or institution, but the proposed placement should be assessed for suitability. Heirs may inherit financial rights or breeding interests where lawful, but they should not automatically acquire a bonded partnership or the right to force a transfer.
+
+If a bonded tamer dies, the beast's next steps should consider its welfare, bond history, behaviour and preferences as far as they can be understood. It may remain with a trusted household, enter a sanctuary, continue a working role only if appropriate, or eventually form another partnership. There should be no automatic reassignment to the heir.
+
+This process should recognise grief and adjustment. A beast is not a vacant military position or a family heirloom.
+
+## 33.25 Theft, fraud and unlawful transfer
+
+Beast-related crimes may include:
+
+- Theft or unlawful seizure.
+- Forged lineage and identity records.
+- False health or compatibility claims.
+- Illegal capture from protected habitats.
+- Smuggling and concealment of restricted species.
+- Deliberate misrepresentation of a bonded beast as unbonded.
+- Breeding fraud and falsified parentage.
+- Cruelty, neglect and abandonment.
+- Coercive bonding practices.
+- Fraudulent custody or guardianship claims.
+- Unlawful use of a beast in dangerous work.
+- Interference with a lawful rescue or medical intervention.
+
+Investigation should consider the beast's identity, records, witnesses, transport history, bond status and physical evidence. A buyer who unknowingly acquires stolen stock should have a route to restitution, but the animal's safe custody takes priority while ownership is resolved.
+
+## 33.26 Dispute resolution and remedies
+
+Beast disputes may involve contracts, custody, welfare, lineage, medical disclosure, breeding rights, bonded partnerships or cross-border transfers.
+
+Possible forums:
+
+- Local civil courts.
+- Licensed market arbitration panels.
+- Professional registry review.
+- Beast welfare authorities.
+- Neutral cross-family arbitration houses.
+- Emergency protection tribunals.
+
+Available remedies may include contract cancellation, refund, compensation, correction of records, transfer to safe custody, licence suspension, restitution, medical support or criminal penalties.
+
+A dispute forum should not force a beast to remain in an unsafe placement simply because a contract has not yet been resolved. Interim welfare orders should be available.
+
+## 33.27 Cross-border trade and recognition
+
+The seven families are transnational powers with distinct legal systems. Cross-border beast trade therefore needs a minimum common record and a way to recognise lawful transfers without erasing local authority.
+
+A cross-border transfer may require:
+
+- Proof of lawful origin.
+- Species and individual identification.
+- Health and welfare documentation.
+- Capture or breeding permits where relevant.
+- Transport plan and destination readiness.
+- Bond-status declaration.
+- Customs and trade documents.
+- Recognition of the seller's authority.
+- Local acceptance under the destination's law.
+
+A family certificate should not automatically override another territory's conservation rules. Political hostility should not be used to reject legitimate medical or rescue transfers without evidence. Neutral registries may support verification, but they do not become a world government.
+
+## 33.28 Market pricing and the ethics of value
+
+Beast prices may reflect species rarity, lineage, age, health, training, documented capabilities, breeding rights, transport difficulty, legal restrictions and market demand. These factors do not determine an individual's worth as a living being.
+
+A transparent appraisal should separate:
+
+- Market price of the transfer.
+- Cost of care and future obligations.
+- Value of documented training or service.
+- Breeding rights, if lawfully included.
+- Conservation or protected status.
+- Medical and welfare needs.
+- Uncertainty in claimed traits or future potential.
+
+A high price should not imply that the beast must perform, breed or bond. A low price should not justify neglect. Rescue and rehoming placements may use fees to cover care without turning rehabilitation into a luxury auction.
+
+## 33.29 Market abuse, monopolies and political capture
+
+Large families, merchant leagues and breeding estates may attempt to control supply or influence legal standards. Possible abuses include exclusive breeding contracts, suppression of independent breeders, manipulated appraisal standards, discriminatory market access, political seizure of rare beasts and pressure on regulators.
+
+Safeguards may include:
+
+- Public licensing criteria.
+- Independent inspections.
+- Disclosure of conflicts of interest.
+- Appeals against market exclusion.
+- Recognition of independent breeders.
+- Limits on anti-competitive agreements.
+- Public records for protected species transfers.
+- Separation between procurement and inspection.
+- Whistleblower protection.
+- Independent review of confiscations and emergency transfers.
+
+The exact competition laws may differ across territories, but the story should show who benefits from control of a market and who bears its costs.
+
+## 33.30 Seven-family market traditions
+
+The following are proposed tendencies that reflect each family's civilisation and economic structure. They are not exclusive legal systems, and all families remain capable of internal disagreement.
+
+- **Dark — Eternal Abyss Clan:** Likely to emphasise controlled custody, secure records, individual assessment and careful transfer of specialist beasts. Its internal institutions must respect the established authority of the Patriarch and Abyssal Council. Public market practice must not reveal the secret of cross-element beast cultivation.
+- **Earth — Mountain Throne Clan:** Likely to maintain strong breeder estates, working-beast registries, mine and construction service contracts, and durable lineage records. Political tension may arise between landholding houses, independent breeders and public welfare authorities.
+- **Wind — Heavenly Sky Clan:** Likely to specialise in transport, courier, aerial and migration-related beasts, with complex route and cross-border transfer rules. Its challenge is ensuring that route owners do not control access to every market.
+- **Lightning — Thunder Sovereign Clan:** Likely to emphasise precise identity records, capability assessment, instrument-supported health and performance testing, and research-related placements. Its challenge is avoiding the reduction of a living individual to measurable output.
+- **Light — Sacred Dawn Clan:** Likely to develop rescue, rehabilitation, medical inspection, public welfare and sanctuary networks. Its institutions must remain accountable and cannot use a reputation for compassion to avoid scrutiny. The historical betrayal of Dark remains unresolved in terms of present-day knowledge.
+- **Fire — Crimson Flame Clan:** Likely to maintain strong working-beast, industrial, transport and military procurement markets, alongside specialised breeding estates. Its challenge is preventing production pressure from compromising animal welfare.
+- **Water — Azure Tide Clan:** Likely to specialise in aquatic species, river and coastal transport, fisheries, port markets and specialist habitat care. Its challenge is protecting migration routes, water quality and public access from commercial capture.
+
+Cross-family trade and independent markets remain essential. No family's traditions should be treated as universal law.
+
+## 33.31 Standard beast transfer record
+
+A common transfer document may include:
+
+- Unique individual identifier.
+- Species, subspecies and lineage confidence.
+- Seller, buyer and responsible custodian.
+- Current legal status and any restrictions.
+- Health and welfare examination.
+- Behavioural and handling history.
+- Bond status and any relevant consent or legal record.
+- Rights transferred and retained.
+- Breeding permissions, if any.
+- Intended placement and care plan.
+- Transport and delivery conditions.
+- Price and payment terms.
+- Disclosures, warranties and uncertainty.
+- Registry references and signatures.
+- Dispute forum and applicable law.
+- Follow-up or post-transfer obligations.
+
+Sensitive personal, medical or strategic information should not be made public merely because a transfer is registered. The registry should publish only what is needed for verification and lawful oversight.
+
+## 33.32 Integration rules with existing systems
+
+- **Section 23:** Beast biology, maturity and individual development remain species-specific.
+- **Section 24:** Beast Rank measures demonstrated capability, not market price or legal status.
+- **Section 25:** Species, lineage, breeding strain and individual identity must not be conflated.
+- **Section 26:** A purchased beast does not automatically possess trained skills or partnership techniques.
+- **Section 27:** Bonding requires compatibility and mutual acceptance; a commercial transaction cannot create a genuine bond by decree.
+- **Section 31:** Resource and market systems must use transparent appraisal, provenance and environmental standards.
+- **Section 32:** Breeders, handlers, physicians, appraisers and inspectors must act within their professional scope.
+
+The Dark Family's military partnership assessments and ranks remain Dark-specific. This section does not impose them on the other families.
+
+## 33.33 Decisions still required before the beast market and legal system becomes canon
+
+1. What is the formal legal status of beasts in each family and in neutral jurisdictions?
+2. Which rights may be transferred through a sale, and which welfare protections are non-transferable?
+3. Does a bonded beast have a distinct legal status recognised by all seven families?
+4. What is the minimum common cross-border beast transfer certificate?
+5. Which species or lineages require special capture, sale or breeding permits?
+6. What legal limits apply to wild capture and expedition recovery?
+7. Who has authority to confiscate a beast in an emergency, and how is that action reviewed?
+8. What protections apply to a beast when its custodian dies or becomes incapable?
+9. Can a bonded partnership be legally dissolved, and under what circumstances?
+10. How should a disputed bond be assessed without coercing either partner?
+11. Which breeding practices are prohibited across all families?
+12. How are independent breeders protected from family monopolies?
+13. What minimum market inspection and disclosure standards are mandatory?
+14. Should trial introductions be regulated by neutral welfare professionals?
+15. What remedies apply when a seller conceals a serious health condition?
+16. How are live-beast transport and cross-border quarantine standards established?
+17. Which military procurement practices are prohibited?
+18. What legal and welfare status applies to retired working and military beasts?
+19. How are rare or endangered species protected from price-driven overbreeding and capture?
+20. Which institution maintains neutral identity and transfer records?
+21. How should market law treat intelligent or communicative species with complex preferences?
+22. How can the law distinguish legitimate custody from exploitation disguised as ownership?
+
+**Integration principle:** Beast markets may facilitate lawful transfer, breeding, service and care, but they cannot sell consent or guarantee a bond. Custody creates duties; breeding rights require separate safeguards; professional services do not confer ownership; and a bonded partnership cannot be reduced to a purchase contract. The market is a necessary part of the civilisation, but its legitimacy depends on welfare, honest records, lawful authority and respect for the individual beast.
