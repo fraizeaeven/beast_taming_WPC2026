@@ -216,3 +216,8 @@ The detailed working profiles for Dark, Light, Fire, Water, Earth, Wind and Ligh
 These profiles are a working proposal, not approved canon. Their purpose is to prevent elemental abilities from becoming interchangeable visual effects. The document also identifies unresolved boundaries, including elemental creation, Dark–Light interaction, cross-element disruption and possible restorative, material or environmental effects.
 
 Do not use the proposed profiles to silently settle those open questions or to assign an individual beast an ability without supporting species nature, aptitude and development.
+
+
+## 14. Elemental boundaries and cross-element interaction
+
+See [WORLD_ELEMENTAL_BOUNDARIES_AND_CROSS_ELEMENT_INTERACTION_PROPOSAL.md](WORLD_ELEMENTAL_BOUNDARIES_AND_CROSS_ELEMENT_INTERACTION_PROPOSAL.md) for the working proposal addressing Dark–Light relationship, elemental effect versus matter creation, and physical interaction versus direct mana-level disruption. These recommendations remain proposals pending author approval. The Dark Family's ancestral ability to cultivate beasts of all seven elements remains a separate unresolved mechanism; do not assume it is a universal Dark-affinity power.
