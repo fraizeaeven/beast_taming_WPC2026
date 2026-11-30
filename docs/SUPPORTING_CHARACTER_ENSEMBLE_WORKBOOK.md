@@ -1378,3 +1378,21 @@ Before promoting any proposed secret or turning point into canon, test it agains
 
 **Editorial recommendation:** Keep one primary private truth and one consequential decision for each character as the current working direction. Do not add a second secret just to make a character seem mysterious. The strongest next drafting test is to write each decision as a scene in which the character could choose either way, then make the cost of the chosen path visible in the next scene.
 
+
+
+---
+
+## 29. Scene-level character testing — next-stage workbook
+
+The four proposed supporting-character profiles, private truths and consequential decisions have now been translated into separate scene-level pressure tests. These are still editorial exercises, not canon.
+
+See **[Supporting Character Scene Lab](SUPPORTING_CHARACTER_SCENE_LAB.md)** for the complete exercises:
+
+- **Mira:** Give the protagonist complete information even when he may choose a path she fears — tests care without control.
+- **Joren:** Report an inconsistent result before another person relies on it — tests reliability without the appearance of infallibility.
+- **Master Eryn:** Take a bounded action when waiting creates another danger — tests responsible judgement under uncertainty.
+- **Dalen:** Reveal the real capacity and hidden labour before accepting another obligation — tests sustainable responsibility rather than the appearance of success.
+
+The scene lab includes beat-by-beat pressure tests, automatic reactions, thought/emotion/physical response maps, dialogue pressure points, immediate costs, aftermath requirements, a comparative distinctness audit and author-review questions.
+
+**Continuity note:** None of the scene circumstances, decisions or outcomes is approved canon. Do not place these scenes in the manuscript until the relevant opportunity, task, beast, resource, authority, relationships and practical constraints are established. The scenes do not need to occur together or in the order listed.
