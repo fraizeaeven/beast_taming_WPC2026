@@ -15216,3 +15216,685 @@ Until the author resolves the open decisions:
 - Keep unresolved technology levels, travel speeds, communication ranges and institutional charters open for deliberate author decisions.
 
 **Recommended next development:** Section 40 — Beast Taming Trade, Industry, Craftsmanship and the Global Economy. This would connect the world's transport networks and professional institutions to production, employment, finance, inter-family commerce, supply chains and the everyday economics of living alongside beasts.
+
+---
+
+## 40. Beast Taming Trade, Industry, Craftsmanship and the Global Economy
+
+**Development status:** Proposed shared-world economic framework. This section connects the world's families, kingdoms, settlements, beast markets, cultivation institutions and transport networks through production, labour, finance and trade. It establishes economic logic without fixing a universal currency, exact prices, technology level or national tax code. Those decisions remain open.
+
+### 40.1. Purpose and Economic Foundations
+
+The world economy must function for more than elite tamers and powerful families. Food must be grown, buildings maintained, tools manufactured, beasts cared for, goods transported, services paid for and disputes resolved. A rare beast or mana crystal may attract attention, but ordinary economic activity keeps settlements alive.
+
+The economy rests on several interacting foundations:
+
+- **Land and natural resources:** farmland, forests, water, minerals, mana veins and beast habitats.
+- **Labour and skill:** farmers, builders, miners, craftspeople, handlers, physicians, merchants and professionals.
+- **Production:** food, clothing, tools, equipment, medicines, buildings and specialist goods.
+- **Services:** transport, education, care, repair, appraisal, finance and legal work.
+- **Trade:** local exchange, regional markets, long-distance commerce and cross-border supply chains.
+- **Institutions:** guilds, cooperatives, family enterprises, public authorities, banks or lenders, markets and courts.
+- **Cultivation and beasts:** specialised inputs and services that influence productivity without replacing ordinary work.
+
+Cultivation can increase an individual's capabilities, but it does not eliminate scarcity, labour, expertise, coordination, maintenance or economic risk.
+
+### 40.2. Economic Layers: Household to International Trade
+
+Economic activity can be understood through connected layers:
+
+1. **Household economy:** food, clothing, repairs, domestic work, small gardens, household beasts and personal services.
+2. **Village and neighbourhood economy:** local farms, workshops, markets, mills, clinics and community exchanges.
+3. **Town and regional economy:** specialised production, storage, trade fairs, professional services and transport hubs.
+4. **National economy:** taxation, public works, currency, state procurement, customs and strategic reserves.
+5. **Family networks:** breeding, cultivation materials, specialist training, research, contracts and branch-to-branch exchange.
+6. **Transnational economy:** shipping, caravan routes, financial agreements, merchant leagues and cross-border supply chains.
+7. **Frontier and independent economy:** exploration, salvage, mercenary services, wild-beast discovery and high-risk resource ventures.
+
+These layers overlap. A family-owned workshop may employ local residents, sell through an independent merchant league and fulfil contracts for a foreign kingdom.
+
+### 40.3. Production Sectors
+
+The economy may be divided into broad sectors for analysis and worldbuilding:
+
+- **Primary production:** agriculture, livestock, forestry, fishing, mining, quarrying, gathering and managed beast husbandry.
+- **Manufacturing and construction:** tools, clothing, weapons, armour, furniture, machinery, buildings, transport equipment and mana devices.
+- **Trade and logistics:** markets, storage, shipping, caravans, courier services, customs and wholesale distribution.
+- **Professional services:** medicine, education, engineering, appraisal, law, finance, research and beast care.
+- **Public and civic services:** roads, sanitation, water, emergency response, registries, schools and public clinics.
+- **Specialist cultivation economy:** training, approved techniques, cultivation facilities, mana instruments and high-grade materials.
+
+No sector should be treated as automatically more valuable than the others. A city may have powerful cultivators yet depend on farmers, sanitation workers, transport operators and repair crews to remain functional.
+
+### 40.4. Agriculture, Food and Everyday Necessities
+
+Food production is the foundation of settlement stability. Farms, orchards, fisheries, grazing lands, grain stores, mills and food markets supply people and many beast species.
+
+Agricultural systems may include:
+- Grain, vegetables, fruit, legumes and medicinal crops.
+- Livestock and poultry where suitable.
+- Fisheries, shellfish and aquatic cultivation.
+- Managed forests, orchards and edible wild plants.
+- Species-specific feed production.
+- Preserved food, milling, brewing and food processing.
+- Seed storage, irrigation and soil management.
+
+Beasts may help with ploughing, hauling, pest control, guarding, pollination or harvesting when their biology and welfare make the task appropriate. Not every beast is a farm animal, and combat capability does not make a species suitable for food production or heavy labour.
+
+Food security depends on soil, water, weather, storage, transport, disease control and access to markets. Mana-assisted agriculture may improve yields in specific circumstances but should not make harvests limitless or immune to drought, pests and poor management.
+
+### 40.5. Natural Resources and Extraction Industries
+
+Mining, quarrying, forestry, fishing and resource gathering provide materials for construction, tools, industry and cultivation.
+
+Resource industries need:
+- Surveying and verified resource estimates.
+- Legal extraction rights and clear land tenure.
+- Worker safety and fair contracts.
+- Environmental assessment and restoration.
+- Waste handling and pollution control.
+- Transport access and secure storage.
+- Independent inspection and transparent reporting.
+
+Mana veins and crystals are particularly valuable but must remain finite, geographically uneven and technically difficult to extract. Their economic value should reflect grade, stability, accessibility, processing cost, legal status, risk and demand rather than a single universal price.
+
+### 40.6. Craftsmanship, Workshops and Artisan Trades
+
+Craftspeople convert raw materials into useful and valuable goods. Their skill is a major source of quality, innovation and local identity.
+
+Possible trades include:
+- Blacksmiths, armourers and weapon makers.
+- Carpenters, masons, roofers and builders.
+- Weavers, dyers, leatherworkers and tailors.
+- Potters, glassmakers, papermakers and bookbinders.
+- Wheelwrights, shipwrights and instrument makers.
+- Jewelers, engravers and precision craftspeople.
+- Saddlers and species-specific harness makers.
+- Beast habitat builders and enclosure specialists.
+- Mana-device assemblers and repair technicians.
+
+Apprenticeship, supervised practice, guild examinations and independent portfolios may establish competence. A high cultivation realm does not automatically make someone a skilled craftsperson. Quality depends on knowledge, technique, tools, judgement and experience.
+
+### 40.7. Manufacturing, Workshops and Industrial Production
+
+Manufacturing ranges from household workshops to large foundries, mills, textile houses, shipyards and specialised mana-device facilities. Production may be manual, mechanically assisted or mana-assisted depending on the region's technology.
+
+Industrial operations need reliable inputs, trained workers, maintenance, quality control, safety procedures and access to buyers. Large factories can lower costs through scale but may create pollution, dangerous working conditions, labour conflicts and dependence on a narrow supply chain.
+
+A successful industrial region should still need engineers, repairers, material inspectors, logistics workers and waste managers. A powerful Fire cultivator cannot replace an entire foundry workforce.
+
+### 40.8. Beast-Related Industries
+
+Beasts support a wide range of lawful economic activities, provided their welfare and individual needs are respected.
+
+Possible industries include:
+- Ethical breeding and lineage preservation.
+- Species-appropriate feed and habitat supplies.
+- Beast medicine, rehabilitation and sanctuary services.
+- Training, enrichment and behaviour consultation.
+- Transport, rescue, tracking and specialist field services.
+- Equipment, protective gear and adaptive harness production.
+- Legal appraisal, registration and identity verification.
+- Research into species biology and safe cultivation.
+- Non-invasive collection of naturally shed materials where lawful.
+- Professional services provided by willing, appropriately trained beasts.
+
+The existence of a market does not make every activity ethical or lawful. Capture, forced breeding, dangerous extraction, illegal fighting and exploitation of bonded partners may be prohibited or contested under the legal framework in Section 36.
+
+### 40.9. Beast Products, By-products and Material Ethics
+
+Some species may naturally shed scales, feathers, fur, horns, shells, venom, secretions or other materials with commercial value. Their use requires species-specific rules and reliable knowledge.
+
+A responsible system distinguishes:
+- Naturally shed or discarded material.
+- Material collected during necessary medical care.
+- Material obtained from deceased wild specimens under lawful circumstances.
+- Material collected from living beasts through non-harmful methods.
+- Material obtained through harmful extraction, coercion or illegal killing.
+
+Trade records should identify provenance and method of collection. Rare lineage materials should not be assumed to require injury or death to obtain. If a material can only be harvested through harm, the legal and ethical consequences should be explicit.
+
+### 40.10. The Cultivation Goods and Services Market
+
+Cultivation creates demand for specialised goods and professional services, including training equipment, safe practice facilities, mana instruments, scripts, instructional texts, medical monitoring and approved materials.
+
+Markets may include:
+- Beginner cultivation supplies.
+- Advanced training apparatus.
+- Core assessment and monitoring devices.
+- Technique manuals and licensed instruction.
+- Protective equipment for controlled practice.
+- Specialist recovery and rehabilitation services.
+- Mana crystal testing and processing.
+- Beast-specific training and habitat equipment.
+
+A purchased manual does not guarantee comprehension, talent or advancement. Expensive equipment does not substitute for safe training and qualified instruction. Counterfeit scripts, unsafe instruments and fraudulent breakthrough claims are likely sources of exploitation.
+
+### 40.11. Mana Crystals, Mana Materials and Value Chains
+
+Mana crystals move through several economic stages: discovery, survey, extraction, sorting, appraisal, processing, certification, transport, sale, use and disposal or recycling where possible.
+
+Value depends on:
+- Grade, size, stability and purity.
+- Elemental or mixed-mana characteristics.
+- Damage, contamination and structural defects.
+- Rarity and verified provenance.
+- Processing requirements and usable yield.
+- Legal restrictions and transport risk.
+- Current demand and availability of substitutes.
+
+A crystal's market price does not determine its cultivation effect. Direct absorption by human cultivators remains unresolved and must not be assumed safe or universally effective. Crystals may power devices or specialised facilities where the relevant technical rules permit.
+
+### 40.12. Research, Innovation and Intellectual Property
+
+Research creates new materials, processes, instruments, breeding knowledge, cultivation methods and industrial designs. Its benefits may spread through publication, licensing, apprenticeship, public institutions or commercial partnerships.
+
+Economic rights over discoveries should be distinguished:
+- Individual authorship or inventorship.
+- Institutional funding and ownership agreements.
+- Family-held traditional knowledge.
+- Publicly funded research.
+- Shared discoveries from joint projects.
+- Species and habitat information requiring protective restrictions.
+
+No institution should automatically own a beast's identity, body or natural abilities because it funded research. Research involving living beasts requires welfare safeguards and appropriate consent or guardianship procedures. Dangerous findings may need controlled disclosure, but secrecy should not be used to hide fraud or prevent safety oversight.
+
+### 40.13. Labour, Employment and Occupational Structure
+
+Most residents earn livelihoods through work that does not require high cultivation. Employment may be permanent, seasonal, contractual, cooperative, household-based, guild-based or independent.
+
+Occupations include farmers, miners, builders, porters, drivers, sailors, couriers, shopkeepers, teachers, physicians, handlers, appraisers, clerks, guards, engineers, artisans, researchers and public servants.
+
+A realistic labour system should account for:
+- Training and apprenticeship.
+- Wages, payment schedules and benefits.
+- Working hours, rest and seasonal demands.
+- Occupational hazards and protective equipment.
+- Injury compensation and medical access.
+- Child labour restrictions and education.
+- Discrimination and unequal bargaining power.
+- Unemployment, migration and changing demand.
+- Worker organisation and dispute resolution.
+
+Cultivation strength may influence some jobs but should not become a universal qualification for employment or social respect.
+
+### 40.14. Guilds, Cooperatives and Professional Associations
+
+Guilds and cooperatives organise skills, standards, mutual aid and commercial interests. They may certify practitioners, negotiate contracts, maintain training programmes, operate shared facilities and represent members in disputes.
+
+Examples include:
+- Builders' and masons' guilds.
+- Smiths' and machinists' associations.
+- Farmers' cooperatives.
+- Merchant and shipping leagues.
+- Beast handlers' and breeders' associations.
+- Physicians' and rehabilitation fellowships.
+- Appraisers' and surveyors' registries.
+- Couriers' and transport operators' leagues.
+- Independent researchers' societies.
+
+Guild membership should not automatically grant immunity from law or a monopoly over every occupation. Their power can protect quality and workers, but may also create exclusion, price fixing, corruption or barriers to new entrants.
+
+### 40.15. Merchants, Traders and Commercial Networks
+
+Merchants connect producers with buyers across local and international markets. They may specialise in food, textiles, metals, medicines, beasts, equipment, books, transport, finance or luxury goods.
+
+Commercial networks may include:
+- Village traders and travelling peddlers.
+- Market stallholders and shopkeepers.
+- Regional wholesalers.
+- Caravan and shipping merchants.
+- Commission agents and brokers.
+- Importers and exporters.
+- Auction houses and specialist dealers.
+- Merchant leagues and family-affiliated trading companies.
+
+Merchants manage price risk, storage, credit, contracts, customs, security and delivery. Their influence can rival that of local officials when a settlement depends on a small number of suppliers.
+
+### 40.16. Markets, Fairs, Auctions and Commercial Districts
+
+Markets are social and economic institutions. They bring together food, tools, clothing, livestock, beast services, craft goods, medicines and information.
+
+Market types may include:
+- Daily local markets.
+- Weekly regional markets.
+- Seasonal agricultural fairs.
+- Craft and industrial exhibitions.
+- Specialist mana-material exchanges.
+- Licensed beast markets.
+- Auction houses for rare goods.
+- Neutral cross-border trade fairs.
+
+Market rules should cover stall licensing, weights and measures, quality claims, sanitation, fraud, animal welfare, public safety and dispute handling. A rare beast auction must follow the protections in Sections 33 and 36; a high bid cannot erase the beast's legal status or guarantee a bond.
+
+### 40.17. Money, Currency and Exchange
+
+The world may contain multiple currencies issued by kingdoms, empires, city authorities or recognised institutions. A common regional trade unit may exist in some commercial networks, but a single universal currency is not assumed.
+
+Currency systems may include:
+- Copper, silver and gold coinage.
+- Regional or national minted coins.
+- Paper notes or certified payment instruments if the technology supports them.
+- Merchant bills and written payment orders.
+- Bank or guild deposits.
+- Barter and commodity exchange in limited local contexts.
+- Official weights of precious metals or standardised trade goods.
+
+Currency value depends on issuer credibility, metal content or backing, convertibility, political stability and market confidence. Mana crystals should not automatically function as everyday money; their specialised use, valuation uncertainty and security risks make them more suitable for particular high-value transactions unless the author decides otherwise.
+
+### 40.18. Banking, Credit, Lending and Investment
+
+Financial institutions may include money changers, deposit houses, merchant banks, family treasuries, cooperative funds, lenders and public development offices.
+
+Services may cover:
+- Deposits and secure storage.
+- Currency exchange.
+- Commercial loans.
+- Trade finance and letters of credit.
+- Investment in workshops, ships, mines and roads.
+- Insurance and risk pooling.
+- Remittances to distant branches.
+- Debt restructuring and insolvency procedures.
+
+Credit enables growth but creates obligations and risk. Lending practices should disclose interest, fees, collateral, repayment terms and default consequences. Predatory lending, forged guarantees, political debt forgiveness and family pressure can become major sources of conflict.
+
+### 40.19. Prices, Supply, Demand and Scarcity
+
+Prices respond to availability, quality, production cost, transport, risk, season, taxes, market power and demand. A shortage may affect one region while another has a surplus because roads, borders or political restrictions prevent efficient exchange.
+
+Scarcity may arise from:
+- Crop failure or disease.
+- Mine depletion or unsafe extraction.
+- Rare beast populations and breeding limits.
+- War, sanctions or route closures.
+- Skilled labour shortages.
+- Broken infrastructure.
+- Hoarding, speculation or monopoly.
+- Environmental restrictions.
+- Sudden demand from cultivation, military or industrial projects.
+
+A rare item should not have a fixed price across all markets and periods. Provenance, authenticity, condition and legal restrictions can matter as much as rarity.
+
+### 40.20. Taxes, Duties and Public Revenue
+
+Governments and recognised authorities require revenue to maintain roads, courts, schools, clinics, ports, public safety, sanitation and defence.
+
+Possible revenue sources include:
+- Land and property taxes.
+- Market and business licences.
+- Customs duties and import taxes.
+- Port, bridge and road tolls.
+- Mining and extraction royalties.
+- Income or trade levies where administrative capacity permits.
+- Public service fees.
+- Fines imposed through lawful procedures.
+
+Tax systems should define who collects revenue, what jurisdiction applies, how rates are published, which exemptions exist and how disputes are appealed. A family's commercial branch operating in a kingdom does not automatically escape that kingdom's lawful taxes.
+
+### 40.21. Contracts, Commercial Law and Dispute Resolution
+
+Commerce depends on enforceable agreements. Contracts may cover sale, supply, transport, employment, construction, lending, partnership, insurance, licensing, storage and professional services.
+
+A reliable contract system should identify:
+- Parties and legal capacity.
+- Goods or services and quality standards.
+- Price, payment and delivery.
+- Deadlines and inspection rights.
+- Risk of loss and insurance.
+- Warranties and disclosed defects.
+- Breach, remedy and termination.
+- Dispute forum and applicable law.
+
+Beast-related contracts must also respect living-beast protections, custody rules, welfare duties and bond status. A commercial agreement cannot make a bonded partner an ordinary transferable commodity.
+
+### 40.22. Insurance, Risk and Commercial Failure
+
+Insurance and mutual-aid funds help spread losses from fire, flood, storms, theft, accidents, cargo damage, illness, crop failure and transport disruption.
+
+Policies may cover property, cargo, ships, workshops, livestock, beast transport, professional liability, medical costs and business interruption. Coverage should state exclusions, deductibles, evidence requirements and claims procedures.
+
+Not every risk is insurable. Rare beasts, unstable mana sites, war zones and experimental equipment may carry high premiums or be excluded. Fraudulent claims and insurer insolvency can undermine trust. Small cooperatives may provide mutual support where commercial insurance is unavailable.
+
+### 40.23. Family Economic Identities and Specialisations
+
+The seven families have distinctive economic strengths, but none should be a total economic monopoly.
+
+| Family | Proposed economic specialisation | Main vulnerability or tension |
+|---|---|---|
+| Eternal Abyss / Dark | Complex mana assessment, defensive engineering, specialised countermeasure equipment, unusual compatibility research and controlled multi-element services | Restricted knowledge, limited market access, political distrust and dependence on external supplies |
+| Mountain Throne / Earth | Mining, stonework, metallurgy inputs, construction, tunnels, bridges, fortifications and heavy infrastructure | Resource depletion, labour safety, environmental damage and conservative control of strategic assets |
+| Heavenly Sky / Wind | Courier services, aerial transport, mapping, surveying, navigation, weather information and route brokerage | Weather dependence, information monopolies and disputes over route access |
+| Thunder Sovereign / Lightning | Precision instruments, mana devices, communication systems, measurement equipment and advanced technical services | High development costs, specialist scarcity, equipment dependence and commercial secrecy |
+| Sacred Dawn / Light | Medical institutions, education, publishing, public relief, medicinal cultivation and certification services | Unequal access, institutional influence and conflict between public duty and political authority |
+| Crimson Flame / Fire | Foundries, metalworking, heat systems, machinery, industrial equipment, weapons, armour and reconstruction | Pollution, industrial accidents, resource demand and labour exploitation |
+| Azure Tide / Water | Shipping, fisheries, water management, aquatic products, medicine, ports, preservation and trade finance | Water-right disputes, ecological pressure, storms and dependence on navigable routes |
+
+These are tendencies developed by institutions and accumulated expertise. Individual branches may specialise differently, and other families or independent businesses can compete in every sector.
+
+### 40.24. Inter-Family Trade and Economic Interdependence
+
+The families trade because no territory possesses every resource, skill, market and technology it needs. Economic interdependence can continue even when political relations are hostile.
+
+Possible exchanges include:
+- Earth stone, ore and construction services for Fire machinery and forged equipment.
+- Water shipping and preservation services for Wind mapping and courier networks.
+- Lightning instruments for Earth infrastructure and Water navigation systems.
+- Light medical supplies and education services for goods produced by other families.
+- Fire industrial tools for agricultural, transport and building networks.
+- Wind route information and aerial services for distant merchants and research institutions.
+- Dark specialist mana analysis or defensive equipment through carefully negotiated contracts.
+
+Trade does not imply trust, reconciliation or political submission. Contracts may be limited, intermediated, heavily inspected or deliberately diversified to prevent dependence.
+
+### 40.25. Kingdoms, Empires and Family Commercial Influence
+
+Kingdoms and empires regulate territory, taxation, customs, public law and strategic resources. Elemental families operate through branches, businesses, charters, academies and long-term commercial relationships.
+
+A family may be economically influential in a kingdom without governing it. A royal government may grant a mining concession or hospital charter while retaining legal authority over the land and population.
+
+Potential tensions include:
+- A kingdom seeking to nationalise a strategic industry.
+- A family demanding protection for its commercial branch.
+- A royal court favouring local merchants over foreign family firms.
+- A family financing public works in exchange for a long concession.
+- A branch refusing orders from its ancestral leadership.
+- A government restricting exports during a crisis.
+- Competing legal claims over a mine, port or beast-breeding estate.
+
+Economic leverage should not be confused with automatic political sovereignty.
+
+### 40.26. Trade Routes, Supply Chains and Logistics
+
+Trade requires reliable movement from producer to buyer. The transport systems in Section 39 support supply chains for food, raw materials, manufactured goods, medicines, beasts and mana resources.
+
+A supply chain may include:
+1. Resource discovery or agricultural production.
+2. Extraction, harvest or manufacture.
+3. Inspection and quality certification.
+4. Storage and packaging.
+5. Wholesale purchase or contract allocation.
+6. Transport by road, river, sea or air.
+7. Customs and border inspection.
+8. Regional distribution and retail.
+9. Repair, return, recycling or disposal.
+
+A disruption at any stage can affect prices and availability far from its origin. Producers should not be assumed to have direct access to distant buyers; intermediaries and transport costs shape the final price.
+
+### 40.27. Trade Standards, Weights, Measures and Product Quality
+
+Commerce needs consistent ways to describe quantity and quality. States, guilds and trade leagues may recognise standard weights, measures, grades, product labels and inspection procedures.
+
+Standards may cover:
+- Metal purity and material composition.
+- Grain weights and food quality.
+- Timber dimensions and construction tolerances.
+- Medicine identity, dosage and storage.
+- Mana crystal grade and stability.
+- Beast identity, lineage and health disclosures.
+- Equipment load limits and safety ratings.
+- Craft quality and repair guarantees.
+
+Different territories may retain local measures, but cross-border trade requires conversion tables or recognised inspectors. Fraudulent labels and false certification can damage entire markets.
+
+### 40.28. Counterfeiting, Fraud, Black Markets and Economic Crime
+
+High-value goods attract fraud. Common schemes may include counterfeit mana crystals, forged lineage records, diluted medicines, false appraisals, stolen cargo, fake licences, rigged auctions, fraudulent investment, tax evasion and non-delivery scams.
+
+Illegal markets may trade restricted beasts, stolen eggs, forged breeding documents, dangerous techniques, prohibited materials or unlawfully obtained research.
+
+Enforcement should distinguish ordinary regulatory breaches from serious exploitation and organised crime. Investigations need evidence, due process and independent review. A beast rescued from illegal trade should not automatically become property of the authority that seized it.
+
+### 40.29. Economic Inequality, Wealth and Social Mobility
+
+Wealth may come from land, trade, family inheritance, professional skill, industry, cultivation services, investment or access to rare resources. Inequality can be reinforced by education costs, family status, capital, location, political influence and control of supply chains.
+
+Possible social patterns include:
+- Rural producers receiving low prices from distant wholesalers.
+- Skilled artisans earning more than poorly trained cultivators.
+- Wealthy families purchasing rare training and medical services.
+- Frontier settlements paying high prices because of transport risk.
+- Merchant houses financing public works and gaining political influence.
+- Independent professionals rising through reputation and skill.
+- Workers organising against unsafe or exploitative employers.
+
+Cultivation talent may create opportunities, but should not be the only route to prosperity, respect or influence. Non-tamers can own businesses, lead guilds, become engineers, physicians, judges, scholars and public officials.
+
+### 40.30. Poverty, Debt, Unemployment and Economic Shocks
+
+Economic hardship may arise from crop loss, injury, illness, debt, war, displacement, market collapse, failed businesses or loss of access to land and transport.
+
+Communities may respond through:
+- Mutual-aid societies.
+- Public granaries and emergency food distribution.
+- Cooperative credit and debt mediation.
+- Apprenticeship and retraining.
+- Public works employment.
+- Medical and disability support.
+- Temporary tax relief.
+- Reconstruction funds.
+- Fair insolvency and bankruptcy procedures.
+
+Relief should not automatically create permanent political dependency. Predatory lenders, debt bondage, forced labour and confiscation of bonded beasts should be treated as serious abuses subject to legal challenge.
+
+### 40.31. Strategic Industries and Economic Security
+
+Certain industries may be strategically important: food, water, medicine, transport, communications, energy, construction materials, mana instruments, beast health services and defensive equipment.
+
+Governments may maintain reserves, regulate exports, diversify suppliers or support domestic production. Such measures can protect the public but may also be abused to favour allies, punish rivals or entrench monopolies.
+
+Economic security should prioritise resilience rather than complete self-sufficiency. No family can realistically produce every necessary good at the best quality and lowest cost. Diversified suppliers, reserve capacity, transparent contracts and alternative routes reduce vulnerability.
+
+### 40.32. Labour Rights, Workplace Safety and Industrial Responsibility
+
+Economic growth should not erase worker and beast welfare. Mines, foundries, workshops, ports, farms and transport depots carry different hazards.
+
+Baseline protections may include:
+- Safe equipment and training.
+- Reasonable working hours and rest.
+- Protective clothing and ventilation.
+- Clean water and sanitation.
+- Reporting and investigation of accidents.
+- Medical care and compensation.
+- Freedom from forced labour and coercive debt.
+- Fair contracts and timely wages.
+- Protection against retaliation for safety complaints.
+- Humane treatment of working beasts and suitable retirement arrangements.
+
+A profitable industry may still be socially harmful if it externalises injury, pollution or long-term care costs onto workers and communities.
+
+### 40.33. Environmental Economics and Resource Stewardship
+
+Production can degrade soil, forests, waterways, habitats and mana veins. The economic value of an extracted resource should be weighed against restoration costs, public health effects and future availability.
+
+Possible safeguards include:
+- Extraction quotas based on evidence.
+- Protected habitats and migration corridors.
+- Water and air quality monitoring.
+- Mine closure and restoration bonds.
+- Sustainable forestry and fisheries.
+- Waste treatment and recycling.
+- Public disclosure of major environmental risks.
+- Independent inspection and community consultation.
+
+Environmental protection is not simply a cost imposed on industry. It preserves the resource base on which agriculture, settlement, beast populations and future trade depend.
+
+### 40.34. Public Procurement and State-Family Contracts
+
+Governments and family institutions purchase goods and services for roads, hospitals, schools, military forces, public transport and emergency reserves. Procurement can create stable markets but also opportunities for corruption and political favouritism.
+
+Fair procurement may require:
+- Public tender rules where appropriate.
+- Clear technical specifications.
+- Disclosure of conflicts of interest.
+- Independent quality inspection.
+- Transparent payment schedules.
+- Contract performance records.
+- Audit and appeal procedures.
+- Emergency exceptions with later review.
+
+Military contracts should not automatically override civilian needs or beast welfare. A family supplying a public hospital or bridge does not thereby gain permanent control of that institution.
+
+### 40.35. Economic Sanctions, Embargoes and Trade Disputes
+
+States and families may restrict trade to pressure rivals, enforce legal decisions or protect strategic resources. Measures can include tariffs, licensing restrictions, export controls, asset freezes, shipping inspections and formal embargoes.
+
+Sanctions have consequences beyond their intended target. They may restrict medicine, food, spare parts, beast feed and civilian employment. Their legitimacy and proportionality should be contested through law and diplomacy.
+
+The historical Sixfold opposition to Dark may have involved economic isolation as well as military action. Present-day trade with Dark may therefore carry reputational, legal or political risks, even where individual merchants and branches prefer pragmatic exchange.
+
+### 40.36. Neutral Markets and Independent Commercial Institutions
+
+Neutral markets can connect parties who do not trust one another politically. Their credibility depends on transparent rules, reliable inspection, secure settlement, dispute resolution and protection from coercion.
+
+Possible institutions include:
+- Independent Beast Markets.
+- Beast Appraisers' Registry.
+- Merchant Leagues and Trade Arbitration Houses.
+- Neutral warehouses and bonded depots.
+- Currency exchange and settlement houses.
+- Independent insurers and cargo surveyors.
+- Professional guilds and standards associations.
+- Cartographers and commercial information services.
+
+Neutrality is not guaranteed by a name. Institutions can be captured by wealthy patrons, bribed inspectors, political pressure or monopolistic merchants. Their governance and funding should be visible enough to permit scrutiny.
+
+### 40.37. The Frontier Economy: Exploration, Mercenaries and Wild Beasts
+
+Frontier regions create economic opportunities through exploration, mapping, resource discovery, salvage, escort work, monster or dangerous-beast response, ecological research and recovery of lost sites.
+
+Expeditions carry costs:
+- Equipment, food, medicine and transport.
+- Permits, guides and local agreements.
+- Beast care and suitable handlers.
+- Insurance, hazard pay and recovery provisions.
+- Appraisal, storage and legal documentation.
+- Risk of injury, death, loss or failed discovery.
+
+Wild beasts are not simply loot. Capture and trade must follow species protections, legal rules, ecological limits and individual welfare. An expedition may be required to report a breeding site or leave a rare population undisturbed.
+
+Mercenary companies and independent tamers may provide security, but contracts need clear limits, accountability and rules against unlawful capture or exploitation.
+
+### 40.38. Economic Roles of Beasts Without Making Every Beast a Commodity
+
+Beasts may participate in the economy as bonded partners, working companions, service providers, protected wildlife, breeding individuals, research subjects under safeguards or independent inhabitants of habitats.
+
+Their role must be distinguished carefully:
+- A bonded partner is not a saleable asset.
+- A working beast requires suitable conditions, rest and care.
+- A wild beast is not automatically available for capture.
+- A breeding individual has welfare and lineage considerations.
+- A retired beast may need ongoing support.
+- A service beast should be assessed for suitability and willingness.
+- A beast's market valuation does not determine its legal or moral worth.
+
+The economy should include sanctuaries, medical care, habitat protection and retirement arrangements as genuine costs, not optional acts of charity.
+
+### 40.39. Economic Intelligence, Market Information and Reputation
+
+Information affects commercial decisions. Traders monitor harvests, shipping conditions, prices, currency stability, political disputes, mine output, disease outbreaks, beast population health and transport reliability.
+
+Sources may include merchant reports, guild records, public notices, independent surveyors, courier networks, market observers and family intelligence offices.
+
+Information can be manipulated through rumours, false scarcity reports, forged contracts, insider trading, selective disclosure and deliberate misinformation. Independent verification and reputation systems help reduce risk but cannot eliminate uncertainty.
+
+A merchant's reputation may be built through consistent delivery, honest grading, fair treatment of workers and reliable dispute resolution. Reputation should be earned rather than inherited automatically from a powerful family name.
+
+### 40.40. Economic Crises and Systemic Failure
+
+A regional crisis may spread through connected markets. Examples include:
+- A major bridge collapse that interrupts grain and medicine supply.
+- A mana-vein accident that closes several specialist industries.
+- A disease outbreak that disrupts beast breeding and transport.
+- A shipping blockade that causes fuel and food shortages.
+- A bank failure that freezes merchant payments.
+- A crop failure that raises feed prices for working beasts.
+- A counterfeit crystal scandal that undermines confidence in appraisers.
+- A war that diverts skilled labour and public funds.
+- A sudden export ban that leaves dependent workshops without inputs.
+
+Crisis response should include transparent information, targeted relief, alternative routes, temporary reserves, lawful emergency powers and independent review. No single powerful tamer should be able to solve a complex economic collapse through combat strength.
+
+### 40.41. Integration with Existing World Systems
+
+This section must remain consistent with:
+- **Section 21:** Seven-family integration, transnational branches and cross-family institutions.
+- **Section 22:** Cultivation realms measure core development, not wealth, professional competence or economic status.
+- **Section 23:** Beast biology and development inform breeding, husbandry and species-specific industries.
+- **Section 24:** Beast Rank is not a market price, legal status or automatic ownership category.
+- **Section 25:** Species, lineage, subspecies and individual identity must be accurately distinguished in trade records.
+- **Section 26:** Techniques and abilities have costs and limits; commercial claims must not promise impossible results.
+- **Section 27:** Bonded partners retain agency; a bond is not a transferable commercial asset.
+- **Section 28:** Human aptitude is multidimensional and does not determine a person's economic worth.
+- **Section 29:** Cultivation training requires time, safe facilities, qualified instruction and recovery.
+- **Section 30:** Core damage and breakthrough failure have medical and economic consequences but do not define a person's entire livelihood.
+- **Section 31:** Mana crystals and veins are valuable, finite resources requiring careful extraction and valuation.
+- **Section 32:** Professional qualifications, labour standards and scope of practice apply to economic services.
+- **Section 33:** Beast sales, custody, contracts and ownership restrictions remain in force.
+- **Section 34:** Academies and certification institutions participate in the labour and professional economy.
+- **Section 35:** Daily life, careers, social status and non-tamer livelihoods remain economically meaningful.
+- **Section 36:** Commercial contracts remain subject to rights, jurisdiction, liability and cross-border law.
+- **Section 37:** War disrupts supply chains and cannot eliminate logistics, costs or civilian economic consequences.
+- **Section 38:** Medical access, rehabilitation and long-term care remain essential economic services.
+- **Section 39:** Transport, communication and public infrastructure shape prices, access and supply reliability.
+
+### 40.42. Story and Character Applications
+
+Economic systems create conflicts that can shape character choices and plot:
+- A small workshop invents a safer beast harness, but a major guild attempts to suppress the design.
+- A merchant discovers that a supposedly rare lineage is being misidentified to inflate prices.
+- A family branch refuses to honour an ancestral trade restriction because local workers depend on the contract.
+- A village's harvest is strong, yet a damaged bridge prevents it reaching the regional market.
+- A healer treats patients who cannot pay, while the clinic faces a shortage of medicine.
+- A mine's profits rise while its workers and nearby beasts suffer from contaminated water.
+- A neutral auction house must decide whether to reject a valuable but illegally captured beast.
+- A debt contract threatens to seize a family's workshop after a failed expedition.
+- A Light charity provides relief in a region where its political history is disputed.
+- A Dark artisan sells specialised equipment through intermediaries because direct trade is restricted.
+- A shipping company and an aerial courier league compete over a new route.
+- A counterfeit mana crystal scandal damages trust in an entire regional market.
+- A kingdom imposes export controls, creating shortages among allied family branches.
+- A retired service beast becomes the centre of a dispute over who must pay for its lifelong care.
+- An independent engineer exposes corruption in a public infrastructure contract.
+
+Economic storytelling should reveal who performs the work, who owns the assets, who bears the risk, who receives the profit and who has the power to change the rules.
+
+### 40.43. Open Decisions for Future Development
+
+1. What currency or currencies are used by the major kingdoms and trade regions?
+2. Is there a widely accepted trade unit, precious-metal standard or merchant settlement network?
+3. What is the world's general technology and industrial development level?
+4. How common are banks, credit institutions, insurance and written commercial contracts?
+5. Which guilds and merchant leagues operate across borders?
+6. What are the main agricultural exports and staple foods of each family territory?
+7. Which raw materials and manufactured goods are strategic or scarce?
+8. How are mana crystals graded, certified and priced in different markets?
+9. What are the recognised legal and ethical rules for beast-derived materials?
+10. Which industries rely on family expertise, and which are fully competitive across the world?
+11. How are ordinary workers paid, protected and represented?
+12. Which taxes and customs duties are common across kingdoms?
+13. What trade restrictions apply to dangerous beasts, techniques, medicines and mana materials?
+14. Which neutral institutions resolve commercial and cross-border disputes?
+15. How are debt, insolvency and business failure handled?
+16. What public support exists for poor households, injured workers and remote settlements?
+17. How do family branches finance themselves and relate financially to their ancestral leadership?
+18. What are the most important trade routes and economic hubs in the protagonist's region?
+19. How large is the informal and black-market economy?
+20. Which industries were damaged or reshaped by the historical betrayal and subsequent isolation of Dark?
+
+### 40.44. Canon Protection and Development Rules
+
+Until the author resolves the open decisions:
+- Treat this section as a proposed economic framework, not a final monetary or tax system.
+- Do not assume one universal currency, price list, bank or trade authority.
+- Do not make cultivation strength a substitute for farming, craft, engineering, management or professional skill.
+- Do not let rare beasts, mana crystals or family monopolies remove scarcity and economic risk.
+- Do not treat bonded beasts, wild populations or living individuals as ordinary commodities.
+- Preserve legal protections, consent, provenance, welfare and ecological limits in beast-related commerce.
+- Preserve labour, maintenance, transport, finance, storage and insurance costs.
+- Do not make family economic specialisation an exclusive monopoly.
+- Do not confuse commercial influence with territorial sovereignty.
+- Do not assume trade means political reconciliation or moral approval.
+- Keep exact prices, wages, currencies, taxes, technology and institutional powers unresolved until deliberately established.
+- Preserve the economic importance and dignity of non-tamers, ordinary workers and independent professionals.
+
+**Recommended next development:** Section 41 — Beast Taming Culture, Religion, Philosophy, Festivals and Everyday Customs. This would explore how different peoples understand beasts, mana, cultivation, family identity, life milestones, grief, celebration and the moral legacy of the Seven Families.
