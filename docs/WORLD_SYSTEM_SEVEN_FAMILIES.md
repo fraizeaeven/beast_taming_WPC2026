@@ -17805,4 +17805,507 @@ Until the author resolves the open decisions:
 - Allow heroic stories to inspire children while showing the real work, education, care and responsibility behind the profession.
 - Keep historical mysteries available for future narrative revelation.
 
-**Recommended next development:** Section 44 — The Protagonist's Home Region, Family Estate, Local Society and First-Arc Geography. With the global history and political map now structured, the next practical step is to design the exact local environment where the protagonist grows up: nearby settlements, family lands, academy access, markets, beast habitats, local authorities, rival households and the first conflicts that can launch the novel. This should preserve the protagonist's established age, family position, mother, father and siblings.
+# Section 44 — The Protagonist's Home Region, Family Estate, Local Society and First-Arc Geography
+
+**Status:** Proposed local-world framework. It translates established protagonist and Dark Family facts into a usable first-arc setting. Place names, distances, estate layout, local offices, rival households and specific incidents remain proposals until the author confirms them.
+
+**Purpose:** The global world is now broad enough to support the story. This section narrows the lens to the places the protagonist can actually see, visit, fear, depend on and change. The first arc should feel like a lived-in community rather than a sequence of rooms inside a powerful family's mansion.
+
+## 44.1. Protected protagonist facts
+
+The following details are established in the current project context and must not be overwritten by local-setting proposals:
+
+- The protagonist is **16 years old** at the beginning of the story.
+- He is the **third son of a concubine** and the **eleventh child of the family head**.
+- His mother had once been a talented beast tamer, but her cultivation was crippled.
+- His father is a cold, ambitious patriarch who values strength over family in public conduct, yet is secretly overprotective of each of his children.
+- The protagonist has siblings from his mother's household; two other siblings have been mentioned, but their names, ages, genders and exact birth order must remain open unless separately confirmed.
+- One sibling secretly resents the protagonist.
+- His concubine-born status contributes to bullying, social exclusion and assumptions about his legitimacy or prospects.
+- The protagonist belongs to the Dark Family's story. His local environment must not accidentally turn him into an ordinary heir with uncontested privilege.
+
+These facts are the foundation. The local map should create situations in which they matter naturally.
+
+## 44.2. Recommended starting-region concept
+
+**Proposal:** Place the protagonist's home in a settled inner district of the Dark Family's ancestral territory, within reach of the main family seat but not at its political centre.
+
+This gives the story three useful layers:
+1. **Close enough to power:** the patriarch's decisions, family ceremonies, academy standards and household rivalries affect daily life.
+2. **Far enough from power:** the protagonist can encounter ordinary residents, traders, beast handlers, teachers and local problems without every scene being controlled by senior family leaders.
+3. **Connected to the wider territory:** roads, farms, workshops, a market and nearby beast habitats create believable movement and recurring locations.
+
+The estate should not be an isolated palace. It should sit within a network of roads and settlements that supply it, work for it, trade with it and sometimes resent it.
+
+**Provisional regional name:** Blackstone Vale. This is a working label only; it can be renamed to match the final Dark territory map.
+
+## 44.3. Local geography and spatial logic
+
+**Proposal:** Blackstone Vale occupies a sheltered valley on the inhabited side of the Dark heartland. A low ridge separates it from a more restricted upland zone. A river or managed stream provides water, while older mana channels and uneven terrain make some surrounding ground unsuitable for ordinary construction.
+
+The region should have recognisable spatial relationships rather than arbitrary scenery:
+
+| Place | Relative position | Narrative function |
+|---|---|---|
+| Family estate | On elevated ground overlooking the settled valley | Household hierarchy, family authority and private conflict |
+| Market village | Downhill along the main road | Ordinary commerce, rumours, public reputation and supplies |
+| Outer farms | Along the watercourse and gentler slopes | Food production, labour, seasonal pressures and local residents |
+| Beastwood | Beyond the cultivated boundary | Habitat, supervised field lessons, danger and discovery |
+| Old watch ridge | Above the road and valley approach | Territorial defence, patrols and historical traces |
+| Training ground | Between estate and settlement, with controlled access | Family instruction, public demonstrations and status competition |
+| Local mana-work site | Away from homes and water intake | Resource labour, safety rules and disputes over access |
+| Road junction | Where the estate road meets a regional route | Travellers, merchants, messengers and outside influence |
+
+The final map should define travel by practical units—walking time, beast-assisted travel time, road condition and seasonal access—rather than unsupported exact kilometres.
+
+## 44.4. The family estate: purpose and identity
+
+**Proposal:** The protagonist's household occupies a recognised estate within the wider Dark Family domain. It is substantial enough to reflect the family head's standing but is not necessarily the main ancestral seat.
+
+The estate is simultaneously:
+- A home for the patriarch's household and dependants.
+- An administrative property with staff, stores and records.
+- A place where children receive tutors and cultivation supervision.
+- A social stage where rank, legitimacy and favour are constantly observed.
+- A working operation that consumes food, medicine, equipment, beast-care resources and labour.
+
+Its wealth should not make every problem disappear. Access to good resources may depend on household allocation, political favour, age, performance and the mother's standing.
+
+## 44.5. Estate layout and scene geography
+
+**Proposal:** Use a layered layout that allows characters to move between public, household and restricted spaces.
+
+| Estate zone | Who normally uses it | Story opportunities |
+|---|---|---|
+| Outer gate and receiving court | Visitors, guards, messengers, suppliers | Public humiliation, formal visits, unexpected arrivals |
+| Main residence | Patriarch's recognised household and senior staff | Authority, family meetings and guarded conversations |
+| Separate household quarters | Individual maternal households and their attendants | Rivalry, privacy, alliances and domestic routines |
+| Shared dining hall | Eligible household members and invited guests | Seating hierarchy, insults, favour and family rituals |
+| Study and record rooms | Tutors, stewards and authorised family members | Education, inheritance records and concealed information |
+| Cultivation court | Students, instructors and approved practitioners | Assessment, comparison, failure and training |
+| Beast-care yard | Handlers, healers and supervised family members | Partnership ethics, injuries and practical learning |
+| Stores and workshops | Stewards, craftsmen and labourers | Resource allocation, repair work and class relations |
+| Garden, water court or quiet pavilion | Residents with access | Private conversations, reflection and mother–son scenes |
+| Restricted archive or sealed structure | Authorised personnel only | Long-term mystery; do not expose the central secret too early |
+
+Avoid placing every important conversation in the patriarch's hall. Different spaces should carry different degrees of privacy, risk and social visibility.
+
+## 44.6. The mother's household
+
+**Established fact:** The protagonist's mother was once a talented beast tamer, but her cultivation was crippled.
+
+**Proposal:** Her household should retain traces of her former standing. She may have old training tools, carefully maintained notes, a few trusted former associates, or a reputation among older staff. These traces should be practical and personal rather than a convenient collection of powerful secrets.
+
+Her reduced cultivation can affect:
+- Her formal influence in household decisions.
+- The resources allocated to her children.
+- Whether other household members treat her with pity, suspicion or contempt.
+- Her ability to supervise physical cultivation directly.
+- Her access to beast-care and medical support.
+- The way her children are judged before they have demonstrated their own abilities.
+
+Her past talent should remain visible through judgement, knowledge, observation and emotional understanding. A crippled cultivation core does not mean she has forgotten everything she learned.
+
+**Guardrail:** Do not decide yet whether her cultivation can be repaired, whether the damage was deliberate, or whether it connects to the ancient betrayal. These are major plot decisions, not details to settle casually in a geography section.
+
+## 44.7. The patriarch's presence and absence
+
+**Established fact:** The father is publicly cold and ambitious, values strength over family, and is privately overprotective of each child.
+
+**Proposal:** His authority should be felt even when he is not physically present. Household staff anticipate his standards; tutors report results; children compare their treatment; stewards know which decisions require his approval.
+
+His secret protectiveness should appear through restrained actions rather than sudden sentimental speeches. Possible signals include:
+- Quietly ensuring that a child receives medical attention after a dangerous incident.
+- Reassigning a threatening instructor without explaining why.
+- Reviewing security reports concerning each child.
+- Preventing an outside faction from exploiting a household dispute.
+- Refusing to publicly favour one child because he believes visible favour creates political danger.
+
+These are optional behavioural patterns, not fixed events. His coldness must still have consequences. Protection does not erase neglect, pressure or emotional harm.
+
+## 44.8. The protagonist's daily route
+
+**Proposal:** Establish a repeatable daily route so readers learn the setting through action:
+
+1. Household quarters.
+2. Shared meal or household notice area.
+3. Study room or local tutor.
+4. Cultivation court or supervised practical lesson.
+5. Beast-care yard or market-facing errand.
+6. Market village, training field or another permitted destination.
+7. Return through a gate where guards and staff observe who comes and goes.
+
+The protagonist's access may differ from that of a favoured legitimate heir. Restrictions should be specific—permission, escort, schedule, resource allocation or social exclusion—not vague statements that he is simply treated badly.
+
+A consistent route also makes it possible to show change: a gate that once excluded him may later open; a market vendor who ignored him may become an ally; a training yard may shift from humiliation to earned respect.
+
+## 44.9. Nearby settlement: the market village
+
+**Proposal name:** Hollowbridge Village. Working name only.
+
+The village is a service and trading settlement, not merely a collection of extras. Its residents may include:
+- Farmers and food merchants.
+- Beast-feed suppliers and stable workers.
+- Independent handlers and licensed beast-care workers.
+- Blacksmiths, leatherworkers, carpenters and repair specialists.
+- Travelling merchants and appraisers.
+- Local teachers, healers and record keepers.
+- Families whose livelihoods depend on the estate and regional traffic.
+
+The village has its own interests. Residents may appreciate the estate's protection and employment while resenting taxes, compulsory labour, restricted routes or the behaviour of arrogant young nobles.
+
+The protagonist's treatment there should vary. Some residents may judge him by his mother's status; others may care more about whether he is polite, reliable or useful.
+
+## 44.10. Local government and authority
+
+**Proposal:** The region uses a layered arrangement:
+- Dark territorial law and the Abyssal Council's recognised authority apply to the wider domain.
+- A regional steward or appointed administrator manages routine civil matters.
+- Estate officers manage the family's property and household affairs.
+- Village representatives handle local needs and petitions.
+- Military patrols protect roads and boundaries but do not automatically replace civilian authorities.
+
+This distinction matters. The patriarch should not be able to personally decide every market dispute, land boundary, injury claim and village complaint without institutional consequences.
+
+The exact titles and appointment process remain open. The local administration should be consistent with Section 3.6A's broader political framework and Section 36's legal architecture.
+
+## 44.11. Local economy and resource relationships
+
+**Proposal:** The region's economy is built around ordinary needs and specialised services:
+- Farms and gardens supply staple foods.
+- Workshops repair tools, carts, protective gear and training equipment.
+- Beast handlers provide transport, field assistance and husbandry.
+- Healers and beast physicians serve households and villagers.
+- Traders bring medicine, metals, books, cloth and goods from other regions.
+- The estate purchases labour and supplies, creating both opportunity and dependency.
+- Mana-resource workers maintain or inspect a limited local site, if one is placed in the region.
+
+The protagonist should encounter prices, scarcity and work. Even a powerful family cannot instantly obtain every specialist, rare ingredient or replacement item.
+
+Do not make the village economically dependent on the estate to the point that every resident is a servant. Independent livelihoods create believable relationships and competing loyalties.
+
+## 44.12. Local beast habitats
+
+**Proposal:** The nearby Beastwood is a managed boundary habitat with several zones:
+- **Outer grazing and foraging belt:** lower-risk species and working-beast observation.
+- **Woodland interior:** established wild populations; entry requires permission or supervision.
+- **Rocky ravines:** nesting, denning and burrowing species; visibility and footing are dangerous.
+- **Old mana hollow:** unusual mana conditions; access restricted pending ecological and safety assessment.
+- **Upland boundary:** larger or less predictable beasts; patrols discourage unprepared entry.
+
+The habitat is not a family-owned stable. Wild beasts have territories, social behaviour and their own reasons to avoid or approach people. Family patrols may regulate dangerous activity, but regulation is not the same as ownership of every creature.
+
+Do not assign a rare ancestral beast to the protagonist simply because the story needs an impressive companion. A first encounter can involve an ordinary, injured, misunderstood or non-bonding creature.
+
+## 44.13. Local beast species and ecological roles
+
+**Proposal:** The first-arc region can include common Dark-compatible and non-exclusive species, but its catalogue should be finalised only after the Dark beast lineage is resolved.
+
+For each local species, record:
+- Habitat and seasonal movement.
+- Typical temperament and social behaviour.
+- Diet and ecological role.
+- Mana characteristics and known abilities.
+- Common Beast Rank range, if established later.
+- Legal protection or capture restrictions.
+- Whether it is wild, bred, domesticated, working or bonded.
+- How residents safely coexist with it.
+
+Avoid treating every dark-coloured beast as a Dark-element species. Appearance, habitat and elemental affinity are separate properties.
+
+## 44.14. Academy access and early education
+
+**Proposal:** The protagonist has access to some form of instruction, but his route need not match the most privileged children.
+
+Possible routes include:
+- Family tutors assigned to the household.
+- Shared lessons for children of comparable age.
+- Practical classes at a local training institution.
+- Supervised instruction through the Abyssal Defence Academy or another recognised institution, if admission criteria permit.
+- Independent study with help from his mother or a trusted professional.
+
+The first arc should clarify what he knows at sixteen: basic mana awareness, safety, beast behaviour, family history and practical cultivation concepts should not be assumed without explanation.
+
+**Important distinction:** Access to instruction is not proof of equal opportunity. A child may attend lessons yet receive inferior equipment, less instructor attention, fewer practice hours or harsher evaluation.
+
+## 44.15. The protagonist's social position
+
+The protagonist's status should be expressed through repeatable social rules, not constant exposition.
+
+Possible mechanisms:
+- Seating arrangements at formal meals.
+- Which tutor is assigned to which child.
+- Who may enter particular rooms or training spaces.
+- How household staff address each maternal household.
+- Whose mistakes are treated as youthful errors and whose are treated as proof of inferiority.
+- Which children receive first choice of training equipment or beast-care appointments.
+- Who is invited to ceremonies, hunts, demonstrations or visiting delegations.
+
+The same rule may be defended as tradition by one character and recognised as discrimination by another. This creates conflict without requiring every character to be cruel.
+
+## 44.16. Bullying and household rivalry
+
+**Established context:** The protagonist is bullied because of his concubine-born status, and one sibling secretly resents him.
+
+**Proposal:** Bullying should operate at several levels:
+- **Peer cruelty:** mockery, exclusion, challenges and rumours.
+- **Institutional bias:** unequal instruction, selective discipline or unfair access to resources.
+- **Social pressure:** servants and junior relatives imitate the attitudes of influential adults.
+- **Political calculation:** some relatives use the protagonist as a safe target to signal loyalty to a more powerful household.
+- **Private resentment:** the sibling's feelings create a more personal and complicated threat.
+
+Do not make all bullying physical. Public embarrassment, withheld information, manipulated schedules, damaged equipment and false accusations can have lasting effects.
+
+The resentful sibling should have a motive beyond being evil. Possible motives include perceived unfairness, fear of losing the mother's attention, resentment about the protagonist's treatment by the father, or a belief that the protagonist's existence has damaged the household's prospects. Choose one only when the character is developed.
+
+## 44.17. The two other siblings in the mother's household
+
+The project context mentions two other siblings from the mother's household, but their identities and details remain unresolved.
+
+**Proposal:** Give each sibling a distinct relationship to the same family conditions rather than making them interchangeable supporters or rivals.
+
+For each, later define:
+- Age and birth order relative to the protagonist.
+- Public status and private temperament.
+- Relationship with their mother.
+- Relationship with the protagonist.
+- Relationship with the resentful sibling.
+- Access to cultivation, education and family resources.
+- What each believes the patriarch's protection means.
+- What each wants independently of the protagonist.
+
+Do not assume which of the siblings is the resentful one until the author confirms it. Avoid adding a fourth child to this household or changing the established count without discussion.
+
+## 44.18. Rival households and local power blocs
+
+**Proposal:** Rivalry should arise from overlapping interests rather than a simple division between good and evil mothers.
+
+Possible household positions:
+- A high-status maternal household with strong political connections.
+- A technically gifted household whose children excel in cultivation or beast handling.
+- A household with commercial influence through merchants and resource contracts.
+- A quieter household that avoids open conflict but controls useful information.
+- The protagonist's mother's household, whose former standing and current vulnerability create a distinct position.
+
+These are social roles, not final named households. The number of concubines, wives or household branches should not be expanded without checking the established family structure.
+
+A rival household can oppose the protagonist in one matter and cooperate with him in another. Shared danger, trade, education or a threat to the family can create temporary alignment.
+
+## 44.19. Local security and patrols
+
+**Proposal:** The region has ordinary civilian security, estate guards and territorial patrols with different jurisdictions.
+
+- Village wardens handle routine disputes and immediate public safety.
+- Estate guards protect property and household members.
+- Road patrols monitor travel, beast incidents and suspicious activity.
+- Frontier units respond to threats beyond the settled boundary.
+- Beast-care specialists support safe handling and emergency response.
+
+Their authority should be limited by law and procedure. Estate guards do not automatically have the right to search every villager or seize every beast. Military personnel should not become a universal police force.
+
+A security failure can launch a story incident, but the failure should have a cause: poor maintenance, false reporting, understaffing, political interference, an unusual beast migration or a deliberate act.
+
+## 44.20. Local traditions and childhood aspirations
+
+Use Section 41's cultural framework and Section 43's children's tales to give the region its own customs.
+
+**Proposal:** Children in the valley may imitate famous tamers, draw beasts in school notebooks, trade inexpensive beast tokens, attend supervised demonstrations and argue about which family path is strongest.
+
+The protagonist may have grown up hearing the same stories as other children, but his mother's former career gives those stories a more personal meaning. He may understand that becoming a tamer involves care, risk, discipline and responsibility—not only prestige.
+
+Local festivals can include:
+- A seasonal market and beast-husbandry fair.
+- A public safety demonstration.
+- A remembrance day for people and beasts lost during frontier incidents.
+- A youth skills exhibition that rewards knowledge and teamwork, not just combat.
+- A local storytelling night where different versions of a folktale are told.
+
+These are proposed customs. Do not turn every festival into a secret clue or political conspiracy.
+
+## 44.21. Local institutions and recurring supporting characters
+
+The first arc benefits from recurring professionals whose roles are independent of the protagonist's family status.
+
+Potential roles:
+- A village teacher who knows the protagonist's actual academic ability.
+- A beast handler who insists on safety rules even when dealing with noble children.
+- A market appraiser who can identify counterfeit or misrepresented goods.
+- A physician familiar with cultivation injuries and the mother's condition.
+- A road patrol officer who knows the local terrain.
+- A workshop craftsperson who repairs training equipment.
+- A village representative who negotiates with the estate.
+- A tutor whose professional standards conflict with household politics.
+
+These are character functions, not fixed character identities. Each should have a livelihood, obligation, limitation and personal point of view.
+
+## 44.22. First-arc conflict design
+
+**Proposal:** The first arc should begin with a local conflict that is small enough for a sixteen-year-old to affect, but connected to wider systems.
+
+Suitable conflict engines include:
+1. **Unequal training access:** a resource or assessment dispute exposes how household status affects opportunity.
+2. **A beast-care incident:** an injured or displaced wild beast creates disagreement between residents, handlers and estate officers.
+3. **A market dispute:** a fraudulent appraisal, unsafe item or disputed beast contract reveals local power relationships.
+4. **A road or habitat problem:** a blocked route, unusual migration or damaged boundary facility affects the village.
+5. **A family event:** a ceremony, evaluation or visiting delegation intensifies sibling and household rivalry.
+6. **A historical inconsistency:** an ordinary record, place-name or local tale contradicts the official account, without immediately revealing the ancient truth.
+
+Choose one principal conflict and one secondary personal conflict. Too many simultaneous mysteries will weaken the first arc.
+
+## 44.23. Recommended first-arc escalation
+
+A flexible escalation pattern:
+
+- **Opening:** establish the protagonist's daily route, household position and one ordinary desire.
+- **Pressure:** a specific rule, insult or resource decision makes his disadvantage tangible.
+- **Complication:** the local incident affects someone beyond the protagonist.
+- **Choice:** he must decide whether to protect his own interests, help another person or take a risk.
+- **Consequence:** his action changes a relationship or reveals a capability, but does not instantly overturn his status.
+- **Investigation:** he learns that the incident has a mundane explanation, a political dimension or both.
+- **Turning point:** a choice demonstrates his values and practical judgement.
+- **Resolution:** the immediate problem is addressed, while family tension and larger mysteries remain.
+- **Forward hook:** a new opportunity, restriction, invitation or consequence draws him toward the next stage.
+
+The protagonist should earn progress through observation, preparation, judgement and relationships. A sudden overwhelming power reveal is not required.
+
+## 44.24. How the first arc introduces cultivation without overwhelming readers
+
+Use the local setting to teach the system through visible consequences:
+- A tutor explains one principle because the protagonist makes a relevant mistake.
+- A beast handler demonstrates why species behaviour matters more than a beast's reputation.
+- A market appraisal shows why Beast Rank, rarity and lineage are not interchangeable.
+- A physician explains that core damage is not instantly healed.
+- A training assessment shows that realm, technique, experience and partnership are separate measures.
+
+Avoid introducing every realm, rank, profession and legal category in the opening chapters. Each concept should appear when a character needs it.
+
+## 44.25. The mother's role in the first arc
+
+Her role should be active even if she cannot cultivate normally.
+
+Possible contributions:
+- She recognises a flaw in the protagonist's technique or assumptions.
+- She teaches him how to observe a beast before approaching it.
+- She warns him about the difference between a family-bred beast and a wild individual.
+- She understands the social meaning of a household decision.
+- She challenges his desire to prove himself through reckless risk.
+- She chooses what to tell him and what to withhold for a reason.
+
+Do not make her only a tragic figure who exists to motivate the protagonist. Give her present-day goals, relationships, opinions and choices.
+
+## 44.26. The father's role in the first arc
+
+The father should not resolve every conflict by appearing at the last moment.
+
+His influence can be conveyed through:
+- Written orders and resource approvals.
+- The behaviour of stewards and instructors.
+- Security arrangements around the children.
+- A formal evaluation he requires.
+- A decision that protects the protagonist while damaging his trust.
+- A rare private conversation in which his care is visible but emotionally difficult to accept.
+
+His overprotectiveness should create both safety and constraint. It may prevent one danger while limiting the protagonist's independence.
+
+## 44.27. The first-arc relationship between local and global politics
+
+The local region is not isolated from the wider Seven Families or the kingdoms.
+
+Possible connections include:
+- A merchant carrying goods from an Earth or Water branch.
+- A travelling instructor trained in another family's institution.
+- A neutral appraiser whose standards are recognised across borders.
+- A visiting official interested in Dark territory's resources.
+- A road closure caused by a dispute between a kingdom and a family branch.
+- A rumour about the Sixfold Accord repeated without reliable evidence.
+
+These connections should be occasional and consequential. Do not bring all seven families into the opening chapters merely to remind readers that they exist.
+
+## 44.28. Map and continuity records
+
+Before drafting chapters, create a local reference map with:
+- Estate boundary and entrances.
+- Household quarters and shared buildings.
+- Main road and secondary paths.
+- Village centre, market and public services.
+- Farms, water sources and workshops.
+- Training grounds and academy route.
+- Beastwood boundaries and restricted zones.
+- Patrol posts and emergency shelters.
+- Mana-work sites, if any.
+- Travel-time estimates under normal and adverse conditions.
+
+Maintain a location ledger. For each recurring location, record its name, function, owner or authority, who can enter, travel time from the estate, important characters and scenes already set there.
+
+Do not let characters cross the region instantly when the plot requires a delay. Weather, injury, beast availability, road condition and permission can all affect travel.
+
+## 44.29. Local story opportunities
+
+The setting can support multiple arcs without exhausting its initial locations:
+- A household assessment reveals unequal standards.
+- A village problem exposes the estate's dependence on ordinary workers.
+- A beast migration challenges local habitat management.
+- A market dispute introduces independent institutions.
+- A sibling's resentment becomes visible through a consequential choice.
+- The mother's former colleague visits with incomplete information.
+- A tutor's decision tests whether professional ethics survive household pressure.
+- A local festival reveals how ordinary people remember the Dark Family.
+- A restricted site becomes relevant after a practical incident, not because the protagonist randomly discovers it.
+- A visiting branch representative offers an opportunity with hidden obligations.
+
+Use these as a pool, not a checklist. The first arc needs a clear emotional and practical spine.
+
+## 44.30. What the protagonist should not receive too early
+
+To preserve long-term progression:
+- Do not grant him immediate authority over the estate or village.
+- Do not make every sibling or household rival openly hostile.
+- Do not reveal the complete Dark cross-element secret in the opening chapters.
+- Do not give him a rare ancestral beast without earned setup and mutual choice.
+- Do not repair his mother's cultivation as a quick reward.
+- Do not make the patriarch's private protectiveness erase the consequences of his public behaviour.
+- Do not make the protagonist win every dispute simply because he is the central character.
+- Do not make every local institution corrupt; credible allies and competent professionals are essential.
+- Do not resolve the sibling's resentment with one speech or one fight.
+
+## 44.31. Open decisions for the author
+
+1. What is the final name of the protagonist's home region?
+2. Is the estate inside the main Dark heartland, on its edge, or in a branch territory?
+3. What is the estate's formal status and who owns or administers it?
+4. What is the final name and layout of the estate?
+5. How many household quarters and maternal branches are already established?
+6. What are the names, ages and birth order of the protagonist's two other maternal siblings?
+7. Which sibling secretly resents him, and why?
+8. What are the names and positions of the most important rival households?
+9. How often does the protagonist see his father?
+10. What is the mother's current role and personal ambition?
+11. What caused her cultivation to be crippled, and is that cause known to her?
+12. What level of cultivation education has the protagonist received by age sixteen?
+13. Does he attend a family academy, local institution, private tutoring or a combination?
+14. What are the nearby village and market names?
+15. Which local beast species are common, protected, dangerous or bred?
+16. What is the first-arc conflict?
+17. What is the protagonist's immediate goal at the beginning?
+18. What does he misunderstand about himself, his family or beast taming?
+19. Which local character becomes his first genuine ally outside his household?
+20. Which location becomes the recurring emotional centre of the first arc?
+21. How much of the ancient Dark history should be foreshadowed locally?
+22. Which local details are visible to ordinary residents, and which are restricted?
+
+## 44.32. Canon protection and integration rules
+
+Until the author confirms the open decisions:
+- Treat Blackstone Vale, Hollowbridge Village and all local titles as provisional names.
+- Preserve the protagonist's age, birth position, mother's history, father's dual public/private character, sibling count context and bullying circumstances.
+- Do not invent names, genders, ages or birth order for the siblings.
+- Do not decide the cause or reversibility of the mother's cultivation damage.
+- Do not turn the estate into an independent sovereign state; it remains within the established Dark political structure unless the author decides otherwise.
+- Keep civilian administration, estate management and military authority distinct.
+- Preserve the rights and agency of wild and bonded beasts.
+- Do not make the local Beastwood a convenient source of unlimited rare beasts.
+- Keep the first conflict local and character-driven while allowing credible links to the global world.
+- Preserve unresolved historical facts and do not reveal Light's role in the betrayal to local characters without a deliberate story decision.
+- Treat all proposed local names, institutions, characters and incidents as design options, not canon.
+
+**Recommended next development:** Section 45 — The Protagonist's Immediate Family, Household Relationships and Character Psychology. With the local setting outlined, the next step is to develop the protagonist, his mother, father and two maternal siblings as distinct people: motivations, emotional wounds, private loyalties, contradictions, relationship dynamics and how each changes through the first major arc. This should resolve the sibling resentment carefully without reducing any family member to a one-dimensional role.
