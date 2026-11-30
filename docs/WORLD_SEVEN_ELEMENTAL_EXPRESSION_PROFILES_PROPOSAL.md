@@ -505,3 +505,8 @@ Do not resolve these questions by implication while designing an individual spec
 **Unresolved:** all questions in Section 15, exact mechanics and numerical limits, elemental creation from mana, cross-element mana interference and evolution interactions.
 
 Do not silently promote a working proposal into canon.
+
+
+## 17. Elemental boundaries and cross-element interaction
+
+The recommended working rules for Dark–Light relationship, elemental effect creation, material sources and cross-element mana disruption are documented in [WORLD_ELEMENTAL_BOUNDARIES_AND_CROSS_ELEMENT_INTERACTION_PROPOSAL.md](WORLD_ELEMENTAL_BOUNDARIES_AND_CROSS_ELEMENT_INTERACTION_PROPOSAL.md). These are proposals requiring author approval. In particular, distinguish ordinary physical interaction between effects from direct mana-level disruption, and do not infer that the Dark Family's ancestral all-seven beast-cultivation method is a universal Dark-affinity ability.
