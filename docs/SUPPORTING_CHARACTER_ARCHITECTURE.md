@@ -828,3 +828,208 @@ These characters should not all be present in the same scene. Their functions ov
 | 04 — Clan organiser | Dalen; male; 27; practical resource and logistics thinker | Name, gender, age, exact role, authority, skill set, family ties and first appearance |
 
 **Editorial recommendation:** Develop Joren first in actual scenes because a peer can reveal the protagonist's habits through ordinary interaction before the story introduces a more formal beast specialist or clan organiser. Eryn and Dalen can be introduced when the plot naturally creates a beast-care problem or a clan resource decision. This avoids making the supporting cast feel like a set of characters assembled solely to teach the protagonist lessons.
+
+---
+
+## 14. Ensemble storytelling principles — keeping the cast alive beyond the protagonist
+
+> **Status:** Editorial framework only. These principles guide future character and plot design; they do not approve any provisional character, relationship, event or world fact.
+
+### 14.1 The independence test
+
+Every significant supporting character must be capable of making a consequential decision when the protagonist is absent. Their personal objective, obligations, relationships and current pressures must continue between the protagonist's appearances.
+
+For each major supporting character, track:
+
+- **Independent objective:** What do they want for themselves?
+- **Immediate pressure:** Why must they act now?
+- **Personal stakes:** What do they stand to gain, lose or damage?
+- **Resources and limits:** What can they realistically do, and what is beyond their reach?
+- **Independent decision:** What choice might they make without consulting the protagonist?
+- **After-effect:** Who or what is affected by that choice?
+
+A supporting character's independent storyline should intersect with the main plot through believable consequences, not because every character is secretly waiting for the protagonist.
+
+### 14.2 Relationship web beyond the protagonist
+
+Build relationships among supporting characters, not only links between each character and the MC. Potential relationship types include:
+
+- Mutual dependence without affection.
+- Friendship complicated by competition.
+- Shared history interpreted differently.
+- Professional respect alongside ideological disagreement.
+- Family loyalty mixed with resentment.
+- Debt, obligation or unequal power.
+- Former trust damaged by a consequential choice.
+- Respect that develops without friendship or reconciliation.
+
+For every important relationship, record both sides' understanding. Two people may describe the same relationship differently, remember the same event differently or want incompatible things from it.
+
+**Continuity rule:** A relationship does not change simply because two characters share a scene. Track the event, interpretation, emotional response, decision and observable change that justify any shift.
+
+### 14.3 Character philosophy under pressure
+
+Important characters should hold beliefs that influence decisions. Possible subjects include strength, family, loyalty, responsibility, fairness, ambition, beast welfare, tradition, control, trust and survival.
+
+Do not reduce a character to a slogan or fixed philosophical label. Record:
+
+1. What they claim to believe.
+2. What experience shaped that belief.
+3. What evidence they accept or reject.
+4. What the belief helps them do well.
+5. Whom the belief may disadvantage.
+6. What situation could expose its limits.
+7. What they do when changing their mind would cost them.
+
+Allow opposing characters to have defensible reasons. The narrative need not treat every position as equally correct, but readers should understand why a person holds it.
+
+### 14.4 Public face, private reality and hidden truth
+
+For major characters, distinguish three information layers:
+
+- **Public face:** What others commonly see or believe.
+- **Private reality:** What the character is experiencing but does not openly share.
+- **Hidden truth:** A fact, motive, fear or self-deception not yet understood by other characters and possibly not fully understood by the character.
+
+Not every character needs a dramatic secret. Private pressure can be ordinary: debt, exhaustion, envy, grief, fear of failure, a strained obligation or an ambition they are embarrassed to admit.
+
+**Reveal rule:** A reveal should change the reader's interpretation of prior behaviour or create a consequential new choice. Do not hide basic information arbitrarily just to manufacture a twist.
+
+Track who knows each fact, how they learned it, whether the information is reliable and what they believe it means. Knowledge must not spread without a credible path.
+
+### 14.5 Uneven character development
+
+Supporting characters do not all require the protagonist's seven-stage arc. Choose the development pattern that fits the individual:
+
+- **Gradual transformation:** Their beliefs and behaviour change through accumulated pressure and choices.
+- **Tragic refusal:** They recognise the cost of their behaviour but repeatedly choose not to change.
+- **Regression:** Stress revives an old defence or harmful habit after genuine progress.
+- **Quiet transformation:** Small repeated choices reveal meaningful change without a dramatic declaration.
+- **Reinterpretation without transformation:** The character remains consistent, but readers learn to understand their motives differently.
+- **Stable anchor:** The character remains principled and consistent while circumstances and relationships around them change.
+
+A character may combine patterns across different parts of life. Do not force a redemption, punishment, forgiveness or permanent deterioration because the plot appears to demand one.
+
+### 14.6 Consequence propagation
+
+Major events should produce consequences beyond the protagonist's immediate reward or loss. After a significant event, consider its effects on:
+
+- Trust, resentment, loyalty and obligation.
+- Reputation, status and access to opportunities.
+- Injury, fear, confidence and willingness to take risks.
+- Resources, labour, schedules, training and beast care.
+- Family relationships and faction interests.
+- Beasts and their relationships with handlers or one another.
+- People who were absent but must live with the decision.
+
+Use a consequence chain:
+
+**Event → direct impact → character interpretation → decision → relationship or institutional change → later consequence.**
+
+Not every consequence must appear immediately. Some should surface later through changed behaviour, lost opportunities, altered procedures or a relationship that no longer works as it once did.
+
+Avoid consequence inflation: not every small event needs to change the entire clan. Match the scale of the consequence to the scale and credibility of the event.
+
+### 14.7 Supporting-character scenes without the MC
+
+Scenes without the protagonist are encouraged when they do meaningful narrative work. A scene should generally accomplish at least one of these:
+
+1. Reveal a new dimension of a character.
+2. Change a relationship or obligation.
+3. Advance an independent objective.
+4. Create or expose a consequence.
+5. Establish a credible piece of information.
+6. Force a consequential choice.
+7. Reframe an earlier event.
+
+The character must have a believable reason to be present and a goal in the scene. Do not use off-MC scenes merely to explain information the protagonist cannot know, to reveal every secret to the reader, or to keep a character artificially important.
+
+Use dramatic irony selectively: readers may know something the protagonist does not, but the gap should create tension, not make the protagonist appear foolish for failing to know inaccessible information.
+
+### 14.8 Conflict variety
+
+Do not rely exclusively on combat, villains or direct rivalry. Draw from several conflict sources:
+
+- **Ideological:** Different beliefs about what is right or necessary.
+- **Emotional:** Grief, jealousy, shame, affection, distrust or an inability to forgive.
+- **Social:** Status, prejudice, exclusion, reputation and unequal access.
+- **Resource:** Scarcity, competing priorities, labour, supply and maintenance.
+- **Moral:** A choice where every available option harms someone or violates a value.
+- **Ambition:** Competing goals, limited opportunities and incompatible definitions of success.
+- **Relational:** Different expectations, broken promises, dependency and mismatched trust.
+- **Institutional:** Rules, procedures and authority that protect some people while disadvantaging others.
+
+The strongest conflicts often involve characters who are each correct about one part of the problem and blind to another.
+
+### 14.9 Character voice and behaviour continuity
+
+For recurring characters, maintain distinct patterns in:
+
+- Vocabulary, sentence length, directness and formality.
+- What they notice first under pressure.
+- Their automatic physical response to stress.
+- What they do when embarrassed, angry, afraid or pleased.
+- What they avoid saying.
+- How they ask for help, refuse, apologise or negotiate.
+- The difference between public expression and private feeling.
+
+Avoid catchphrases as a substitute for voice. Behaviour should arise from the character's established temperament and current emotional condition, not from a repetitive gesture assigned to them.
+
+A character may behave unusually when there is a credible cause. Record the cause and aftermath so the exception does not become an unexplained continuity break.
+
+### 14.10 Cast attention and promotion
+
+Use flexible levels of story investment:
+
+| Level | Function | Development depth |
+|---|---|---|
+| Core supporting cast | Long-running independent objectives and consequential relationships | Deep, sustained development |
+| Recurring character | Repeatedly influences an arc, institution or relationship | Selective development |
+| Arc-specific character | Matters strongly within a particular conflict, location or period | Focused development |
+| Episodic character | Creates a brief obstacle, opportunity, clue or human consequence | Compact functional profile |
+| Background character | Makes the world feel inhabited and operational | Task, behaviour and credible knowledge only |
+
+Characters may move between levels when the story earns it. Do not give every named person a full biography, secret or redemption arc. Do not keep a character prominent after their narrative function has ended unless a new purpose emerges.
+
+### 14.11 Chapter hooks driven by character
+
+A chapter may end on a character decision rather than a fight or external threat. Useful hook types include:
+
+- A character makes a choice that damages a relationship.
+- Someone receives an opportunity another character wanted.
+- A person refuses an apology or offers one at an inconvenient cost.
+- A beast rejects a familiar command or handler.
+- A character accepts responsibility they previously avoided.
+- A trusted person reveals only part of what they know.
+- A character chooses a principle over immediate safety or advantage.
+- A private decision creates a problem that will reach the protagonist later.
+
+The hook should leave a consequential question about what the character will do, what the decision will cost or how another person will respond.
+
+### 14.12 Five-question character audit
+
+Before treating a supporting character as a major recurring presence, answer:
+
+1. What do they want that has nothing to do with the protagonist?
+2. What are they willing to sacrifice, and what will they refuse to sacrifice?
+3. Who do they love, resent, envy, fear, trust or depend on—and why?
+4. What believable decision could surprise the reader?
+5. If the protagonist disappeared for several chapters, what would this character continue doing?
+
+If the answers are weak, develop the character's independent life before increasing their page time.
+
+### 14.13 Ensemble quality safeguards
+
+- Do not make every supporting character admire, follow, oppose or teach the protagonist.
+- Do not make every antagonist secretly good or every harmful character redeemable.
+- Do not make every conflict resolve through a conversation with the protagonist.
+- Do not give every character equal page time or equal complexity.
+- Do not make secrets more important than the character's actual choices.
+- Do not confuse unexplained behaviour with mystery.
+- Do not let a character know information without a credible source.
+- Do not let one event instantly repair a damaged relationship.
+- Do not make a character's philosophy correct in every situation.
+- Do not allow an off-screen storyline to change the main plot without establishing what happened.
+
+**Core principle:** The supporting cast should feel as though each person had a life before the protagonist entered the scene and will continue making choices after he leaves.
+
