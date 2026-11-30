@@ -144,6 +144,16 @@ A credible sequence would be:
 
 The cause can be revealed in the same chapter or later; that timing remains an author decision. Do not require Master Eryn to appear unless the situation genuinely needs her expertise and her role has been established.
 
+## 10. Species context — separate working proposal
+
+The individual design now has a companion species proposal: **[Opening Beast — Species and Natural History Proposal](OPENING_BEAST_SPECIES_AND_NATURAL_HISTORY_PROPOSAL.md)**.
+
+Its recommended working concept is the **Tarnback**, a sturdy herbivorous beast of damp foothill woodland and seasonally wet margins. The proposal connects broad, flexible feet to weight distribution on soft ground, a generalist plant diet, loose-group behaviour, gradual habituation to handlers and short-distance hauling as its primary human use.
+
+This is not yet approved species biology. The name, habitat, diet, social pattern, reproduction, domestication and working role remain proposals. The species proposal deliberately leaves elemental affinity, elemental abilities, rank, core development and contract status unresolved.
+
+The opening individual may fit this concept, but its particular cautious temperament remains an individual trait rather than a rule for every member of the species.
+
 ## 10. What remains deliberately undecided
 
 - Species name and classification.
