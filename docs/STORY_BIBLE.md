@@ -251,3 +251,20 @@ The story can be developed further once these decisions are made:
 ---
 
 **Authorial priority:** Preserve the contrast between the protagonist's low position inside his own family and the enormous secret carried by the Dark Family. The story's larger revelation should reframe the reader's understanding of darkness, light, strength, weakness and the history of the seven families.
+
+
+## 13. Naming system and protagonist's concealed hereditary name
+
+The authoritative detailed naming rules and candidate family surnames are maintained in [docs/NAMING_REGISTRY.md](NAMING_REGISTRY.md).
+
+**Author-confirmed decisions:**
+- Formal name order: surname, middle name, given name.
+- The protagonist's Dark surname is **Veyr**.
+- His Dark hereditary middle-name marker is **Umbra**.
+- His middle name is hidden from his public identity; his public name follows `Veyr [Given Name]`, while his full hereditary form is `Veyr Umbra [Given Name]`.
+- Every biological child inherits the father's Seven Family bloodline marker, regardless of the mother's status or public recognition.
+- The protagonist's given name remains deliberately undecided.
+
+**Provisional proposals only:** the other six principal surnames, candidate cadet-house surnames, the complete set of seven middle-name markers, and the proposed Veyr cadet-house names. Consult the naming registry for status labels.
+
+**Open questions:** why the protagonist's middle name is concealed, who knows it, who authorised the concealment, where the complete name is recorded, and how maternal major-family ancestry is recorded. Do not invent answers.
