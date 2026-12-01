@@ -15,7 +15,7 @@ This folder contains the prose manuscripts, separate from the world bible.
 | File | Chapter | Current count | Status |
 |---|---|---:|---|
 | [CHAPTER_001.md](CHAPTER_001.md) | The Place at the Table | 1814 | Over limit; revise to 1,400–1,700 |
-| [CHAPTER_002.md](CHAPTER_002.md) | The Requirements | 1911 | Over limit; revise to 1,400–1,700 |
+| [CHAPTER_002.md](CHAPTER_002.md) | The Requirements | 1911 | Over limit; revise to 1,400–1,700 |\n| [CHAPTER_003.md](CHAPTER_003.md) | Work Worth Learning | 1697 | Within target range |
 
 ## Canon and continuity
 
