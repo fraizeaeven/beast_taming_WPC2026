@@ -2,5 +2,38 @@
   "schemaVersion": 1,
   "registry": "03_CHARACTER_REGISTRY",
   "purpose": "Character identities, traits, abilities, goals, secrets and status.",
-  "entries": []
+  "entries": [
+    {
+      "id": "PROTAGONIST",
+      "status": "active",
+      "identity": {
+        "age": 16,
+        "publicName": "Veyr [Given Name]",
+        "fullHereditaryName": "Veyr Umbra [Given Name]",
+        "givenName": {
+          "status": "undecided"
+        },
+        "surname": {
+          "value": "Veyr",
+          "status": "author-confirmed"
+        },
+        "middleName": {
+          "value": "Umbra",
+          "status": "hereditary; hidden from public identity"
+        }
+      },
+      "family": {
+        "father": "Current patriarch of the Eternal Abyss Clan; Dark-blooded Veyr",
+        "birthOrder": "Eleventh child of the patriarch; third son of his mother",
+        "motherStatus": "Concubine"
+      },
+      "continuity": {
+        "bloodlineInheritance": "Inherited from father under the all-biological-children rule, irrespective of maternal status",
+        "publicNameConcealment": "Middle name omitted from public identity",
+        "concealmentReason": "Undecided; do not infer",
+        "knowledgeOfFullName": "Undecided"
+      },
+      "source": "Author decisions; docs/NAMING_REGISTRY.md"
+    }
+  ]
 }
