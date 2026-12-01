@@ -2,5 +2,42 @@
   "schemaVersion": 1,
   "registry": "01_CANON_REGISTRY",
   "purpose": "Confirmed facts that must remain consistent unless explicitly revised.",
-  "entries": []
+  "entries": [
+    {
+      "id": "NAME_ORDER",
+      "status": "confirmed",
+      "fact": "Formal name order is Surname → Middle Name → Given Name. People without a Seven Family paternal marker ordinarily use Surname → Given Name.",
+      "source": "Author decision; docs/NAMING_REGISTRY.md"
+    },
+    {
+      "id": "PATERNAL_MARKER_INHERITANCE",
+      "status": "confirmed",
+      "fact": "Every biological child inherits the father's Seven Family bloodline marker regardless of the mother's status or public recognition. Registration and recognition do not create or erase biological ancestry.",
+      "source": "Author decision; docs/NAMING_REGISTRY.md"
+    },
+    {
+      "id": "DARK_SURNAME_VEYR",
+      "status": "confirmed",
+      "fact": "Veyr is the protagonist's Dark surname.",
+      "source": "Author decision; docs/NAMING_REGISTRY.md"
+    },
+    {
+      "id": "PROTAGONIST_MIDDLE_NAME_CONCEALMENT",
+      "status": "confirmed",
+      "fact": "The protagonist's Dark hereditary middle-name marker is Umbra, and it is hidden from his public identity. Public form is Veyr [Given Name]; full hereditary form is Veyr Umbra [Given Name].",
+      "source": "Author decision; docs/NAMING_REGISTRY.md"
+    },
+    {
+      "id": "PROTAGONIST_GIVEN_NAME",
+      "status": "open",
+      "fact": "The protagonist's given name has not been selected. Do not invent one.",
+      "source": "Author instruction; docs/NAMING_REGISTRY.md"
+    },
+    {
+      "id": "OTHER_FAMILY_SURNAMES",
+      "status": "provisional",
+      "fact": "Stonevein, Aerwyn, Volaryn, Aurelian, Ashborne and Tideborne are candidate principal surnames for Earth, Wind, Lightning, Light, Fire and Water respectively. They are not confirmed canon.",
+      "source": "Development proposal; docs/NAMING_REGISTRY.md"
+    }
+  ]
 }
