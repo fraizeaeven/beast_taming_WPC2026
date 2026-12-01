@@ -2,5 +2,20 @@
   "schemaVersion": 1,
   "registry": "00_MEMORY_INDEX",
   "purpose": "High-level index of canon facts and authoritative record locations.",
-  "entries": []
+  "entries": [
+    {
+      "id": "NAMING_SYSTEM",
+      "topic": "Seven Families naming system",
+      "status": "active",
+      "authority": "docs/NAMING_REGISTRY.md",
+      "summary": "Formal name order, paternal inheritance rule, confirmed Veyr surname, concealed Umbra middle name, provisional seven-family surname and marker proposals."
+    },
+    {
+      "id": "PROTAGONIST_NAME",
+      "topic": "Protagonist public and hereditary identity",
+      "status": "active",
+      "authority": "docs/NAMING_REGISTRY.md",
+      "summary": "Public form Veyr [Given Name]; full hereditary form Veyr Umbra [Given Name]. Given name intentionally undecided."
+    }
+  ]
 }
